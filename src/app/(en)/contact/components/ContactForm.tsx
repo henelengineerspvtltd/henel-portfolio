@@ -41,15 +41,30 @@ const initialState: FormState = {
   company: '',
 };
 
+function buildClientWhatsAppUrl(form: FormState): string {
+  const lines = [
+    'Hello Henel Engineers, I have a quote enquiry:',
+    form.name.trim() ? `Name: ${form.name.trim()}` : '',
+    form.phone.trim() ? `Phone: ${form.phone.trim()}` : '',
+    form.email.trim() ? `Email: ${form.email.trim()}` : '',
+    form.company.trim() ? `Company: ${form.company.trim()}` : '',
+    form.requirementType ? `Requirement: ${form.requirementType}` : '',
+    form.projectLocation.trim() ? `Location: ${form.projectLocation.trim()}` : '',
+    form.buildingType.trim() ? `Building/Project: ${form.buildingType.trim()}` : '',
+    form.message.trim() ? `Details: ${form.message.trim()}` : '',
+  ].filter(Boolean);
+  return `https://wa.me/919443282312?text=${encodeURIComponent(lines.join('\n'))}`;
+}
+
 export default function ContactForm({ strings = {} }: { strings?: ContactFormStrings }) {
   const _ = (text: string) => strings[text] ?? text;
   const [form, setForm] = useState<FormState>(initialState);
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  // Honeypot: hidden from people, usually filled by spam bots. FormSubmit discards
-  // submissions where `_honey` is set; we also skip sending entirely.
-  const [honey, setHoney] = useState('');
+  const [whatsappFallback, setWhatsappFallback] = useState('');
+  // Dedicated anti-spam honeypot (non-standard name + new-password prevents browser autofill)
+  const [hpToken, setHpToken] = useState('');
 
   const handleChange = (
     e: React.ChangeEvent<
@@ -63,6 +78,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setError('');
+    setWhatsappFallback('');
 
     if (!form.name.trim() || !form.phone.trim() || !form.email.trim()) {
       setError(
@@ -71,7 +87,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
       return;
     }
 
-    if (honey) {
+    if (hpToken) {
       setSubmitted(true);
       return;
     }
@@ -81,42 +97,45 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
       return;
     }
 
+    const phoneDigits = form.phone.replace(/\D/g, '');
+    if (phoneDigits.length < 7) {
+      setError(_('Please enter a valid phone number.'));
+      return;
+    }
+
     setLoading(true);
 
     try {
-      const response = await fetch(
-        'https://formsubmit.co/ajax/henelkkla@gmail.com',
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json',
-          },
-          body: JSON.stringify({
-            _subject: `New Quote Request from ${form.name.trim()}`,
-            _captcha: 'false',
-            _honey: honey,
-            _replyto: form.email.trim(),
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: form.name.trim(),
+          email: form.email.trim(),
+          phone: form.phone.trim(),
+          company: form.company.trim(),
+          requirementType: form.requirementType,
+          projectLocation: form.projectLocation.trim(),
+          buildingType: form.buildingType.trim(),
+          message: form.message.trim(),
+          pagePath: window.location.pathname,
+          _henel_hp_token: hpToken,
+        }),
+      });
 
-            'Full Name': form.name.trim(),
-            'Phone Number': form.phone.trim(),
-            'Email Address': form.email.trim(),
-            Company: form.company.trim(),
-            'Requirement Type': form.requirementType,
-            'Project Location': form.projectLocation.trim(),
-            'Building / Project Type': form.buildingType.trim(),
-            'Additional Requirements': form.message.trim(),
-          }),
-        }
-      );
+      const result = (await response.json().catch(() => ({}))) as {
+        ok?: boolean;
+        error?: string;
+        whatsappUrl?: string;
+      };
 
-      const result = await response.json().catch(() => ({}));
-
-      if (!response.ok || !result.success) {
+      if (!response.ok || result.ok !== true) {
+        setWhatsappFallback(result.whatsappUrl || buildClientWhatsAppUrl(form));
         throw new Error(
-          result.message ||
-            result.error ||
-            _('Unable to send your request. Please try again.')
+          result.error || _('Unable to send your request. Please try again.')
         );
       }
 
@@ -128,7 +147,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
       setSubmitted(true);
     } catch (err) {
       console.error('Contact form submission error:', err);
-
+      setWhatsappFallback((prev) => prev || buildClientWhatsAppUrl(form));
       setError(
         err instanceof Error
           ? err.message
@@ -141,7 +160,10 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
 
   if (submitted) {
     return (
-      <div className="bg-card border border-border rounded-xl p-10 text-center flex flex-col items-center gap-5">
+      <div
+        id="enquiry-form"
+        className="scroll-mt-24 bg-card border border-border rounded-xl p-10 text-center flex flex-col items-center gap-5"
+      >
         <div
           className="w-16 h-16 rounded-full flex items-center justify-center"
           style={{ backgroundColor: '#2D7A2D' }}
@@ -156,15 +178,20 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
 
         <div>
           <h2 className="text-lg font-800 text-foreground mb-2">
-            {_("Enquiry Received")}
+            {_('Enquiry Received')}
           </h2>
 
           <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
-            {fill(_('Thank you, {name}. We have received your enquiry and will contact you shortly. For urgent matters, call us on {phone1} or {phone2}.'), {
-              name: <strong>{form.name}</strong>,
-              phone1: phoneLink('+919443282312', '+91 94432 82312'),
-              phone2: phoneLink('+919443692711', '+91 94436 92711'),
-            })}
+            {fill(
+              _(
+                'Thank you, {name}. We have received your enquiry and will contact you shortly. For urgent matters, call us on {phone1} or {phone2}.'
+              ),
+              {
+                name: <strong>{form.name}</strong>,
+                phone1: phoneLink('+919443282312', '+91 94432 82312'),
+                phone2: phoneLink('+919443692711', '+91 94436 92711'),
+              }
+            )}
           </p>
         </div>
 
@@ -173,10 +200,11 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
             setForm(initialState);
             setSubmitted(false);
             setError('');
+            setWhatsappFallback('');
           }}
           className="btn-outline-dark text-xs"
         >
-          {_("Submit Another Enquiry")}
+          {_('Submit Another Enquiry')}
         </button>
       </div>
     );
@@ -184,31 +212,35 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
 
   return (
     <form
+      id="enquiry-form"
       onSubmit={handleSubmit}
-      className="relative bg-card border border-border rounded-xl p-8"
+      className="scroll-mt-24 relative bg-card border border-border rounded-xl p-8"
       aria-label={_('Contact and quote request form')}
     >
       <h2 className="text-base font-800 text-foreground mb-6">
-        {_("Send Us an Enquiry")}
+        {_('Send Us an Enquiry')}
       </h2>
 
-      <div aria-hidden="true" style={{ position: 'absolute', left: '-10000px', width: 1, height: 1, overflow: 'hidden' }}>
-        <label htmlFor="website">{_('Leave this field empty')}</label>
+      <div
+        aria-hidden="true"
+        style={{ position: 'absolute', left: '-10000px', width: 1, height: 1, overflow: 'hidden' }}
+      >
+        <label htmlFor="_henel_hp_token">{_('Leave this field empty')}</label>
         <input
-          id="website"
-          name="website"
+          id="_henel_hp_token"
+          name="_henel_hp_token"
           type="text"
           tabIndex={-1}
-          autoComplete="off"
-          value={honey}
-          onChange={(e) => setHoney(e.target.value)}
+          autoComplete="new-password"
+          value={hpToken}
+          onChange={(e) => setHpToken(e.target.value)}
         />
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
         <div>
           <label className="form-label" htmlFor="name">
-            {_("Full Name *")}
+            {_('Full Name *')}
           </label>
 
           <input
@@ -221,13 +253,13 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
             value={form.name}
             onChange={handleChange}
             className="form-input"
-            placeholder={_("Your name")}
+            placeholder={_('Your name')}
           />
         </div>
 
         <div>
           <label className="form-label" htmlFor="company">
-            {_("Company Name")}
+            {_('Company Name')}
           </label>
 
           <input
@@ -239,7 +271,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
             value={form.company}
             onChange={handleChange}
             className="form-input"
-            placeholder={_("Your company")}
+            placeholder={_('Your company')}
           />
         </div>
       </div>
@@ -247,7 +279,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
         <div>
           <label className="form-label" htmlFor="email">
-            {_("Email Address *")}
+            {_('Email Address *')}
           </label>
 
           <input
@@ -266,7 +298,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
 
         <div>
           <label className="form-label" htmlFor="phone">
-            {_("Phone Number *")}
+            {_('Phone Number *')}
           </label>
 
           <input
@@ -286,7 +318,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
 
       <div className="mb-5">
         <label className="form-label" htmlFor="requirementType">
-          {_("Requirement Type")}
+          {_('Requirement Type')}
         </label>
 
         <select
@@ -309,7 +341,7 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
         <div>
           <label className="form-label" htmlFor="projectLocation">
-            {_("Project Location")}
+            {_('Project Location')}
           </label>
 
           <input
@@ -320,13 +352,13 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
             value={form.projectLocation}
             onChange={handleChange}
             className="form-input"
-            placeholder={_("City / District")}
+            placeholder={_('City / District')}
           />
         </div>
 
         <div>
           <label className="form-label" htmlFor="buildingType">
-            {_("Building / Project Type")}
+            {_('Building / Project Type')}
           </label>
 
           <input
@@ -337,14 +369,14 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
             value={form.buildingType}
             onChange={handleChange}
             className="form-input"
-            placeholder={_("e.g. Factory, Warehouse, Tower")}
+            placeholder={_('e.g. Factory, Warehouse, Tower')}
           />
         </div>
       </div>
 
       <div className="mb-7">
         <label className="form-label" htmlFor="message">
-          {_("Additional Requirements")}
+          {_('Additional Requirements')}
         </label>
 
         <textarea
@@ -355,17 +387,29 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
           value={form.message}
           onChange={handleChange}
           className="form-input resize-none"
-          placeholder={_("Describe your requirement, site details, or any specific questions...")}
+          placeholder={_(
+            'Describe your requirement, site details, or any specific questions...'
+          )}
         />
       </div>
 
       {error && (
-        <p
+        <div
           role="alert"
-          className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+          className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700 space-y-3"
         >
-          {error}
-        </p>
+          <p>{error}</p>
+          {whatsappFallback && (
+            <a
+              href={whatsappFallback}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="whatsapp-btn w-full justify-center text-xs"
+            >
+              {_('Send Enquiry via WhatsApp Instead')}
+            </a>
+          )}
+        </div>
       )}
 
       <button
@@ -381,25 +425,26 @@ export default function ContactForm({ strings = {} }: { strings?: ContactFormStr
               variant="outline"
               className="animate-spin"
             />
-            {_("Submitting...")}
+            {_('Submitting...')}
           </>
         ) : (
           <>
-            <Icon
-              name="PaperAirplaneIcon"
-              size={18}
-              variant="solid"
-            />
-            {_("REQUEST A QUOTE")}
+            <Icon name="PaperAirplaneIcon" size={18} variant="solid" />
+            {_('REQUEST A QUOTE')}
           </>
         )}
       </button>
 
       <p className="text-xs text-muted-foreground text-center mt-4">
-        {fill(_('We respond within 1–2 business days. For urgent enquiries, call {phone1} or {phone2}.'), {
-          phone1: phoneLink('+919443282312', '+91 94432 82312'),
-          phone2: phoneLink('+919443692711', '+91 94436 92711'),
-        })}
+        {fill(
+          _(
+            'We respond within 1–2 business days. For urgent enquiries, call {phone1} or {phone2}.'
+          ),
+          {
+            phone1: phoneLink('+919443282312', '+91 94432 82312'),
+            phone2: phoneLink('+919443692711', '+91 94436 92711'),
+          }
+        )}
       </p>
     </form>
   );

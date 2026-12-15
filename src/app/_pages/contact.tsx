@@ -95,14 +95,14 @@ export default function ContactPage({ locale = 'en' }: { locale?: Locale }) {
         {/* Map placeholder */}
         <section className="py-10 bg-card border-t border-border" aria-label={_("Location map")}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <ScrollReveal>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+              <ScrollReveal className="flex flex-col h-full">
                 <h2 className="text-base font-800 text-foreground mb-4">{_("Main Office Location")}</h2>
-                <p className="text-sm text-muted-foreground mb-5">
+                <p className="text-sm text-muted-foreground mb-5 min-h-[2.5rem]">
                   {_("Aralvaimozhi, Kanyakumari District, Tamil Nadu — 629 301")}
                 </p>
                 {/* Map embed placeholder */}
-                <div className="w-full h-64 rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
+                <div className="w-full h-64 mt-auto rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
                   <div className="text-center">
                     <p className="text-sm font-600 text-muted-foreground mb-2">
                       {_("Aralvaimozhi, Kanyakumari District, Tamil Nadu")}
@@ -119,19 +119,19 @@ export default function ContactPage({ locale = 'en' }: { locale?: Locale }) {
                 </div>
               </ScrollReveal>
 
-              <ScrollReveal delay={1}>
+              <ScrollReveal delay={1} className="flex flex-col h-full">
                 <h2 className="text-base font-800 text-foreground mb-4">{_("Branch Office Location")}</h2>
-                <p className="text-sm text-muted-foreground mb-5">
+                <p className="text-sm text-muted-foreground mb-5 min-h-[2.5rem]">
                   {_("Kalluthotti - Marthandam Rd, Marthandam, Unnamalaikadai, Tamil Nadu — 629 165")}
                 </p>
                 {/* Map embed placeholder */}
-                <div className="w-full h-64 rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
+                <div className="w-full h-64 mt-auto rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
                   <div className="text-center">
                     <p className="text-sm font-600 text-muted-foreground mb-2">
                       {_("Marthandam, Kanyakumari District, Tamil Nadu")}
                     </p>
                     <a
-                      href="https://maps.app.goo.gl/2whf2eEDufEqSfZw9?g_st=iw"
+                      href="https://maps.app.goo.gl/2whf2eEDufEqSfZw9"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-outline-dark text-xs"

@@ -1,5 +1,4 @@
 import React from 'react';
-import Link from '@/components/LocaleLink';
 import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
@@ -153,9 +152,9 @@ export default function ContactInfo({ locale = 'en' }: { locale?: Locale }) {
           <p className="text-xs text-primary-foreground/65 mb-4 leading-relaxed">
             {_("Use our quote request form for lightning protection, earthing, surge protection, or wind energy requirements.")}
           </p>
-          <Link href="/contact" className="btn-primary w-full justify-center text-xs">
+          <a href="#enquiry-form" className="btn-primary w-full justify-center text-xs">
             {_("Request a Quote")}
-          </Link>
+          </a>
         </div>
       </ScrollReveal>
     </div>

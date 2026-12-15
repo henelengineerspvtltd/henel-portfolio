@@ -171,4 +171,6 @@ export const ta: Record<string, string> = {
   "Yes. Henel Engineers installs rooftop and commercial solar panel systems in India — from site survey and design through installation and commissioning — and provides solar panel maintenance and servicing.": "ஆம். ஹெனல் இன்ஜினியர்ஸ் இந்தியாவில் வீட்டுக் கூரை மற்றும் வணிக சோலார் பேனல் அமைப்புகளை நிறுவுகிறது — தள ஆய்வு, வடிவமைப்பு முதல் நிறுவல், இயக்கம் வரை — மேலும் சோலார் பேனல் பராமரிப்பு மற்றும் சர்வீஸும் வழங்குகிறது.",
   "Is there a government subsidy for rooftop solar in India?": "இந்தியாவில் கூரை சோலாருக்கு அரசு மானியம் உள்ளதா?",
   "Central government schemes such as PM Surya Ghar: Muft Bijli Yojana provide financial assistance for eligible residential rooftop solar systems. Eligibility and amounts can change, so check the official scheme portal for current details.": "PM சூர்ய கர்: முஃப்த் பிஜ்லி யோஜனா போன்ற மத்திய அரசுத் திட்டங்கள், தகுதியான வீட்டுக் கூரை சோலார் அமைப்புகளுக்கு நிதி உதவி வழங்குகின்றன. தகுதியும் தொகையும் மாறக்கூடும் என்பதால், தற்போதைய விவரங்களுக்கு அதிகாரப்பூர்வத் திட்ட இணையதளத்தைப் பார்க்கவும்.",
+  "Please enter a valid phone number.": "சரியான தொலைபேசி எண்ணை உள்ளிடவும்.",
+  "Send Enquiry via WhatsApp Instead": "அதற்கு பதிலாக WhatsApp மூலம் விசாரணையை அனுப்பவும்",
 };

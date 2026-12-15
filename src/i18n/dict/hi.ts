@@ -171,4 +171,6 @@ export const hi: Record<string, string> = {
   "Yes. Henel Engineers installs rooftop and commercial solar panel systems in India — from site survey and design through installation and commissioning — and provides solar panel maintenance and servicing.": "हाँ। हेनेल इंजीनियर्स भारत में रूफ़टॉप और व्यावसायिक सोलर पैनल सिस्टम लगाती है — साइट सर्वे और डिज़ाइन से लेकर इंस्टॉलेशन और कमीशनिंग तक — और सोलर पैनल रखरखाव व सर्विसिंग भी देती है।",
   "Is there a government subsidy for rooftop solar in India?": "क्या भारत में रूफ़टॉप सोलर के लिए सरकारी सब्सिडी है?",
   "Central government schemes such as PM Surya Ghar: Muft Bijli Yojana provide financial assistance for eligible residential rooftop solar systems. Eligibility and amounts can change, so check the official scheme portal for current details.": "पीएम सूर्य घर: मुफ़्त बिजली योजना जैसी केंद्र सरकार की योजनाएँ पात्र आवासीय रूफ़टॉप सोलर सिस्टम के लिए आर्थिक सहायता देती हैं। पात्रता और राशि बदल सकती है, इसलिए ताज़ा जानकारी के लिए योजना का आधिकारिक पोर्टल देखें।",
+  "Please enter a valid phone number.": "कृपया सही फ़ोन नंबर दर्ज करें।",
+  "Send Enquiry via WhatsApp Instead": "इसके बजाय WhatsApp पर पूछताछ भेजें",
 };
