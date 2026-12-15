@@ -183,7 +183,7 @@ function buildEmailContent(data: EnquiryPayload) {
 
 async function sendViaResend(
   apiKey: string,
-  toEmail: string,
+  toEmails: string[],
   fromEmail: string,
   data: EnquiryPayload
 ): Promise<{ ok: boolean; error?: string }> {
@@ -196,7 +196,7 @@ async function sendViaResend(
     },
     body: JSON.stringify({
       from: fromEmail,
-      to: [toEmail],
+      to: toEmails,
       reply_to: data.email,
       subject,
       html,
@@ -350,7 +350,11 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const toEmail = (process.env.CONTACT_TO_EMAIL || DEFAULT_TO_EMAIL).trim();
+    const toEmails = (process.env.CONTACT_TO_EMAIL || DEFAULT_TO_EMAIL)
+      .split(',')
+      .map((e) => e.trim())
+      .filter(Boolean);
+    const primaryToEmail = toEmails[0] || DEFAULT_TO_EMAIL;
     const fromEmail = (process.env.CONTACT_FROM_EMAIL || DEFAULT_FROM_EMAIL).trim();
     const resendKey = process.env.RESEND_API_KEY?.trim();
     const web3FormsKey = process.env.WEB3FORMS_ACCESS_KEY?.trim();
@@ -360,7 +364,7 @@ export async function POST(req: NextRequest) {
 
     // 1. Primary: Resend API (Free 3,000 emails/mo)
     if (resendKey) {
-      const r = await sendViaResend(resendKey, toEmail, fromEmail, data).catch((err) => ({
+      const r = await sendViaResend(resendKey, toEmails, fromEmail, data).catch((err) => ({
         ok: false,
         error: err instanceof Error ? err.message : 'Resend network error',
       }));
@@ -383,7 +387,7 @@ export async function POST(req: NextRequest) {
     }
 
     // 3. Backup fallback: FormSubmit server-side (strict boolean/"true" verification)
-    const fsRes = await sendViaFormSubmitBackup(toEmail, data).catch((err) => ({
+    const fsRes = await sendViaFormSubmitBackup(primaryToEmail, data).catch((err) => ({
       ok: false,
       error: err instanceof Error ? err.message : 'FormSubmit network error',
     }));
