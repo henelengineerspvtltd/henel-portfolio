@@ -87,16 +87,26 @@ export default function WindmillPage({ locale = 'en' }: { locale?: Locale }) {
         <WindmillCoverage locale={locale} />
         <WindmillWhyChooseUs locale={locale} />
 
-        {/* Cross-link to Lightning Protection division */}
+        {/* Cross-links to key windmill resources and Lightning Protection division */}
         <section className="py-14 bg-background border-t border-border" aria-label={_("Related service")}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p className="text-sm text-muted-foreground mb-4">
-              {_("Also looking for lightning protection or earthing systems?")}
+            <p className="text-sm text-muted-foreground mb-5">
+              {_("Explore windmill spare parts, technical guides, or our lightning protection division.")}
             </p>
-            <Link href="/lightning-protection" className="btn-outline-dark inline-flex">
-              {_("View Lightning Protection & Earthing Services")}
-              <Icon name="ArrowRightIcon" size={16} variant="outline" />
-            </Link>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <Link href="/windmill-spare-parts" className="btn-outline-dark inline-flex">
+                {_("Windmill Spare Parts Supply")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/guides/wind-turbine-gearbox-repair-or-replace" className="btn-outline-dark inline-flex">
+                {_("Gearbox Repair vs Replace Guide")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/lightning-protection" className="btn-outline-dark inline-flex">
+                {_("View Lightning Protection & Earthing Services")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+            </div>
           </div>
         </section>
 

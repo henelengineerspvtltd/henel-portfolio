@@ -200,14 +200,14 @@ export function organizationSchema() {
         telephone: COMPANY_PHONE_1,
         contactType: 'sales',
         areaServed: ['IN'],
-        availableLanguage: ['en', 'ta'],
+        availableLanguage: ['en', 'ta', 'hi'],
       },
       {
         '@type': 'ContactPoint',
         telephone: COMPANY_PHONE_2,
         contactType: 'customer service',
         areaServed: ['IN'],
-        availableLanguage: ['en', 'ta'],
+        availableLanguage: ['en', 'ta', 'hi'],
       },
     ],
   };
@@ -247,15 +247,42 @@ export function localBusinessSchema() {
     email: COMPANY_EMAIL,
     priceRange: '$$',
     hasMap: 'https://maps.app.goo.gl/eG8yo7BKjg6gK9xe8',
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: 8.2572,
+      longitude: 77.5295,
+    },
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '09:00',
+        closes: '18:00',
+      },
+    ],
     address: REGISTERED_OFFICE,
     areaServed: AREA_SERVED,
     knowsAbout: KNOWS_ABOUT,
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Henel Engineers Products & Services',
+      itemListElement: [
+        offerCatalog('Lightning Protection & Earthing', LIGHTNING_SERVICE_OFFERS, '/lightning-protection'),
+        offerCatalog('Windmill Operation & Maintenance', WINDMILL_SERVICE_OFFERS, '/windmill'),
+        offerCatalog('Solar Energy', SOLAR_SERVICE_OFFERS, '/solar-panel-installation'),
+      ],
+    },
     department: [
       {
         '@type': 'LocalBusiness',
         name: `${COMPANY_NAME} — Branch Office`,
         telephone: COMPANY_PHONE_2,
         hasMap: 'https://maps.app.goo.gl/2whf2eEDufEqSfZw9',
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: 8.308,
+          longitude: 77.2248,
+        },
         address: BRANCH_OFFICE,
       },
     ],

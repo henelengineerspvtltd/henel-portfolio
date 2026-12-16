@@ -173,4 +173,7 @@ export const ta: Record<string, string> = {
   "Central government schemes such as PM Surya Ghar: Muft Bijli Yojana provide financial assistance for eligible residential rooftop solar systems. Eligibility and amounts can change, so check the official scheme portal for current details.": "PM சூர்ய கர்: முஃப்த் பிஜ்லி யோஜனா போன்ற மத்திய அரசுத் திட்டங்கள், தகுதியான வீட்டுக் கூரை சோலார் அமைப்புகளுக்கு நிதி உதவி வழங்குகின்றன. தகுதியும் தொகையும் மாறக்கூடும் என்பதால், தற்போதைய விவரங்களுக்கு அதிகாரப்பூர்வத் திட்ட இணையதளத்தைப் பார்க்கவும்.",
   "Please enter a valid phone number.": "சரியான தொலைபேசி எண்ணை உள்ளிடவும்.",
   "Send Enquiry via WhatsApp Instead": "அதற்கு பதிலாக WhatsApp மூலம் விசாரணையை அனுப்பவும்",
+  "Explore windmill spare parts, technical guides, or our lightning protection division.": "காற்றாலை உதிரிபாகங்கள், தொழில்நுட்ப வழிகாட்டிகள் அல்லது எங்கள் மின்னல் பாதுகாப்புப் பிரிவைப் பார்க்கவும்.",
+  "Windmill Spare Parts Supply": "காற்றாலை உதிரிபாகங்கள் விநியோகம்",
+  "Gearbox Repair vs Replace Guide": "கியர்பாக்ஸ் பழுதுநீக்கம் vs மாற்றம் வழிகாட்டி",
 };

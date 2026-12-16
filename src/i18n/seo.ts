@@ -464,9 +464,9 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/windmill-erection': {
     en: {
-      title: 'WTG & Windmill Erection, Nacelle Lifting & Commissioning India',
+      title: 'WTG & Windmill Erection, Nacelle Installation Services India',
       description:
-        'End-to-end wind turbine erection across India: tower erection, nacelle & hub lifting, heavy-duty crane arrangement & commissioning (incl. Vestas RRB). 25+ years experience. +91 94432 82312.',
+        'End-to-end erection of wind turbines across India: tower erection, wind turbine nacelle installation services, hub lifting, heavy crane arrangement & commissioning (incl. Vestas RRB). 25+ yrs. +91 94432 82312.',
     },
     ta: {
       title: 'காற்றாலை நிறுவுதல் & கிரேன் சேவை (WTG / Windmill Erection Services)',
@@ -545,9 +545,9 @@ const SEO: Record<string, LocalizedSeo> = {
   // ─────────────────────────────── Product pages (9) ───────────────────────────────
   '/products/topbas-sirius-ese-lightning-arrester': {
     en: {
-      title: 'TOPBAS SIRIUS ESE Lightning Arrester (107 m) — Authorised India Supplier',
+      title: 'TOPBAS SIRIUS ESE Lightning Arrester (107m, 60μs) — Specs & Quote',
       description:
-        'Buy TOPBAS SIRIUS ESE lightning arrester from authorised India supplier: ΔT 60 μs, 304L stainless steel, up to 107 m radius (Level IV), 200 kA tested, NF C 17-102. Imported from Turkey. +91 94432 82312.',
+        'Authorised India supplier of ESE SIRIUS TOPBAS lightning arrester: ΔT 60 μs, 304L stainless steel, up to 107 m protection radius (Level IV), 200 kA tested, NF C 17-102. Request quote: +91 94432 82312.',
     },
     ta: {
       title: 'TOPBAS SIRIUS ESE இடிதாங்கி (107m ஆரம்) — அங்கீகாரம் பெற்ற விநியோகஸ்தர்',
@@ -625,9 +625,9 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/products/gi-earth-rod': {
     en: {
-      title: 'GI Earth Rod (Class B Pipe, 48 mm, 1–3 m) — Supplier India',
+      title: 'GI Earth Rod (GI Rod 48mm Class B Pipe, 1–3m) — Specs & Supplier',
       description:
-        'Heavy-duty Class B GI pipe earthing electrode: 48 mm dia, 3 mm wall thickness, 1 m / 2 m / 3 m lengths. Economical pipe earthing for homes, factories & earth pits across India. +91 94432 82312.',
+        'Class B GI rod / GI earthing pipe electrode: 48 mm dia, 3 mm wall thickness, 1 m / 2 m / 3 m lengths. Economical earthing electrode for homes, factories & earth pits across India. +91 94432 82312.',
     },
     ta: {
       title: 'GI எர்த் ராட் (Class B GI Pipe Earth Rod 48mm, 1–3m) — தமிழ்நாடு',
@@ -987,9 +987,9 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/guides/earth-pit-resistance-value': {
     en: {
-      title: 'Earth Pit Resistance Value: Standard Limits (<1–5 Ω) & Testing Guide',
+      title: 'Earth Pit Resistance Value & Testing Chart (<1–5 Ω, IS 3043)',
       description:
-        'What should your earth pit resistance value be? Quick-reference Ohm targets for homes, factories & lightning arresters, how to test earth pits & ways to lower high soil resistance.',
+        'Standard earth pit value & testing limits in Ohms for homes, factories, electrical panels & lightning arresters. Step-by-step earth pit testing procedure & ways to lower high soil resistance.',
     },
     ta: {
       title: 'எர்த் பிட் மின்தடை மதிப்பு (Earth Pit Resistance Value) & சோதனை வழிகாட்டி',

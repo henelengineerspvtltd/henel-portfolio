@@ -129,7 +129,7 @@ export default function HomeServices({ locale = 'en' }: { locale?: Locale }) {
 
                   <Link
                     href={d.more.href}
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-800"
+                    className="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-800"
                     style={{ color: d.color }}
                   >
                     {d.more.label}
