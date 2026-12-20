@@ -6,10 +6,10 @@ import type { Locale } from '@/i18n/config';
 import { t, tr } from '@/i18n/translate';
 
 const stats = [
-  { icon: 'CalendarIcon', value: '25+', label: 'Years of Industry Experience' },
-  { icon: 'DocumentCheckIcon', value: '30+', label: 'Active CMC Contracts' },
-  { icon: 'turbine', value: '7+', label: 'WTG Makes Supported' },
-  { icon: 'ClockIcon', value: '24x7', label: 'Breakdown Support' },
+  { icon: 'turbine', value: '500+', label: 'WTGs Serviced Across India' },
+  { icon: 'CalendarIcon', value: '225 kW–5 MW', label: 'Multi-Brand WTG Capacity' },
+  { icon: 'DocumentCheckIcon', value: '30+', label: 'Active COAMC / CMC Contracts' },
+  { icon: 'ClockIcon', value: '24x7', label: 'Breakdown & Crane Team' },
 ];
 
 function StatIcon({ icon }: { icon: string }) {
@@ -42,10 +42,10 @@ export default function WindmillExperience({ locale = 'en' }: { locale?: Locale 
               {_("Henel Engineers is an experienced wind energy service provider specializing in Wind Turbine Generator (WTG) operation, maintenance, breakdown services and technical support.")}
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              {_("With more than 25 years of experience in the industry, our team brings together skilled mechanical, electrical and technical professionals supported by dedicated field manpower and service vehicles.")}
+              {_("With 25+ years of experience and 500+ WTGs serviced from 225 kW up to 5 MW across Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58–G97), Enercon / Wind World, ReGen Vensys, Nordex, and GE, our team combines mechanical, electrical, blade, E-Lab electronics, and dedicated heavy crane specialists under one roof.")}
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              {_("Today, we manage 30+ active Comprehensive Maintenance Contracts (CMC), supporting reliable wind turbine operation and timely maintenance across our service regions.")}
+              {_("Today, we manage 30+ active COAMC / AOMC (Comprehensive & Annual Maintenance Contracts) and execute Major Component Replacements (MCR) with our own crane team across Tamil Nadu and pan-India wind belts.")}
             </p>
           </ScrollReveal>
 

@@ -63,21 +63,21 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/windmill': {
     en: {
-      title: 'Windmill Maintenance (WTG O&M), Gearbox & Blade Repair India',
+      title: 'Windmill Maintenance Tamil Nadu (225 kW–5 MW) | 500+ WTGs, MCR & Crane',
       description:
-        '25+ years in wind energy, 30+ active CMCs & 7+ WTG makes supported across India. Gearbox overhaul, blade repair, in-nacelle generator rewinding, spares & 24x7 breakdown support. +91 94432 82312.',
+        '500+ WTGs serviced (225 kW–5 MW) from Aralvaimozhi (Muppandal): COAMC/AOMC, gearbox overhaul, MCR crane team, E-Lab PCB & blade repair for Vestas, NEG Micon, Suzlon, Gamesa & Enercon. +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை பராமரிப்பு (Windmill Maintenance), கியர்பாக்ஸ் & பிளேடு பழுதுநீக்கம்',
+      title: 'காற்றாலை பராமரிப்பு தமிழ்நாடு (225 kW–5 MW) | 500+ WTGs, MCR & கிரேன்',
       description:
-        '25+ ஆண்டு அனுபவம், 30+ நடப்பு CMC ஒப்பந்தங்கள், 7+ WTG வகைகள். காற்றாலை கியர்பாக்ஸ் (Gearbox Repair), பிளேடு, ஜெனரேட்டர் ரீவைண்டிங், உதிரிபாகங்கள் & 24x7 பழுது உதவி. +91 94432 82312.',
-      h1: 'காற்றாலை இயக்கம் & பராமரிப்பு (Windmill Operation & Maintenance)',
+        'ஆரல்வாய்மொழி (முப்பந்தல்) தலைமையகம்: 500+ காற்றாலைகள் (225 kW–5 MW), COAMC/AOMC, கியர்பாக்ஸ், MCR கிரேன் குழு, E-Lab PCB & பிளேடு பழுதுநீக்கம் — Vestas, NEG Micon, Suzlon, Gamesa. +91 94432 82312.',
+      h1: 'காற்றாலை இயக்கம் & பராமரிப்பு (Windmill Operation & Maintenance — 225 kW–5 MW)',
     },
     hi: {
-      title: 'पवनचक्की रखरखाव (Windmill Maintenance), गियरबॉक्स और ब्लेड मरम्मत | India',
+      title: 'पवनचक्की रखरखाव तमिलनाडु व भारत (225 kW–5 MW) | 500+ WTGs, MCR व क्रेन',
       description:
-        'पवन ऊर्जा में 25+ वर्ष, 30+ सक्रिय CMC और 7+ WTG मेक। विंड टर्बाइन गियरबॉक्स मरम्मत (Gearbox Repair), ब्लेड पैचिंग, जनरेटर रिवाइंडिंग, स्पेयर पार्ट्स और 24x7 ब्रेकडाउन सहायता। +91 94432 82312।',
-      h1: 'पवनचक्की संचालन और रखरखाव (Windmill Operation & Maintenance)',
+        '500+ WTG सेवा (225 kW–5 MW): COAMC/AOMC, गियरबॉक्स ओवरहॉल, इन-हाउस MCR क्रेन टीम, E-Lab PCB और ब्लेड मरम्मत — Vestas, NEG Micon, Suzlon, Gamesa व Enercon के लिए 24x7 सहायता। +91 94432 82312।',
+      h1: 'पवनचक्की संचालन और रखरखाव (Windmill Operation & Maintenance — 225 kW–5 MW)',
     },
   },
 
@@ -364,21 +364,21 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/wind-turbine-gearbox-repair': {
     en: {
-      title: 'Wind Turbine Gearbox Repair, Overhaul & Replacement India',
+      title: 'Wind Turbine Gearbox Repair & Overhaul (225 kW–5 MW) Tamil Nadu & India',
       description:
-        'Fast-turnaround wind turbine gearbox repair, bearing/shaft/gear replacement, hydraulic installation, in-tower servicing & crane removal across India. 25+ yrs, 7+ WTG makes. +91 94432 82312.',
+        '500+ WTGs serviced: Wind turbine gearbox repair, workshop overhaul, in-tower bearing replacement & MCR crane swaps (225 kW–5 MW) for Vestas, NEG Micon, Suzlon, Gamesa & Enercon. +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (Wind Turbine Gearbox Repair)',
+      title: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (225 kW–5 MW Gearbox Repair)',
       description:
-        'இந்தியா முழுவதும் காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் (Windmill Gearbox Repair & Overhaul), பேரிங்/ஷாஃப்ட்/கியர் மாற்றம், ஹைட்ராலிக் பொருத்தம் & கோபுரத்திலேயே சர்வீஸ். 24x7 உதவி. +91 94432 82312.',
-      h1: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (Wind Turbine Gearbox Repair)',
+        '500+ WTGs அனுபவம்: 225 kW–5 MW காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம், பேரிங்/ஷாஃப்ட் மாற்றம், MCR கிரேன் குழு & கோபுரத்திலேயே சர்வீஸ் — Vestas, NEG Micon, Suzlon, Gamesa. +91 94432 82312.',
+      h1: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (Wind Turbine Gearbox Repair — 225 kW–5 MW)',
     },
     hi: {
-      title: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (Wind Turbine Gearbox Repair) | India',
+      title: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (225 kW–5 MW Gearbox Repair) | India',
       description:
-        'भारत में पवनचक्की गियरबॉक्स मरम्मत (Windmill Gearbox Repair & Overhaul), बेयरिंग/शाफ़्ट/गियर बदलाव, हाइड्रोलिक इंस्टॉलेशन और इन-टावर सर्विसिंग। 25+ वर्ष अनुभव, 24x7 सहायता। +91 94432 82312।',
-      h1: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (Wind Turbine Gearbox Repair)',
+        '500+ WTG अनुभव: 225 kW–5 MW पवनचक्की गियरबॉक्स मरम्मत, वर्कशॉप ओवरहॉल, इन-टावर सर्विस और MCR क्रेन टीम — Vestas, NEG Micon, Suzlon, Gamesa व Enercon के लिए। +91 94432 82312।',
+      h1: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (Wind Turbine Gearbox Repair — 225 kW–5 MW)',
     },
   },
 
@@ -479,6 +479,106 @@ const SEO: Record<string, LocalizedSeo> = {
       description:
         'टावर इरेक्शन, नैसेल व हब इंस्टॉलेशन, हैवी-ड्यूटी क्रेन व्यवस्था और कमीशनिंग (Vestas RRB अनुभव सहित) — पूरे भारत में WTG इरेक्शन सेवाएँ। 25+ वर्ष अनुभव। +91 94432 82312।',
       h1: 'पवनचक्की इरेक्शन और इंस्टॉलेशन (Windmill Erection & Installation)',
+    },
+  },
+
+  '/wind-turbine-major-component-replacement': {
+    en: {
+      title: 'Wind Turbine Major Component Replacement (MCR) & Crane Team (225 kW–5 MW)',
+      description:
+        'Dedicated crane & rigging team for WTG Major Component Replacement (MCR) across Tamil Nadu & India: gearbox, generator, main shaft, rotor & single-blade removal (225 kW–5 MW). 500+ WTGs serviced. +91 94432 82312.',
+    },
+    ta: {
+      title: 'காற்றாலை முக்கிய பாகங்கள் மாற்றம் (WTG MCR) & கனரக கிரேன் சேவை (225 kW–5 MW)',
+      description:
+        'சொந்த கனரக கிரேன் குழுவுடன் காற்றாலை MCR சேவை: கியர்பாக்ஸ், ஜெனரேட்டர், மெயின் ஷாஃப்ட், ரோட்டர் & ஒற்றை பிளேடு அகற்றுதல் (225 kW–5 MW). முப்பந்தல், உடுமலைப்பேட்டை & இந்தியா முழுவதும். +91 94432 82312.',
+      h1: 'காற்றாலை முக்கிய பாகங்கள் மாற்றம் (MCR) & கனரக கிரேன் சேவை',
+    },
+    hi: {
+      title: 'विंड टर्बाइन मेजर कंपोनेंट रिप्लेसमेंट (WTG MCR) और क्रेन टीम (225 kW–5 MW)',
+      description:
+        'इन-हाउस हैवी क्रेन व रिगिंग टीम के साथ WTG MCR सेवाएँ: गियरबॉक्स, जनरेटर, मेन शाफ़्ट, रोटर और सिंगल-ब्लेड रिमूवल (225 kW–5 MW)। 500+ WTG अनुभव। +91 94432 82312।',
+      h1: 'विंड टर्बाइन मेजर कंपोनेंट रिप्लेसमेंट (MCR) और हैवी क्रेन सेवाएँ',
+    },
+  },
+
+  '/wind-turbine-electronics-lab-pcb-repair': {
+    en: {
+      title: 'Wind Turbine Electronics Lab (E-Lab): PCB, Control Card & SCR Repair',
+      description:
+        'Component-level WTG Electronics Lab (E-Lab) repair & standby PCBs: nacelle control cards, SCR thyristor triggers & inverters for Vestas 225 kW, NEG Micon NM 48/82, Gamesa 850 kW, Suzlon & ReGen. +91 94432 82312.',
+    },
+    ta: {
+      title: 'காற்றாலை எலக்ட்ரானிக்ஸ் லேப் (WTG E-Lab) — PCB, கண்ட்ரோல் கார்டு & SCR பழுதுநீக்கம்',
+      description:
+        'Vestas 225 kW, NEG Micon NM 48/82, Gamesa 850 kW, Suzlon & ReGen காற்றாலை PCB, நாசெல் கண்ட்ரோல் கார்டு, SCR தைரிஸ்டர் & இன்வெர்ட்டர் பழுதுநீக்கம் — மாற்று Standby PCB வசதியுடன். +91 94432 82312.',
+      h1: 'காற்றாலை எலக்ட்ரானிக்ஸ் லேப் (E-Lab): PCB & கண்ட்ரோல் கார்டு பழுதுநீக்கம்',
+    },
+    hi: {
+      title: 'विंड टर्बाइन इलेक्ट्रॉनिक्स लैब (WTG E-Lab) — PCB, कंट्रोल कार्ड और SCR मरम्मत',
+      description:
+        'Vestas 225 kW, NEG Micon NM 48/82, Gamesa 850 kW, Suzlon व ReGen के लिए नैसेल कंट्रोल कार्ड, SCR थायरिस्टर ट्रिगर और इन्वर्टर PCB मरम्मत — स्टैंडबाय PCB सुविधा के साथ। +91 94432 82312।',
+      h1: 'विंड टर्बाइन इलेक्ट्रॉनिक्स लैब (E-Lab): PCB और कंट्रोल कार्ड मरम्मत',
+    },
+  },
+
+  '/multi-brand-wtg-models-serviced': {
+    en: {
+      title: 'Multi-Brand Wind Turbine Models Serviced (225 kW–5 MW) | 500+ WTGs India',
+      description:
+        '500+ WTGs serviced (225 kW to 5 MW): Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58–G97), Enercon (E-48/E-53), ReGen, Nordex & GE. +91 94432 82312.',
+    },
+    ta: {
+      title: 'பல பிராண்ட் காற்றாலை மாடல்கள் (225 kW–5 MW WTG Models) — 500+ WTGs சேவை',
+      description:
+        '500+ காற்றாலைகள் (225 kW–5 MW): Vestas, Vestas RRB, NEG Micon (NM 48/82), Suzlon (S33–S120), Gamesa / Siemens Gamesa, Enercon (E-48/E-53), ReGen & GE பராமரிப்பு. +91 94432 82312.',
+      h1: 'நாங்கள் பராமரிக்கும் பல பிராண்ட் காற்றாலை மாடல்கள் (225 kW – 5 MW WTGs)',
+    },
+    hi: {
+      title: 'मल्टी-ब्रांड विंड टर्बाइन मॉडल सेवा (225 kW–5 MW WTGs) | 500+ WTGs भारत',
+      description:
+        '500+ WTG सेवा (225 kW से 5 MW): Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa, Enercon (E-48/E-53), ReGen, Nordex व GE। +91 94432 82312।',
+      h1: 'मल्टी-ब्रांड विंड टर्बाइन मॉडल सेवा (225 kW से 5 MW तक)',
+    },
+  },
+
+  '/windmill-maintenance-muppandal-aralvaimozhi': {
+    en: {
+      title: 'Windmill Maintenance in Muppandal, Aralvaimozhi, Kayathar & Surandai',
+      description:
+        'Aralvaimozhi HQ in the Muppandal wind belt since 1999: 500+ WTGs serviced (225 kW–5 MW). COAMC/AOMC, gearbox overhaul, MCR crane team, E-Lab PCB & 24x7 breakdown across Kayathar, Kovilpatti & Surandai.',
+    },
+    ta: {
+      title: 'முப்பந்தல், ஆரல்வாய்மொழி, கயத்தாறு & சுரண்டை காற்றாலை பராமரிப்பு (Muppandal O&M)',
+      description:
+        '1999 முதல் ஆரல்வாய்மொழி (முப்பந்தல்) தலைமையகம்: 500+ WTGs (225 kW–5 MW), COAMC/AOMC, கியர்பாக்ஸ், MCR கிரேன் குழு & 24x7 பழுது உதவி — கயத்தாறு, கோவில்பட்டி, சுரண்டை & வள்ளியூர். +91 94432 82312.',
+      h1: 'முப்பந்தல், ஆரல்வாய்மொழி, கயத்தாறு & சுரண்டை காற்றாலை பராமரிப்பு',
+    },
+    hi: {
+      title: 'मुप्पंदल, आरलवाइमोझी, कयात्तार और सुरंडै में पवनचक्की रखरखाव (South TN Wind Belt)',
+      description:
+        '1999 से आरलवाइमोझी (मुप्पंदल विंड बेल्ट) मुख्यालय: 500+ WTGs (225 kW–5 MW), COAMC/AOMC, गियरबॉक्स ओवरहॉल, MCR क्रेन टीम और 24x7 ब्रेकडाउन सहायता — कयात्तार, कोविलपट्टी व सुरंडै। +91 94432 82312।',
+      h1: 'मुप्पंदल, आरलवाइमोझी, कयात्तार और सुरंडै में पवनचक्की रखरखाव',
+    },
+  },
+
+  '/windmill-maintenance-udumalpet-palladam-coimbatore': {
+    en: {
+      title: 'Windmill Maintenance in Udumalpet, Gudimangalam, Palladam & Dharapuram',
+      description:
+        'Multi-brand WTG O&M (225 kW–5 MW) across Udumalpet, Gudimangalam, Palladam, Dharapuram, Pollachi & Kambam: COAMC/AOMC, gearbox overhaul, MCR crane team, blade & E-Lab PCB repair. +91 94432 82312.',
+    },
+    ta: {
+      title: 'உடுமலைப்பேட்டை, குடிமங்கலம், பல்லடம் & தாராபுரம் காற்றாலை பராமரிப்பு (West TN)',
+      description:
+        'உடுமலைப்பேட்டை, குடிமங்கலம், பல்லடம், தாராபுரம், பொள்ளாச்சி & கம்பம் காற்றாலைகளுக்கு 225 kW–5 MW COAMC/AOMC, கியர்பாக்ஸ், MCR கிரேன் குழு, பிளேடு & E-Lab PCB பழுதுநீக்கம். +91 94432 82312.',
+      h1: 'உடுமலைப்பேட்டை, குடிமங்கலம், பல்லடம் & தாராபுரம் காற்றாலை பராமரிப்பு',
+    },
+    hi: {
+      title: 'उदुमलपेट, गुडीमंगलम, पल्लडम और धारापुरम में पवनचक्की रखरखाव (Coimbatore–Tiruppur)',
+      description:
+        'उदुमलपेट, गुडीमंगलम, पल्लडम, धारापुरम, पोलाची व कंबम विंड बेल्ट में 225 kW–5 MW WTG O&M: COAMC/AOMC, गियरबॉक्स ओवरहॉल, MCR क्रेन टीम और E-Lab PCB मरम्मत। +91 94432 82312।',
+      h1: 'उदुमलपेट, गुडीमंगलम, पल्लडम और धारापुरम में पवनचक्की रखरखाव',
     },
   },
 

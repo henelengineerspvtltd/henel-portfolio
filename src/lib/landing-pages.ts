@@ -736,119 +736,120 @@ export const landingPages: LandingPage[] = [
   {
     slug: 'windmill-maintenance-contract',
     division: 'wind',
-    navLabel: 'Windmill AMC / CMC',
-    metaTitle: 'Wind Turbine Maintenance: AMC & CMC',
+    navLabel: 'Windmill COAMC / CMC',
+    metaTitle: 'Wind Turbine O&M: COAMC, AOMC & CMC (225 kW–5 MW)',
     metaDescription:
-      'Windmill maintenance contracts (CMC / AMC) across India: scheduled and corrective work, 24x7 breakdown support, 7+ WTG makes. 30+ active CMCs.',
+      '500+ WTGs serviced across India (225 kW to 5 MW): Comprehensive (COAMC/CMC) & Annual (AOMC/AMC) windmill O&M for Vestas, NEG Micon, Suzlon, Gamesa, Enercon & ReGen with 24x7 breakdown & crane team.',
     keywords: [
       'wind turbine maintenance services',
       'wind turbine maintenance company',
       'windmill service companies',
       'WTG repair and services',
       'windmill maintenance contract',
+      'COAMC wind turbine',
+      'AOMC wind turbine',
       'windmill AMC',
       'windmill CMC',
       'wind turbine annual maintenance contract',
       'wind turbine O&M contract',
-      'windmill maintenance company',
-      'windmill service provider Tamil Nadu',
-      'windmill maintenance Karnataka',
-      'wind turbine maintenance services India',
-      'WTG O&M services',
+      'windmill maintenance company Tamil Nadu',
+      'windmill service provider Muppandal Aralvaimozhi',
+      'windmill maintenance Udumalpet Palladam',
+      'multi brand WTG O&M India',
+      'WTG O&M services 225 kW to 5 MW',
       'windmill operation and maintenance',
-      'windmill service near me',
     ],
     eyebrow: 'Wind Energy Division',
-    h1: 'Windmill Maintenance Contracts (CMC / AMC)',
+    h1: 'Windmill Maintenance Contracts (COAMC / AOMC / CMC)',
     intro:
-      'Henel Engineers Pvt. Ltd. manages 30+ active Comprehensive Maintenance Contracts (CMC) for wind turbines across India, keeping windmills generating with scheduled and corrective maintenance, 24x7 breakdown support and a multi-disciplinary team under one roof.',
-    alsoKnownAs: ['wind turbine generator (WTG) maintenance', 'wind turbine maintenance services', 'WTG repair and services','पवन चक्की (pawan chakki)','காற்றாலை (kaatraalai)'],
+      'Henel Engineers Pvt. Ltd. has serviced 500+ wind turbines (225 kW to 5 MW) and manages 30+ active Comprehensive Operation & Maintenance Contracts (COAMC / CMC) and Annual Maintenance Contracts (AOMC / AMC) across India — backed by our in-house crane team, gearbox overhaul workshop, electronics lab (E-Lab) and 24x7 breakdown teams.',
+    alsoKnownAs: ['COAMC / AOMC wind turbine O&M', 'wind turbine generator (WTG) maintenance', 'multi-brand WTG O&M (225 kW–5 MW)', 'पवन चक्की रखरखाव (pawan chakki)', 'காற்றாலை பராமரிப்பு (kaatraalai)'],
     heroImage: '/assets/images/windmill/tower-technician.jpg',
     heroAlt: 'Technician on a wind turbine tower carrying out maintenance against a cloudy sky',
     highlights: [
-      { value: '30+', label: 'Active CMC contracts' },
-      { value: '25+', label: 'Years of experience' },
-      { value: '7+', label: 'WTG makes supported' },
-      { value: '24x7', label: 'Breakdown support' },
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: '225 kW–5 MW', label: 'Turbine capacity range' },
+      { value: '30+', label: 'Active COAMC / CMC contracts' },
+      { value: '24x7', label: 'Breakdown & crane support' },
     ],
     offers: [
-      'Scheduled (preventive) maintenance',
-      'Corrective maintenance & fault diagnosis',
-      '24x7 breakdown support',
-      'Major component repair',
-      'Spare parts supply',
-      'Performance monitoring & reporting',
+      'Comprehensive (COAMC / CMC) & Annual (AOMC / AMC) contracts',
+      'Preventive & corrective maintenance (225 kW to 5 MW)',
+      'Major Component Replacement (MCR) with in-house crane team',
+      'Gearbox workshop overhaul & generator rewinding',
+      'Electronics Lab (E-Lab) PCB & control card repair',
+      '24x7 breakdown support & spare parts supply',
     ],
     sections: [
       {
-        heading: 'What a windmill maintenance contract covers',
+        heading: 'What a COAMC / AOMC windmill maintenance contract covers',
         paragraphs: [
-          'A Comprehensive Maintenance Contract (CMC) — often searched for as a windmill AMC — puts the ongoing operation and maintenance of your wind turbine in the hands of one experienced provider. Henel Engineers combines scheduled and corrective maintenance with on-site technical assessment, fault diagnosis and performance reporting, so issues are found early and machines return to generation quickly.',
+          'A Comprehensive Operation & Maintenance Contract (COAMC / CMC) or Annual Operation & Maintenance Contract (AOMC / AMC) puts routine service, troubleshooting, and major component reliability under one experienced engineering team. Henel Engineers covers multi-brand WTGs from 225 kW legacy turbines up to 5 MW modern machines across Vestas, Vestas RRB, NEG Micon, Suzlon, Gamesa / Siemens Gamesa, Enercon / Wind World, ReGen Powertech, Nordex, and GE.',
         ],
       },
       {
         heading: 'Why wind turbine owners choose Henel Engineers',
         paragraphs: [],
         bullets: [
-          '25+ years of hands-on experience in the wind energy sector',
-          '30+ active Comprehensive Maintenance Contracts',
-          'Mechanical, electrical and technical experts under one roof',
-          'Skilled technicians and adequate vehicles for field operations',
-          '24x7 breakdown support for critical failures',
-          'A to Z windmill services — from routine maintenance to major repairs',
+          '25+ years of hands-on wind energy experience with 500+ WTGs serviced',
+          '30+ active Comprehensive Maintenance Contracts (COAMC / CMC)',
+          'Full multi-brand WTG support from 225 kW up to 5 MW capacity',
+          'Dedicated in-house heavy crane & rigging team for Major Component Replacement (MCR)',
+          'In-house gearbox overhaul, generator rewinding, blade care & E-Lab PCB repair',
+          'Rapid response across Aralvaimozhi, Muppandal, Kayathar, Surandai, Udumalpet, Gudimangalam, Palladam & pan-India wind belts',
         ],
       },
       {
-        heading: 'Coverage across India',
+        heading: 'Tamil Nadu wind-belt hubs & pan-India coverage',
         paragraphs: [
-          'We provide WTG maintenance and breakdown services across India, supported by experienced technical personnel and the resources required to respond quickly and minimise machine downtime.',
+          'From our headquarters in Aralvaimozhi (Muppandal wind corridor), our field teams serve major wind belts across Tamil Nadu (Muppandal, Aralvaimozhi, Kayathar, Kovilpatti, Surandai, Udumalpet, Gudimangalam, Palladam, Dharapuram, and Kambam) as well as Karnataka (Chitradurga, Gadag), Andhra Pradesh (Anantapur), Maharashtra (Satara, Sangli), Gujarat (Kutch, Jamnagar), and Rajasthan.',
         ],
       },
       {
-        heading: 'Wind turbine maintenance services we provide',
+        heading: 'Complete A-to-Z wind turbine O&M services under one roof',
         paragraphs: [
-          'As a wind turbine maintenance company, Henel Engineers covers routine service and major repairs under one roof. Our multi-disciplinary team looks after the mechanical, electrical and technical sides of the turbine, so you deal with one provider rather than several.',
+          'As a full-service independent wind turbine O&M company, Henel Engineers handles mechanical, electrical, hydraulic, blade, electronics, and heavy crane works without depending on multiple sub-contractors.',
         ],
         bullets: [
-          'Scheduled and corrective maintenance',
-          '24x7 breakdown support',
-          'Gearbox repair, overhaul and replacement',
-          'Generator rewinding, slip ring repair and bearing replacement',
-          'Blade patching and lightning damage repair',
-          'Hydraulic servicing and PCB repair',
-          'Spare parts supply',
+          'Scheduled preventive & corrective WTG maintenance (COAMC / AOMC)',
+          'Major Component Replacement (MCR) & single-blade removal with dedicated crane team',
+          'Gearbox repair, workshop overhaul, in-tower service & replacement (225 kW–5 MW)',
+          'Generator & transformer rewinding, slip ring & sleeve ring replacement',
+          'Blade care, composite patching & lightning damage repair',
+          'Electronics Lab (E-Lab) PCB, control card, SCR thyristor & inverter repair',
+          'Hydraulic unit, pitch cylinder, brake servicing & windmill spare parts supply',
         ],
       },
     ],
     faqs: [
       {
-        question: 'What is a windmill CMC?',
+        question: 'What is the difference between COAMC (CMC) and AOMC (AMC) for wind turbines?',
         answer:
-          'A Comprehensive Maintenance Contract (CMC) is an ongoing agreement under which a service provider takes care of a wind turbine’s operation and maintenance. Henel Engineers currently manages 30+ active CMCs across India.',
+          'A Comprehensive Operation & Maintenance Contract (COAMC / CMC) covers complete ongoing O&M, preventive servicing, fault diagnostics, and broader component support, while an Annual Operation & Maintenance Contract (AOMC / AMC) covers scheduled preventive maintenance and breakdown response with parts billed as required. Henel Engineers offers both tailored to your turbine model.',
       },
       {
-        question: 'Is a windmill AMC the same as a CMC?',
+        question: 'Which wind turbine makes and MW capacities does Henel Engineers maintain?',
         answer:
-          'Both are ongoing maintenance agreements for a wind turbine. A comprehensive contract (CMC) typically covers a broader scope of maintenance and support. Contact Henel Engineers to discuss the scope that suits your machine.',
+          'Henel Engineers has serviced 500+ WTGs from 225 kW up to 5 MW across Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58 850 kW, G80/G87/G97 2 MW+), Enercon / Wind World (E-48/E-53), ReGen Vensys, Nordex, and GE.',
       },
       {
-        question: 'Which wind turbine makes does Henel Engineers maintain?',
+        question: 'Do you have your own crane team for Major Component Replacement (MCR)?',
         answer:
-          'Henel Engineers supports 7+ wind turbine generator (WTG) makes, and its field work includes erection of Vestas RRB wind turbines.',
+          'Yes. Henel Engineers has a dedicated heavy crane and rigging team for Major Component Replacement (MCR) including gearbox, generator, rotor, nacelle, and single-blade removal and refitting.',
       },
       {
-        question: 'Does the contract include breakdown support?',
+        question: 'Which Tamil Nadu wind belts do you cover?',
         answer:
-          'Henel Engineers provides 24x7 breakdown support — field teams are available round the clock to respond to windmill breakdowns and restore machines as quickly as possible.',
+          'Our field teams operate from Aralvaimozhi across Muppandal, Kayathar, Kovilpatti, Surandai (Tenkasi), Udumalpet, Gudimangalam, Palladam, Dharapuram, and Kambam, plus Karnataka, Andhra Pradesh, Maharashtra, Gujarat, and Rajasthan.',
       },
       {
-        question: 'What wind turbine maintenance services do you provide?',
+        question: 'Does the contract include 24x7 breakdown support?',
         answer:
-          'Henel Engineers provides scheduled and corrective maintenance, 24x7 breakdown support, major component repair, spare parts supply, and performance monitoring and reporting for wind turbines across India.',
+          'Yes. Our mechanical, electrical, and electronics field teams are available 24x7 to attend breakdowns and restore turbines to generation quickly.',
       },
-      { question: 'How do I request a windmill maintenance contract?', answer: QUOTE_ANSWER },
+      { question: 'How do I request a windmill COAMC / AOMC quote?', answer: QUOTE_ANSWER },
     ],
-    related: ['wind-turbine-gearbox-repair', 'wind-turbine-blade-repair', 'windmill-generator-rewinding', 'windmill-spare-parts'],
+    related: ['wind-turbine-major-component-replacement', 'wind-turbine-gearbox-repair', 'wind-turbine-electronics-lab-pcb-repair', 'multi-brand-wtg-models-serviced'],
     areaServed: WIND_AREAS,
     serviceType: 'Wind Turbine Operation and Maintenance Contract',
   },
@@ -856,10 +857,13 @@ export const landingPages: LandingPage[] = [
     slug: 'wind-turbine-gearbox-repair',
     division: 'wind',
     navLabel: 'Gearbox Repair',
-    metaTitle: 'Wind Turbine Gearbox Repair',
+    metaTitle: 'Wind Turbine Gearbox Repair & Overhaul (225 kW–5 MW)',
     metaDescription:
-      'Wind turbine gearbox repair, overhaul and complete replacement, with in-tower service where possible, for a range of WTG makes. Call +91 94432 82312.',
+      '500+ WTGs serviced: Wind turbine gearbox repair, workshop overhaul, in-tower bearing replacement & MCR crane exchange (225 kW to 5 MW) for Vestas, NEG Micon, Suzlon, Gamesa & Enercon. +91 94432 82312.',
     keywords: [
+      'wind turbine gearbox repair',
+      'windmill gearbox repair Tamil Nadu',
+      'wind turbine gearbox overhaul 225 kW to 5 MW',
       'in-tower gearbox repair',
       'wind gearbox service in tower',
       'complete gearbox replacement',
@@ -867,132 +871,93 @@ export const landingPages: LandingPage[] = [
       'wind gearbox service',
       'wind turbine gearbox replacement',
       'wind turbine gearbox maintenance',
-      'wind turbine gearbox repair',
-      'windmill gearbox repair',
-      'wind turbine gearbox overhaul',
-      'WTG gearbox repair',
+      'WTG gearbox repair Muppandal Aralvaimozhi',
+      'WTG gearbox overhaul Udumalpet Palladam',
+      'Vestas NEG Micon Suzlon Gamesa gearbox repair',
       'gearbox bearing replacement wind turbine',
-      'windmill gearbox service Tamil Nadu',
       'wind turbine gearbox repair Karnataka',
       'windmill gearbox overhauling',
     ],
     eyebrow: 'Wind Energy Division',
-    h1: 'Wind Turbine Gearbox Repair, Overhaul & Replacement',
+    h1: 'Wind Turbine Gearbox Repair, Workshop Overhaul & Replacement (225 kW – 5 MW)',
     intro:
-      'Henel Engineers Pvt. Ltd. repairs and overhauls wind turbine gearboxes with quick turnaround time — including replacement of bearings, shafts and gears for a range of WTG makes — to reduce downtime and improve reliability.',
-    alsoKnownAs: ['WTG gearbox repair', 'in-tower gearbox service', 'wind gearbox repair', 'wind gearbox service', 'wind turbine gearbox maintenance'],
+      'Henel Engineers Pvt. Ltd. repairs, overhauls, and replaces wind turbine gearboxes from 225 kW up to 5 MW — combining in-tower servicing, complete workshop overhauling, main-shaft and bearing replacement, and our dedicated crane team for Major Component Replacement (MCR) across Vestas, NEG Micon, Suzlon, Gamesa / Siemens Gamesa, Enercon, and ReGen turbines.',
+    alsoKnownAs: ['WTG gearbox repair (225 kW–5 MW)', 'in-tower gearbox service', 'wind gearbox overhaul', 'MCR gearbox replacement', 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம்'],
     heroImage: '/assets/images/windmill/gearbox-repair.jpg',
     heroAlt: 'Wind turbine gearbox and generator assembly lifted by crane during repair and overhaul',
     highlights: [
-      { value: 'Quick', label: 'Turnaround time' },
-      { value: '7+', label: 'WTG makes supported' },
-      { value: 'Hydraulic', label: 'Installation methods' },
-      { value: '24x7', label: 'Breakdown support' },
+      { value: '225 kW–5 MW', label: 'Gearbox capacity range' },
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: 'In-House', label: 'Crane team & MCR rigging' },
+      { value: '24x7', label: 'Breakdown turnaround' },
     ],
     offers: [
-      'Gearbox inspection & fault diagnosis',
-      'Bearing replacement',
-      'Shaft & gear replacement',
-      'Complete gearbox overhaul',
-      'Complete gearbox replacement',
-      'In-tower gearbox repair & service',
-      'Gearbox removal & refitting with crane arrangement',
+      'Gearbox fault diagnosis, borescope & oil/vibration inspection',
+      'In-tower bearing, high-speed shaft & seal replacement',
+      'Complete workshop gearbox overhaul (225 kW to 5 MW)',
+      'Main shaft, planetary stage & helical gear replacement',
+      'Hydraulic shrink-fitting & precision alignment',
+      'Complete gearbox MCR removal & refitting with our crane team',
+      'Gearbox spare parts sourcing & supply',
     ],
     sections: [
       {
-        heading: 'Why wind turbine gearboxes need specialist repair',
+        heading: 'Multi-brand WTG gearbox overhauling from 225 kW to 5 MW',
         paragraphs: [
-          'The gearbox converts the slow rotation of the rotor into the high speed the generator needs, and it carries heavy, constantly changing loads. Worn bearings, damaged gear teeth and lubrication problems are common causes of gearbox failures — and a stopped gearbox means a turbine that is not generating.',
+          'The gearbox carries severe variable rotor loads, making bearing spalling, planetary/helical gear tooth wear, shaft misalignment, and lubrication failure the most common causes of extended WTG downtime. With 500+ WTGs serviced over 25+ years, Henel Engineers handles gearboxes from 225 kW legacy units up to 5 MW multi-megawatt turbines across Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58 850 kW, G80/G87/G97 2 MW+), Enercon / Wind World, ReGen Vensys, Nordex, and GE.',
         ],
       },
       {
-        heading: 'Our gearbox repair process',
+        heading: 'In-tower gearbox service vs. full workshop overhaul',
         paragraphs: [
-          'Henel Engineers carries out complete gearbox inspection, repair and overhaul. We replace bearings, shafts and gears as required and use hydraulic methods for accurate installation, so the gearbox goes back into service reliably and quickly.',
+          'Where damage is confined to the high-speed shaft, intermediate bearings, seals, or lubrication power pack, our technicians perform in-tower gearbox repair without bringing the gearbox down — saving heavy crane mobilization and days of lost generation.',
+          'When full planetary stage, main shaft, or casing work is needed, our dedicated crane team executes safe Major Component Replacement (MCR) de-installation, transports the gearbox for controlled workshop overhauling and hydraulic assembly, and refits and aligns it back in the nacelle.',
         ],
         bullets: [
-          'Replacement of bearings, shafts and gears',
-          'Hydraulic methods for accurate installation',
-          'Reduced downtime and improved reliability',
+          'Replacement of high-speed, intermediate & planetary bearings, shafts and gears',
+          'Hydraulic fitting methods and precision shaft alignment',
+          'Controlled workshop reassembly, lubrication flushing & no-load spin checks',
+          'Dedicated in-house heavy crane & rigging crew for full MCR gearbox swaps',
         ],
       },
       {
-        heading: 'Part of complete windmill maintenance',
+        heading: 'Early warning signs of wind turbine gearbox trouble',
         paragraphs: [
-          'Gearbox work is often combined with generator, hydraulic and electrical servicing. Our multi-disciplinary team and heavy-duty crane arrangement let us handle the whole job, and we can source gearbox spare parts when replacement is needed.',
-        ],
-      },
-      {
-        heading: 'Gearbox repair, overhaul or replacement?',
-        paragraphs: [
-          'A wind turbine gearbox replacement is a major expense, so it pays to find out exactly what has failed before deciding. Many gearbox problems trace back to specific worn parts, which is why every wind gearbox repair we take on starts with inspection and fault diagnosis.',
-          'Where the damage is limited, we replace the affected bearings, shafts or gears. Where wear is more widespread, a complete overhaul may be the better choice, and where repair is not worthwhile we carry out a complete gearbox replacement. When the gearbox has to be taken down, our team handles removal and refitting with a crane arrangement, and we can source gearbox spare parts if they are needed.',
-        ],
-      },
-      {
-        heading: 'Wind turbine gearbox maintenance that prevents failures',
-        paragraphs: [
-          'Regular wind turbine gearbox maintenance helps catch small faults before they become breakdowns. Major component repair is part of our windmill maintenance contracts, so gearbox work can be planned alongside scheduled service. Contact us early if you notice any of these warning signs:',
+          'Planned gearbox maintenance under a COAMC / AOMC contract prevents catastrophic failure. Call our 24x7 field teams across Muppandal, Aralvaimozhi, Kayathar, Surandai, Udumalpet, Gudimangalam, Palladam, or any Indian wind belt as soon as you see:',
         ],
         bullets: [
-          'Unusual noise from the gearbox',
-          'Increased vibration',
-          'Rising oil temperature',
-          'Metal particles in the gearbox oil',
-        ],
-      },
-      {
-        heading: 'In-tower gearbox service',
-        paragraphs: [
-          'Bringing a gearbox down from the nacelle needs a large crane and adds time and cost to a repair. Where the fault allows it, Henel Engineers carries out in-tower gearbox repair and service with the gearbox still in place, which can reduce crane costs and time out of service.',
-          'If the work cannot be done in the tower, we arrange removal and refitting with a crane, so you deal with one team from inspection through to restart.',
+          'Abnormal gearbox noise or metallic knocking in the nacelle',
+          'Rising high-speed or planetary bearing temperatures',
+          'Increased vibration readings or oil cooler overheating',
+          'Metallic wear debris in gearbox oil filters or magnetic plugs',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Can Henel Engineers repair a wind turbine gearbox?',
+        question: 'What wind turbine gearbox capacities and brands does Henel Engineers repair?',
         answer:
-          'Yes. Henel Engineers repairs and overhauls wind turbine gearboxes with quick turnaround time, including replacement of bearings, shafts and gears for a range of WTG makes, using hydraulic methods for accurate installation.',
+          'We repair, overhaul, and replace wind turbine gearboxes from 225 kW up to 5 MW across Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58, G80, G87, G97), Enercon / Wind World, ReGen Vensys, Nordex, and GE turbines.',
       },
       {
-        question: 'What causes wind turbine gearbox failure?',
+        question: 'Can a wind turbine gearbox be repaired in the tower without a heavy crane?',
         answer:
-          'Common causes include bearing wear, gear tooth damage and lubrication problems, made worse by the heavy, variable loads a wind turbine gearbox carries. Regular inspection helps catch problems before they cause a breakdown.',
+          'Yes, wherever the fault is accessible up-tower (such as high-speed shaft bearings, seals, or oil pump/power pack issues). When full planetary or casing work requires lowering the gearbox, our dedicated in-house crane team handles safe MCR removal and refitting.',
       },
       {
-        question: 'Do you supply gearbox spare parts?',
+        question: 'Should a wind turbine gearbox be repaired, overhauled, or replaced?',
         answer:
-          'Yes. Henel Engineers sources and supplies all types of windmill spare parts, including gearbox components.',
+          'We start with thorough inspection and fault diagnosis. Isolated bearing or gear wear can be repaired in-tower or overhauled at a fraction of new gearbox cost; complete gearbox exchange is carried out when structural housing or multi-stage damage makes overhaul uneconomical.',
       },
       {
-        question: 'Should a wind turbine gearbox be repaired or replaced?',
+        question: 'Do you supply wind turbine gearbox spare parts?',
         answer:
-          'It depends on what has failed. Worn bearings, shafts or gears can often be replaced individually, a complete overhaul can restore a gearbox with wider wear, and a complete replacement is available when repair is not worthwhile. Henel Engineers inspects the gearbox first and advises on the most suitable option.',
+          'Yes. We source and supply gearbox bearings, shafts, seals, gears, oil coolers, and lubrication components across multi-brand WTG models.',
       },
-      {
-        question: 'What are the signs of a wind turbine gearbox problem?',
-        answer:
-          'Common warning signs are unusual noise, increased vibration, rising oil temperature and metal particles in the oil. Early inspection can help prevent a bigger failure and longer downtime.',
-      },
-      {
-        question: 'Can you remove and refit a WTG gearbox?',
-        answer:
-          'Yes. Henel Engineers carries out gearbox removal and refitting with a crane arrangement as part of its wind turbine gearbox repair work.',
-      },
-      {
-        question: 'Can a wind turbine gearbox be repaired in the tower?',
-        answer:
-          'Yes, where the fault allows it. Henel Engineers provides in-tower gearbox repair and service with the gearbox still in place. If the job needs the gearbox taken down, we arrange removal and refitting with a crane.',
-      },
-      {
-        question: 'Do you carry out complete wind turbine gearbox replacement?',
-        answer:
-          'Yes. Henel Engineers carries out complete gearbox replacement as well as repair and overhaul, including crane arrangement for removal and refitting.',
-      },
-      { question: 'How do I request gearbox repair?', answer: QUOTE_ANSWER },
+      { question: 'How quickly can your team reach Tamil Nadu wind belts?', answer: 'From our Aralvaimozhi base in the Muppandal corridor, our breakdown and crane teams deploy rapidly across Muppandal, Kayathar, Surandai, Udumalpet, Gudimangalam, Palladam, Dharapuram, and across India.' },
+      { question: 'How do I request wind turbine gearbox repair?', answer: QUOTE_ANSWER },
     ],
-    related: ['windmill-maintenance-contract', 'windmill-generator-rewinding', 'windmill-spare-parts', 'windmill-erection'],
+    related: ['wind-turbine-major-component-replacement', 'windmill-maintenance-contract', 'multi-brand-wtg-models-serviced', 'windmill-spare-parts'],
     areaServed: WIND_AREAS,
     serviceType: 'Wind Turbine Gearbox Repair',
   },
@@ -1453,9 +1418,402 @@ export const landingPages: LandingPage[] = [
       },
       { question: 'How do I request windmill erection services?', answer: QUOTE_ANSWER },
     ],
-    related: ['windmill-maintenance-contract', 'wind-turbine-blade-repair', 'wind-turbine-gearbox-repair', 'windmill-spare-parts'],
+    related: ['wind-turbine-major-component-replacement', 'windmill-maintenance-contract', 'wind-turbine-blade-repair', 'wind-turbine-gearbox-repair'],
     areaServed: WIND_AREAS,
     serviceType: 'Wind Turbine Erection and Installation',
+  },
+  // ───────── Dedicated New Windmill Capability & Tamil Nadu Wind-Belt Pages (5) ─────────
+  {
+    slug: 'wind-turbine-major-component-replacement',
+    division: 'wind',
+    navLabel: 'MCR & Crane Team',
+    metaTitle: 'Wind Turbine MCR & Crane Services (225 kW–5 MW)',
+    metaDescription:
+      'Dedicated crane & rigging team for Wind Turbine Major Component Replacement (MCR) across India: gearbox, generator, main shaft, rotor & single-blade removal (225 kW to 5 MW). 500+ WTGs serviced.',
+    keywords: [
+      'wind turbine major component replacement',
+      'WTG MCR services India',
+      'WTG MCR Tamil Nadu',
+      'windmill crane services Tamil Nadu',
+      'wind turbine crane lifting Muppandal',
+      'single blade removal wind turbine',
+      'gearbox de-installation wind turbine',
+      'wind turbine rotor lifting crane',
+      'windmill heavy lifting team Udumalpet Palladam',
+      'MCR contractor 225 kW to 5 MW',
+    ],
+    eyebrow: 'Wind Energy Division',
+    h1: 'Wind Turbine Major Component Replacement (MCR) & Heavy Crane Services',
+    intro:
+      'Henel Engineers Pvt. Ltd. operates a dedicated heavy crane and rigging team for Wind Turbine Major Component Replacement (MCR) across India — handling safe de-installation, lifting, and re-installation of gearboxes, generators, main shafts, hubs, nacelles, and single blades on 225 kW to 5 MW wind turbines.',
+    alsoKnownAs: ['WTG MCR services', 'wind turbine crane services', 'single-blade removal', 'heavy lifting & rigging (225 kW–5 MW)', 'காற்றாலை கிரேன் சேவை'],
+    heroImage: '/assets/images/windmill/nacelle-erection-1.jpg',
+    heroAlt: 'Heavy crane lifting a major wind turbine component during MCR replacement',
+    highlights: [
+      { value: 'In-House', label: 'Dedicated crane & rigging team' },
+      { value: '225 kW–5 MW', label: 'Turbine lifting capacity' },
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: 'Single-Blade', label: 'Removal & rotor rigging' },
+    ],
+    offers: [
+      'Gearbox de-installation, lifting & refitting (225 kW–5 MW)',
+      'Generator & transformer crane replacement',
+      'Main shaft, bearing housing & yaw gear replacement',
+      'Single-blade removal & full rotor lifting',
+      'Nacelle, hub & tower erection crane packages',
+      'Dedicated lifting jigs, slings & hydraulic tooling',
+    ],
+    sections: [
+      {
+        heading: 'End-to-end Major Component Replacement (MCR) with our own crane team',
+        paragraphs: [
+          'Major Component Replacement (MCR) requires tight coordination between mechanical technicians, crane operators, and rigging crews so wind windows are never wasted. Because Henel Engineers fields an experienced crane and rigging team alongside our mechanical and electrical engineers, you get single-point accountability from site preparation through lift, alignment, and turbine restart.',
+        ],
+        bullets: [
+          'Gearbox removal, workshop overhaul coordination, and precision refitting',
+          'Generator removal, rewinding turnaround, and nacelle re-installation',
+          'Single-blade removal and full 3-blade rotor de-installation & mounting',
+          'Main shaft, main bearing, yaw bearing, and pitch assembly replacements',
+        ],
+      },
+      {
+        heading: 'Multi-brand MCR across 225 kW to 5 MW wind turbines',
+        paragraphs: [
+          'Our crane and MCR crews support legacy and modern multi-megawatt platforms including Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon (S33–S120), Gamesa / Siemens Gamesa (G58 850 kW, G80/G87/G97 2 MW+), Enercon / Wind World (E-48/E-53), ReGen Vensys (1.5 MW), Nordex, and GE turbines across Tamil Nadu, Karnataka, Andhra Pradesh, Maharashtra, Gujarat, and Rajasthan.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Henel Engineers have its own crane and rigging team for WTG MCR?',
+        answer:
+          'Yes. We deploy our dedicated crane and rigging crew together with mechanical and electrical technicians for complete Major Component Replacement (MCR) on 225 kW to 5 MW wind turbines.',
+      },
+      {
+        question: 'Do you perform single-blade removal as well as full rotor lifting?',
+        answer:
+          'Yes. Depending on the turbine model, site pad space, and blade fault, our team performs both single-blade removal and complete rotor de-installation and re-installation.',
+      },
+      {
+        question: 'Which wind belts can your MCR crane team mobilize to?',
+        answer:
+          'From our Aralvaimozhi hub in the Muppandal corridor, we mobilize quickly across Kayathar, Surandai, Udumalpet, Gudimangalam, Palladam, Dharapuram, and wind farms across Karnataka, Andhra Pradesh, Maharashtra, Gujarat, and Rajasthan.',
+      },
+      { question: 'How do I book an MCR crane team?', answer: QUOTE_ANSWER },
+    ],
+    related: ['wind-turbine-gearbox-repair', 'windmill-erection', 'wind-turbine-blade-repair', 'multi-brand-wtg-models-serviced'],
+    areaServed: WIND_AREAS,
+    serviceType: 'Wind Turbine Major Component Replacement and Crane Services',
+  },
+  {
+    slug: 'wind-turbine-electronics-lab-pcb-repair',
+    division: 'wind',
+    navLabel: 'Electronics Lab (E-Lab)',
+    metaTitle: 'Wind Turbine Electronics Lab (E-Lab) & PCB Repair India',
+    metaDescription:
+      'In-house Wind Turbine Electronics Lab (E-Lab): component-level repair & testing of WTG PCBs, nacelle control cards, SCR thyristor triggers & inverters for Vestas, NEG Micon, Suzlon & Gamesa. Standby PCB available.',
+    keywords: [
+      'wind turbine electronics lab',
+      'WTG E-Lab Tamil Nadu',
+      'wind turbine PCB repair',
+      'nacelle control card repair',
+      'SCR thyristor trigger card repair wind turbine',
+      'Vestas 225 kW control card repair',
+      'NEG Micon NM 48 NM 82 PCB repair',
+      'Gamesa 850 kW controller repair',
+      'wind turbine inverter module repair',
+      'standby PCB wind turbine India',
+    ],
+    eyebrow: 'Wind Energy Division',
+    h1: 'Wind Turbine Electronics Lab (E-Lab): PCB, Control Card & Inverter Repair',
+    intro:
+      'Henel Engineers Pvt. Ltd. diagnoses, repairs, and bench-tests wind turbine electronic modules at the component level — covering nacelle control cards, PLC boards, SCR thyristor trigger modules, and converter/inverter drives across 225 kW to 5 MW turbines, with standby PCBs provided to keep turbines generating.',
+    alsoKnownAs: ['WTG E-Lab', 'nacelle controller & PCB repair', 'SCR thyristor trigger repair', 'wind turbine inverter repair', 'காற்றாலை PCB பழுதுநீக்கம்'],
+    heroImage: '/assets/images/windmill/hydraulic-servicing.jpg',
+    heroAlt: 'Wind turbine electronic control and hydraulic components prepared for repair',
+    highlights: [
+      { value: 'Component-Level', label: 'PCB & control card repair' },
+      { value: 'Standby PCB', label: 'Minimizes turbine downtime' },
+      { value: '225 kW–5 MW', label: 'Legacy & modern WTGs' },
+      { value: '500+', label: 'WTGs supported' },
+    ],
+    offers: [
+      'Nacelle & ground controller PCB diagnosis and repair',
+      'SCR thyristor trigger & soft-starter card repair',
+      'Inverter, converter & pitch control module servicing',
+      'Vestas 225 kW & Vestas RRB control system testing',
+      'NEG Micon NM 48/750 kW & NM 82/1650 kW card servicing',
+      'Gamesa 850 kW / 2 MW, Suzlon, Enercon & ReGen electronics repair',
+      'Standby PCB swap while original card is repaired',
+    ],
+    sections: [
+      {
+        heading: 'Component-level WTG electronics diagnostics & repair',
+        paragraphs: [
+          'Replacing OEM control cards and power electronics outright is expensive and often faces long lead times — especially on legacy 225 kW to 1.65 MW turbines. Our electronics repair team traces faults down to failed IGBTs, SCR thyristors, optocouplers, relays, power supplies, and signal stages, restoring boards reliably at a fraction of replacement cost.',
+        ],
+        bullets: [
+          'Vestas 225 kW & Vestas RRB nacelle control cards and processor modules',
+          'NEG Micon NM 48/750 kW & NM 82/1650 kW control panels and thyristor triggers',
+          'Gamesa G58 850 kW & G80/G87/G97 2 MW controller and converter boards',
+          'Suzlon, Enercon / Wind World, ReGen Vensys & multi-brand pitch/yaw PCBs',
+        ],
+      },
+      {
+        heading: 'Standby PCB support to eliminate long wind-season downtime',
+        paragraphs: [
+          'During peak Tamil Nadu wind season (May–September), every stopped day costs significant generation revenue. Wherever compatible boards are available, Henel Engineers supplies a standby PCB so your turbine stays online while we repair and test your original module.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which wind turbine control cards and PCBs can Henel Engineers repair?',
+        answer:
+          'We repair nacelle control cards, ground controller PCBs, SCR thyristor trigger boards, pitch/yaw controller cards, and converter/inverter modules for Vestas (225 kW+), Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Gamesa (850 kW, 2 MW+), Suzlon, Enercon / Wind World, and ReGen turbines.',
+      },
+      {
+        question: 'Do you provide a standby PCB during repair?',
+        answer:
+          'Yes. We provide standby PCBs wherever available so your wind turbine can keep generating while your faulty board is diagnosed and repaired.',
+      },
+      {
+        question: 'Can you troubleshoot electronics faults on-site in the wind farm?',
+        answer:
+          'Yes. Our field electrical and electronics technicians attend breakdowns 24x7 across Muppandal, Aralvaimozhi, Kayathar, Surandai, Udumalpet, Gudimangalam, Palladam, and pan-India sites.',
+      },
+      { question: 'How do I send a faulty WTG PCB for repair?', answer: QUOTE_ANSWER },
+    ],
+    related: ['wind-turbine-hydraulic-pcb-repair', 'multi-brand-wtg-models-serviced', 'windmill-maintenance-contract', 'windmill-spare-parts'],
+    areaServed: WIND_AREAS,
+    serviceType: 'Wind Turbine Electronics Lab and PCB Repair',
+  },
+  {
+    slug: 'multi-brand-wtg-models-serviced',
+    division: 'wind',
+    navLabel: 'WTG Models (225 kW–5 MW)',
+    metaTitle: 'Multi-Brand Wind Turbine Models Serviced (225 kW to 5 MW)',
+    metaDescription:
+      '500+ WTGs serviced across India (225 kW to 5 MW): O&M, COAMC/AOMC, gearbox overhaul, MCR crane & PCB repair for Vestas, NEG Micon, Suzlon, Gamesa, Siemens Gamesa, Enercon & ReGen. +91 94432 82312.',
+    keywords: [
+      'multi brand WTG O&M India',
+      'Vestas RRB maintenance Tamil Nadu',
+      'NEG Micon NM 48 NM 82 maintenance',
+      'Suzlon S66 S82 S88 S97 S111 maintenance',
+      'Gamesa G58 G80 G87 G97 Siemens Gamesa O&M',
+      'Enercon Wind World E48 E53 maintenance',
+      'ReGen Vensys 1.5 MW service Tamil Nadu',
+      'wind turbine maintenance 225 kW to 5 MW',
+      'independent WTG service provider Tamil Nadu',
+    ],
+    eyebrow: 'Wind Energy Division',
+    h1: 'Multi-Brand Wind Turbine Models Serviced (225 kW to 5 MW)',
+    intro:
+      'Henel Engineers Pvt. Ltd. has serviced 500+ wind turbines across India spanning capacities from 225 kW up to 5 MW — delivering independent COAMC/AOMC maintenance, gearbox overhaul, MCR crane work, blade repair, generator rewinding, and E-Lab PCB support across all major OEM platforms.',
+    alsoKnownAs: ['multi-brand WTG service provider', 'Vestas NEG Micon Suzlon Gamesa O&M', '225 kW to 5 MW wind turbine maintenance'],
+    heroImage: '/assets/images/windmill/hero-green-hills.jpg',
+    heroAlt: 'Multi-brand wind turbines operating on green hills in Tamil Nadu',
+    highlights: [
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: '225 kW–5 MW', label: 'Full capacity coverage' },
+      { value: '25+', label: 'Years multi-brand experience' },
+      { value: '30+', label: 'Active COAMC / CMC contracts' },
+    ],
+    offers: [
+      'Vestas & Vestas RRB (225 kW, 500 kW, 600 kW, 1.65 MW, 2 MW+)',
+      'NEG Micon (NM 48/750 kW, NM 52/900 kW, NM 82/1650 kW)',
+      'Suzlon (S33, S52, S66, S82, S88, S97, S111, S120)',
+      'Gamesa & Siemens Gamesa (G58 850 kW, G80/G87/G97 2 MW, SG 2.x–3.x)',
+      'Enercon / Wind World (E-48 & E-53 800 kW)',
+      'ReGen Powertech (Vensys 1.5 MW), Nordex, GE & modern 3–5 MW WTGs',
+    ],
+    sections: [
+      {
+        heading: 'WTG makes and models supported by Henel Engineers',
+        paragraphs: [
+          'Wind farm owners often operate mixed fleets of legacy sub-MW machines alongside modern 2 MW–5 MW turbines. Instead of juggling multiple OEM service contracts, Henel Engineers provides one experienced Tamil Nadu-based partner across all major makes:',
+        ],
+        bullets: [
+          'Vestas & Vestas RRB: 225 kW, 500 kW, 600 kW, V82 1.65 MW, and 2 MW+ platforms (erection, COAMC, gearbox, generator & control cards)',
+          'NEG Micon: NM 48/750 kW, NM 52/900 kW, and NM 82/1650 kW (nacelle controllers, SCR thyristors, gearbox & blade care)',
+          'Suzlon: S33, S52, S66, S82, S88, S97, S111, and S120 (gearbox overhaul, generator rewinding, hydraulics, MCR & spares)',
+          'Gamesa / Siemens Gamesa: G58 850 kW, G80/G87/G97 2 MW, and SG 2.x–3.x class turbines',
+          'Enercon / Wind World: E-48 and E-53 800 kW turbines (electrical, blade care, yaw/pitch & crane works)',
+          'ReGen Powertech (Vensys 1.5 MW), Nordex, GE, Envision & Senvion turbines up to 5 MW',
+        ],
+      },
+      {
+        heading: 'One team from routine O&M to heavy crane MCR',
+        paragraphs: [
+          'Every make we maintain is backed by our Aralvaimozhi headquarters, dedicated crane team, gearbox overhaul capability, in-nacelle generator rewinding, composite blade technicians, electronics lab (E-Lab), and spare parts sourcing.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can Henel Engineers maintain a mixed wind farm with different turbine brands?',
+        answer:
+          'Yes. Many IPPs and industrial wind owners hold mixed fleets (such as Vestas RRB, NEG Micon, Suzlon, and Gamesa). We cover multiple makes under unified COAMC or AOMC agreements.',
+      },
+      {
+        question: 'Do you service both older 225 kW–850 kW machines and modern 2 MW–5 MW turbines?',
+        answer:
+          'Yes. We have serviced 500+ WTGs ranging from 225 kW legacy turbines (including E-Lab PCB repair and spare parts sourcing) up to modern 5 MW wind turbines.',
+      },
+      { question: 'How do I get a quote for my specific WTG model?', answer: QUOTE_ANSWER },
+    ],
+    related: ['windmill-maintenance-contract', 'wind-turbine-gearbox-repair', 'wind-turbine-major-component-replacement', 'wind-turbine-electronics-lab-pcb-repair'],
+    areaServed: WIND_AREAS,
+    serviceType: 'Multi-Brand Wind Turbine Generator Maintenance',
+  },
+  {
+    slug: 'windmill-maintenance-muppandal-aralvaimozhi',
+    division: 'wind',
+    navLabel: 'Muppandal & Aralvaimozhi Hub',
+    metaTitle: 'Windmill Maintenance in Muppandal, Aralvaimozhi, Kayathar & Surandai',
+    metaDescription:
+      'Headquartered in Aralvaimozhi (Muppandal wind belt) since 1999: 500+ WTGs serviced (225 kW–5 MW). COAMC/AOMC, gearbox overhaul, MCR crane team, E-Lab PCB & 24x7 breakdown across Kayathar, Kovilpatti & Surandai.',
+    keywords: [
+      'windmill maintenance Muppandal',
+      'windmill maintenance Aralvaimozhi',
+      'wind turbine service Kayathar',
+      'windmill repair Surandai Tenkasi',
+      'windmill service Kovilpatti Radhapuram',
+      'WTG O&M South Tamil Nadu',
+      'wind turbine gearbox repair Muppandal',
+      'windmill crane services Aralvaimozhi',
+      'Muppandal wind farm maintenance company',
+    ],
+    eyebrow: 'South Tamil Nadu Wind Belt Hub',
+    h1: 'Windmill Maintenance in Muppandal, Aralvaimozhi, Kayathar & Surandai',
+    intro:
+      'Headquartered directly in Aralvaimozhi inside the Muppandal wind corridor since 1999, Henel Engineers Pvt. Ltd. delivers rapid 24x7 WTG breakdown support, COAMC/AOMC contracts, gearbox overhauls (225 kW–5 MW), E-Lab PCB repairs, blade care, and dedicated MCR crane services across Muppandal, Aralvaimozhi, Kayathar, Kovilpatti, Surandai (Tenkasi), Vallioor, and Radhapuram.',
+    alsoKnownAs: ['Muppandal wind farm O&M', 'Aralvaimozhi WTG service hub', 'Kayathar & Surandai windmill maintenance', 'முப்பந்தல் ஆரல்வாய்மொழி காற்றாலை பராமரிப்பு'],
+    heroImage: '/assets/images/windmill/nacelle-erection-2.jpg',
+    heroAlt: 'Henel Engineers technicians servicing a wind turbine in the Muppandal Aralvaimozhi wind belt',
+    highlights: [
+      { value: 'HQ', label: 'Aralvaimozhi (Muppandal Pass)' },
+      { value: '500+', label: 'WTGs serviced (225 kW–5 MW)' },
+      { value: '24x7', label: 'South TN breakdown response' },
+      { value: 'In-House', label: 'Crane team & MCR support' },
+    ],
+    offers: [
+      'Aralvaimozhi & Muppandal Pass 24x7 WTG breakdown teams',
+      'Kayathar & Kovilpatti wind farm COAMC / AOMC contracts',
+      'Surandai & Shencottah Pass (Tenkasi) gearbox & blade repair',
+      'Vallioor, Panagudi & Radhapuram MCR crane & generator rewinding',
+      'Multi-brand support: Vestas, NEG Micon, Suzlon, Gamesa, Enercon & ReGen',
+    ],
+    sections: [
+      {
+        heading: 'Direct presence in India’s largest wind pass — Muppandal & Aralvaimozhi',
+        paragraphs: [
+          'Located at Kamaraj Nagar, Aralvaimozhi (629301) right beside the Muppandal wind belt, our technicians, service vehicles, spares sourcing, and heavy crane crew reach turbines across Kanyakumari, Tirunelveli, Thoothukudi, and Tenkasi districts faster than outstation contractors — cutting critical peak-season generation loss.',
+        ],
+        bullets: [
+          'Muppandal, Aralvaimozhi, Thovalai & Panagudi wind corridor',
+          'Kayathar, Kovilpatti & Ottapidaram wind farms (Thoothukudi)',
+          'Surandai, Tenkasi, Alangulam & Shencottah Pass wind belt',
+          'Vallioor, Radhapuram & Nanguneri wind farm clusters (Tirunelveli)',
+        ],
+      },
+      {
+        heading: 'Complete services for South Tamil Nadu wind farms (225 kW – 5 MW)',
+        paragraphs: [
+          'Whether you own a single legacy 225 kW / 750 kW turbine in Muppandal or a multi-megawatt 2 MW–5 MW wind farm near Kayathar or Surandai, Henel Engineers handles COAMC/AOMC contracts, gearbox overhauls, MCR crane replacements, single-blade removal, in-nacelle generator rewinding, hydraulic servicing, and E-Lab PCB repair.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is Henel Engineers located in the Muppandal wind belt?',
+        answer:
+          'Our Registered Office and wind operations headquarters is at No.8, 1104 J/64, Kamaraj Nagar, Aralvaimozhi, Kanyakumari District, Tamil Nadu — 629301, directly inside the Muppandal wind corridor.',
+      },
+      {
+        question: 'Do you cover Kayathar, Surandai, Kovilpatti, and Radhapuram wind farms?',
+        answer:
+          'Yes. Our Aralvaimozhi field teams and dedicated crane crew regularly service turbines across Muppandal, Aralvaimozhi, Panagudi, Vallioor, Radhapuram, Kayathar, Kovilpatti, and Surandai (Tenkasi).',
+      },
+      { question: 'How do I call your Muppandal / Aralvaimozhi breakdown team?', answer: QUOTE_ANSWER },
+    ],
+    related: ['windmill-maintenance-udumalpet-palladam-coimbatore', 'wind-turbine-major-component-replacement', 'wind-turbine-gearbox-repair', 'multi-brand-wtg-models-serviced'],
+    areaServed: ['Tamil Nadu', 'India'],
+    serviceType: 'Windmill Maintenance in Muppandal and South Tamil Nadu',
+  },
+  {
+    slug: 'windmill-maintenance-udumalpet-palladam-coimbatore',
+    division: 'wind',
+    navLabel: 'Udumalpet & Palladam Hub',
+    metaTitle: 'Windmill Maintenance in Udumalpet, Gudimangalam, Palladam & Dharapuram',
+    metaDescription:
+      'Multi-brand WTG O&M (225 kW–5 MW) across Udumalpet, Gudimangalam, Palladam, Dharapuram, Pollachi & Kambam: COAMC/AOMC, gearbox overhaul, MCR crane team, blade repair & E-Lab PCB. 500+ WTGs serviced.',
+    keywords: [
+      'windmill maintenance Udumalpet',
+      'windmill maintenance Gudimangalam',
+      'windmill maintenance Palladam',
+      'wind turbine service Dharapuram',
+      'windmill O&M Coimbatore Tiruppur',
+      'wind turbine gearbox repair Udumalpet Palladam',
+      'windmill crane services Gudimangalam',
+      'WTG service Pollachi Sulur Kambam',
+    ],
+    eyebrow: 'West Tamil Nadu Wind Belt Hub',
+    h1: 'Windmill Maintenance in Udumalpet, Gudimangalam, Palladam & Dharapuram',
+    intro:
+      'Henel Engineers Pvt. Ltd. serves wind farms across the Coimbatore–Tiruppur–Theni wind corridor — delivering COAMC/AOMC contracts, gearbox repair & overhaul (225 kW–5 MW), dedicated MCR crane services, blade patching, generator rewinding, and E-Lab PCB support across Udumalpet, Gudimangalam, Palladam, Dharapuram, Pollachi, Sulur, and Kambam.',
+    alsoKnownAs: ['Udumalpet & Gudimangalam WTG service', 'Palladam & Dharapuram windmill O&M', 'Coimbatore–Tiruppur wind belt maintenance', 'உடுமலைப்பேட்டை பல்லடம் காற்றாலை பராமரிப்பு'],
+    heroImage: '/assets/images/windmill/gearbox-repair.jpg',
+    heroAlt: 'Wind turbine gearbox and crane servicing for Tamil Nadu wind farms',
+    highlights: [
+      { value: 'West TN', label: 'Udumalpet–Palladam corridor' },
+      { value: '500+', label: 'WTGs serviced (225 kW–5 MW)' },
+      { value: 'In-House', label: 'MCR crane & rigging team' },
+      { value: '24x7', label: 'Breakdown support' },
+    ],
+    offers: [
+      'Udumalpet & Gudimangalam wind farm COAMC / AOMC contracts',
+      'Palladam, Sultanpet & Sulur gearbox & generator rewinding',
+      'Dharapuram & Kangeyam MCR crane & single-blade removal',
+      'Pollachi & Kambam (Theni) 24x7 breakdown & E-Lab PCB repair',
+      'Multi-brand WTG support: Vestas, NEG Micon, Suzlon, Gamesa, Enercon & ReGen',
+    ],
+    sections: [
+      {
+        heading: 'Dedicated support across the Coimbatore–Tiruppur–Theni wind corridor',
+        paragraphs: [
+          'The Palghat Gap and Kambam Valley corridors power hundreds of industrial captive and IPP wind turbines across Tiruppur, Coimbatore, and Theni districts. Henel Engineers brings 25+ years of Tamil Nadu wind experience (500+ WTGs serviced) directly to your turbines for planned maintenance and emergency breakdowns.',
+        ],
+        bullets: [
+          'Udumalpet & Gudimangalam wind farm belt (Tiruppur)',
+          'Palladam, Sultanpet & Sulur wind corridor (Tiruppur / Coimbatore)',
+          'Dharapuram, Kangeyam & Kundadam wind farms',
+          'Pollachi, Kinathukadavu & Kambam / Theni wind pass',
+        ],
+      },
+      {
+        heading: 'Full mechanical, electrical, blade & crane capabilities (225 kW – 5 MW)',
+        paragraphs: [
+          'From Vestas 225 kW and NEG Micon 750 kW/1.65 MW machines to Suzlon, Gamesa / Siemens Gamesa, Enercon, ReGen, and modern 3 MW–5 MW WTGs, our engineers handle gearbox overhauls, MCR crane exchanges, blade lightning-damage repairs, hydraulic & pitch servicing, E-Lab PCB testing, and spare parts supply.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Henel Engineers service windmills in Udumalpet, Gudimangalam, and Palladam?',
+        answer:
+          'Yes. Our multi-brand field teams and dedicated MCR crane crew serve wind farms across Udumalpet, Gudimangalam, Palladam, Dharapuram, Pollachi, Sulur, and Kambam (Theni).',
+      },
+      {
+        question: 'Can you handle both gearbox overhauls and crane MCR lifts in the Tiruppur–Coimbatore belt?',
+        answer:
+          'Yes. We handle in-tower gearbox repairs as well as complete MCR crane de-installation, overhaul, and refitting for 225 kW to 5 MW turbines.',
+      },
+      { question: 'How do I request WTG service in Udumalpet or Palladam?', answer: QUOTE_ANSWER },
+    ],
+    related: ['windmill-maintenance-muppandal-aralvaimozhi', 'wind-turbine-major-component-replacement', 'wind-turbine-gearbox-repair', 'multi-brand-wtg-models-serviced'],
+    areaServed: ['Tamil Nadu', 'India'],
+    serviceType: 'Windmill Maintenance in Udumalpet and Palladam',
   },
   // ───────────────────────────── Solar energy ─────────────────────────────
   {

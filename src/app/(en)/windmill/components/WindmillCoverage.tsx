@@ -36,7 +36,7 @@ export default function WindmillCoverage({ locale = 'en' }: { locale?: Locale })
               {_("Service Across India")}
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-8">
-              {_("From our base in the Tamil Nadu and Karnataka wind belts, we provide WTG maintenance and breakdown services across India, supported by experienced technical personnel and the resources required to respond quickly and minimize machine downtime.")}
+              {_("From our Aralvaimozhi headquarters in the Muppandal wind belt, our technicians and dedicated crane team cover Tamil Nadu’s key wind corridors — Muppandal, Aralvaimozhi, Kayathar, Kovilpatti, Surandai (Tenkasi), Udumalpet, Gudimangalam, Palladam, Dharapuram, and Kambam — as well as Karnataka (Chitradurga, Gadag), Andhra Pradesh, Maharashtra, Gujarat, and Rajasthan.")}
             </p>
             <div className="grid grid-cols-2 gap-5">
               {tr(points, locale).map((p) => (

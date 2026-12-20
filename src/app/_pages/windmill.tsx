@@ -91,9 +91,29 @@ export default function WindmillPage({ locale = 'en' }: { locale?: Locale }) {
         <section className="py-14 bg-background border-t border-border" aria-label={_("Related service")}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <p className="text-sm text-muted-foreground mb-5">
-              {_("Explore windmill spare parts, technical guides, or our lightning protection division.")}
+              {_("Explore our dedicated windmill services, multi-brand WTG models (225 kW–5 MW), and Tamil Nadu wind-belt hubs.")}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
+              <Link href="/wind-turbine-major-component-replacement" className="btn-outline-dark inline-flex">
+                {_("MCR & Heavy Crane Team")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/wind-turbine-electronics-lab-pcb-repair" className="btn-outline-dark inline-flex">
+                {_("Electronics Lab (E-Lab & PCB)")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/multi-brand-wtg-models-serviced" className="btn-outline-dark inline-flex">
+                {_("WTG Models (225 kW–5 MW)")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/windmill-maintenance-muppandal-aralvaimozhi" className="btn-outline-dark inline-flex">
+                {_("Muppandal & Aralvaimozhi Hub")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
+              <Link href="/windmill-maintenance-udumalpet-palladam-coimbatore" className="btn-outline-dark inline-flex">
+                {_("Udumalpet & Palladam Hub")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
               <Link href="/windmill-spare-parts" className="btn-outline-dark inline-flex">
                 {_("Windmill Spare Parts Supply")}
                 <Icon name="ArrowRightIcon" size={16} variant="outline" />
