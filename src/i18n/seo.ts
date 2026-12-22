@@ -183,21 +183,21 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/faq': {
     en: {
-      title: 'FAQ: Lightning Arresters, Earthing, SPD & Windmill O&M',
+      title: '95+ FAQs & Troubleshooting: Lightning Surge, Electric Shock & Windmill Faults',
       description:
-        'Clear technical answers on ESE vs conventional lightning arresters, TOPBAS SIRIUS radius, chemical earthing, Type 1+2 SPD, windmill CMCs, gearbox repair & solar subsidies.',
+        'Real-world answers for lightning strikes, burnt TV/inverter surges, electric shock from appliances/taps, high earth resistance, windmill gearbox/PCB/blade breakdowns & solar trips. Henel Engineers.',
     },
     ta: {
-      title: 'கேள்வி-பதில்கள் (FAQ) — இடிதாங்கி, எர்த்திங் & காற்றாலை பராமரிப்பு',
+      title: '95+ கேள்வி-பதில்கள் (FAQ): இடிதாங்கி, ஷாக் பிரச்சனை, எர்த்திங் & காற்றாலை பழுதுகள்',
       description:
-        'ESE இடிதாங்கி (Lightning Arrester), எர்த்திங் (Chemical Earthing), Type 1+2 SPD, காற்றாலை CMC & கியர்பாக்ஸ் பழுதுநீக்கம் பற்றிய தெளிவான தொழில்நுட்பப் பதில்கள் — ஹெனல் இன்ஜினியர்ஸ்.',
-      h1: 'அடிக்கடி கேட்கப்படும் கேள்விகள் (Lightning, Earthing & Windmill FAQ)',
+        'மின்னலால் டிவி/இன்வெர்ட்டர் எரிந்தால், பிரிட்ஜ்/குழாயில் ஷாக் அடித்தால், எர்த் மின்தடை அதிகமானால் & காற்றாலை கியர்பாக்ஸ்/PCB/பிளேடு பழுதானால் என்ன செய்வது? 95+ தெளிவான பதில்கள் — ஹெனல் இன்ஜினியர்ஸ்.',
+      h1: 'கேள்வி-பதில்கள் & பிரச்சனைத் தீர்வுகள் (95+ Lightning, Earthing & Windmill FAQs)',
     },
     hi: {
-      title: 'प्रश्नोत्तर (FAQ) — तड़ित चालक, अर्थिंग, SPD और पवनचक्की रखरखाव',
+      title: '95+ प्रश्नोत्तर (FAQ): बिजली गिरना, करंट शॉक, अर्थिंग और पवनचक्की ख़राबी समाधान',
       description:
-        'ESE लाइटनिंग अरेस्टर (Lightning Arrester), केमिकल अर्थिंग (Earthing), Type 1+2 SPD, पवनचक्की CMC और गियरबॉक्स मरम्मत से जुड़े सभी सवालों के आसान जवाब — हेनेल इंजीनियर्स।',
-      h1: 'अक्सर पूछे जाने वाले प्रश्न (Lightning, Earthing & Windmill FAQ)',
+        'बिजली गिरने से TV/इन्वर्टर जलने, फ़्रिज/नल में करंट आने, ज़्यादा अर्थ पिट प्रतिरोध और विंड टर्बाइन गियरबॉक्स/PCB/ब्लेड ख़राबी पर क्या करें? 95+ व्यावहारिक जवाब — हेनेल इंजीनियर्स।',
+      h1: 'प्रश्नोत्तर और समस्या समाधान (95+ Lightning, Earthing & Windmill FAQs)',
     },
   },
 

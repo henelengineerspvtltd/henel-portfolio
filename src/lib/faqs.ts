@@ -13,6 +13,11 @@
  */
 
 import type { FaqItem } from './structured-data';
+import {
+  earthingProblemFaqs,
+  lightningProblemFaqs,
+  windmillProblemFaqs,
+} from './problem-faqs';
 
 export interface FaqCategory {
   id: string;
@@ -300,6 +305,24 @@ export const faqCategories: FaqCategory[] = [
     title: 'Windmill & Wind Turbine Maintenance',
     description: 'WTG operation & maintenance, repairs, spare parts, erection and breakdown support.',
     items: windmillFaqs,
+  },
+  {
+    id: 'lightning-problems',
+    title: 'Lightning Strike & Surge Problems (What to Do)',
+    description: 'Practical answers when lightning strikes nearby, appliances burn, or MCB/RCCB trips in storms.',
+    items: lightningProblemFaqs,
+  },
+  {
+    id: 'earthing-shock-problems',
+    title: 'Earthing, Electric Shock & Voltage Troubleshooting',
+    description: 'Why appliances or taps give shock, high neutral-to-earth voltage, and fixing high earth pit resistance.',
+    items: earthingProblemFaqs,
+  },
+  {
+    id: 'windmill-breakdown-problems',
+    title: 'Windmill Breakdowns, Faults & Solar Troubleshooting',
+    description: 'Urgent steps for gearbox noise/overheating, PCB/SCR faults, blade lightning cracks, hydraulics & solar trips.',
+    items: windmillProblemFaqs,
   },
 ];
 
