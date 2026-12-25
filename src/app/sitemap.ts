@@ -6,10 +6,10 @@ import { locationPages, locationHref } from '@/lib/locations';
 import { guides, guideHref } from '@/lib/guides';
 import { HTML_LANG, LOCALES, localizePath } from '@/i18n/config';
 
-const SITE_CONTENT_UPDATED = '2026-12-22';
-const GUIDES_UPDATED = '2026-12-07';
-const LOCATIONS_ADDED = '2026-12-07';
-const PRODUCTS_UPDATED = '2026-12-07';
+const SITE_CONTENT_UPDATED = '2026-12-25';
+const GUIDES_UPDATED = '2026-12-25';
+const LOCATIONS_ADDED = '2026-12-25';
+const PRODUCTS_UPDATED = '2026-12-25';
 
 const img = (path: string) => (path.startsWith('http') ? path : `${SITE_URL}${path}`);
 

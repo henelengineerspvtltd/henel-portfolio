@@ -949,6 +949,21 @@ export const landingPages: LandingPage[] = [
           'Controlled workshop reassembly, lubrication flushing & no-load spin checks',
           'Dedicated in-house heavy crane & rigging crew for full MCR gearbox swaps',
         ],
+        table: {
+          caption: 'Wind turbine gearbox repair options compared',
+          headers: ['Service Option', 'When Recommended', 'Crane Required', 'Typical Downtime Impact'],
+          rows: [
+            ['In-Tower Gearbox Repair', 'High-speed shaft, bearings, seals or oil pump fault', 'No heavy main crane', 'Shortest — repaired inside the nacelle'],
+            ['Workshop Gearbox Overhaul', 'Planetary/helical gear wear, multi-stage bearing damage', 'Yes (in-house MCR crane team)', 'Lower cost than a new gearbox'],
+            ['Complete Gearbox Replacement', 'Cracked housing or severe multi-stage failure', 'Yes (in-house MCR crane team)', 'Fastest with ready exchange unit'],
+          ],
+        },
+      },
+      {
+        heading: 'Preventive wind turbine gearbox maintenance & oil service',
+        paragraphs: [
+          'Routine wind turbine gearbox maintenance prevents costly unplanned failures during peak wind months. Our O&M teams carry out scheduled gearbox oil sampling and oil changes, filter inspection, borescope gear-tooth checks, shaft alignment verification, and temperature/vibration monitoring across Tamil Nadu and pan-India wind belts.',
+        ],
       },
       {
         heading: 'Early warning signs of wind turbine gearbox trouble',
@@ -1325,6 +1340,22 @@ export const landingPages: LandingPage[] = [
           'Getting the right part quickly is often what decides how long a turbine stays down. As an O&M provider supporting 7+ WTG makes, Henel Engineers sources the spare parts your machine needs and our field teams can install them — so supply and repair come from one partner.',
         ],
         bullets: ['Gearbox components', 'Generator components', 'Hydraulic system components', 'Electrical system components'],
+        table: {
+          caption: 'Windmill spare parts supplied by Henel Engineers',
+          headers: ['WTG Subsystem', 'Common Spare Parts Supplied', 'Field Support'],
+          rows: [
+            ['Gearbox & Drivetrain', 'Bearings, shafts, gears, oil seals, coolers & couplings', 'In-tower fitting & workshop overhaul'],
+            ['Generator & Electrical', 'Slip rings, sleeve rings, carbon brushes, bearings & sensors', 'In-nacelle rewinding & replacement'],
+            ['Hydraulic & Pitch', 'Hydraulic pumps, pitch cylinders, valves, brake pads & hoses', 'On-site pressure testing & servicing'],
+            ['Control & Electronics', 'Control PCBs, SCR thyristors, relays & power supplies', 'E-Lab repair & standby PCB support'],
+          ],
+        },
+      },
+      {
+        heading: 'Multi-brand WTG spare parts across 225 kW to 5 MW',
+        paragraphs: [
+          'We supply wind turbine spare parts for Vestas, Vestas RRB, NEG Micon (NM 48/750, NM 82/1650), Suzlon, Gamesa / Siemens Gamesa, Enercon / Wind World, ReGen Powertech, Nordex, and GE turbines across Tamil Nadu, Karnataka, Andhra Pradesh, Maharashtra, Gujarat, and Rajasthan.',
+        ],
       },
     ],
     faqs: [
@@ -1418,6 +1449,16 @@ export const landingPages: LandingPage[] = [
           'Blade rigging',
           'Start-up and commissioning support',
         ],
+        table: {
+          caption: 'WTG erection & nacelle installation stages',
+          headers: ['Stage', 'Scope of Work', 'Key Focus'],
+          rows: [
+            ['Tower Erection', 'Foundation check, tower section lifting & bolt torquing', 'Vertical alignment & torque verification'],
+            ['Nacelle Installation', 'Heavy crane nacelle lift, yaw-ring seating & drivetrain check', 'Safe rigging & wind-window planning'],
+            ['Hub & Blade Rigging', 'Rotor assembly or single-blade mounting & pitch check', 'Controlled lifting & flange alignment'],
+            ['Commissioning', 'Electrical termination, hydraulic checks & grid synchronization', 'Safe start-up & handover testing'],
+          ],
+        },
       },
     ],
     faqs: [

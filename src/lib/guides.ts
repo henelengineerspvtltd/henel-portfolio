@@ -74,6 +74,15 @@ export const guides: Guide[] = [
           'A lightning risk assessment looks at the building’s size, height, location, use and contents, and decides which protection level is required. Level I is the strictest and Level IV the least strict. Hospitals, buildings with many people, sites with sensitive electronics and sites storing hazardous materials usually need a higher level.',
           'The protection level matters because it changes the protected radius. The same arrester on the same mast covers a smaller area at Level I than at Level IV. That is why published radius figures always state the level and mast height they apply to.',
         ],
+        table: {
+          caption: 'Lightning arrester coverage range by type (Level IV)',
+          headers: ['Arrester Type / Model', 'Protection Radius (Level IV)', 'Typical Application'],
+          rows: [
+            ['Conventional Copper Rod', '5 m', 'Small roofs & compact single structures'],
+            ['UMBRAECO ESE (ΔT 10 µs)', 'Up to 51 m', 'Homes, medium buildings & solar rooftops'],
+            ['TOPBAS SIRIUS ESE (ΔT 60 μs)', 'Up to 107 m (5 m mast)', 'Factories, warehouses, hospitals & campuses'],
+          ],
+        },
       },
       {
         heading: 'ESE lightning arresters: fewer units, larger coverage',
@@ -189,11 +198,12 @@ export const guides: Guide[] = [
           'Always check the value in your specification, or ask your consultant or electrical inspector.',
         ],
         table: {
-          caption: 'General earth resistance targets (confirm with your project specification)',
+          caption: 'General earth pit resistance targets (with grid vs. without grid)',
           headers: ['Application', 'Common Reference Target', 'Recommended Electrode Setup'],
           rows: [
-            ['Lightning protection earth pit', 'Below 10 Ω (widely used target)', 'Copper bonded or GI rod + CARBOMAXX compound'],
-            ['Commercial & industrial electrical earthing', 'Often specified lower than 10 Ω', 'Multiple spaced electrodes + chemical backfill'],
+            ['Standalone lightning protection pit (without grid)', 'Below 10 Ω (widely used target)', 'Copper bonded or GI rod + CARBOMAXX compound'],
+            ['Residential & commercial earth pit (without grid)', 'Typically below 5 Ω per project spec', 'Copper bonded or GI electrode + chemical backfill'],
+            ['Industrial electrical panel / interconnected earth grid', 'Typically below 1–2 Ω (with grid)', 'Multiple bonded electrodes + CARBOMAXX compound'],
             ['Substations, power plants & sensitive electronics', 'Lowest resistance per project spec', 'Interconnected earth grid + copper bonded rods'],
           ],
         },
@@ -244,6 +254,11 @@ export const guides: Guide[] = [
         question: 'How often should an earth pit be tested?',
         answer:
           'Test after installation, then at regular intervals and before the monsoon. Keep a record of each reading so you can spot a rising trend early.',
+      },
+      {
+        question: 'What is the difference between earth pit resistance value with grid and without grid?',
+        answer:
+          'When testing an earth pit without grid (disconnecting the test link to measure a single pit on its own), you see that individual electrode’s resistance. When connected with an interconnected earth grid of multiple pits in parallel, the combined resistance drops significantly — often to below 1–2 ohms on industrial sites.',
       },
       { question: 'How do I get earthing installed or tested?', answer: QUOTE },
     ],

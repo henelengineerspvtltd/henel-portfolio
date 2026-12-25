@@ -10,7 +10,7 @@ const panels = [
   {
     image: '/assets/images/windmill/gearbox-repair.jpg',
     alt: 'Wind turbine gearbox and generator assembly lifted by crane during repair and overhaul',
-    title: 'Gearbox Repair & Overhauling',
+    title: 'Wind Turbine Gearbox Repair & Overhaul',
     href: '/wind-turbine-gearbox-repair',
     desc: 'We repair, overhaul and replace gearboxes with quick turnaround time, including in-tower service and replacement of bearings, shafts and gears for a range of WTG makes.',
     bullets: [
@@ -22,7 +22,7 @@ const panels = [
   {
     image: '/assets/images/windmill/generator-rewinding.jpg',
     alt: 'Wind turbine generator being serviced on site during rewinding work',
-    title: 'Generator & Transformer Rewinding',
+    title: 'Wind Turbine Generator Repair & Rewinding',
     href: '/windmill-generator-rewinding',
     desc: 'Our generator and transformer services include rewinding and bearing replacement, carried out without dismantling the generator from the nacelle wherever possible.',
     bullets: [
@@ -59,7 +59,7 @@ const panels = [
   {
     image: '/assets/images/windmill/nacelle-erection-1.jpg',
     alt: 'Crane erecting a wind turbine tower and rotor during installation',
-    title: 'Windmill Erection & Installation',
+    title: 'WTG Erection & Nacelle Installation',
     href: '/windmill-erection',
     desc: 'From tower erection to commissioning, we provide end-to-end erection and installation services.',
     bullets: [

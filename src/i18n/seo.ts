@@ -224,29 +224,29 @@ const SEO: Record<string, LocalizedSeo> = {
   // ─────────────────────────────── Service landing pages (16) ───────────────────────────────
   '/lightning-arrester': {
     en: {
-      title: 'Lightning Arrester Supply & Installation India | ESE & Copper',
+      title: 'Lightning Arrester Supply & Installation India',
       description:
-        'Lightning arrester (conductor) supply & installation for homes, factories, temples, churches & buildings across India. TOPBAS ESE (up to 107 m) & 100 kA copper rods. Est. 1999. +91 94432 82312.',
+        'Lightning arrester supply & installation for homes, factories, temples & high-rise buildings across India. TOPBAS ESE (51–107 m) & 100 kA copper rods. Est. 1999. +91 94432 82312.',
     },
     ta: {
-      title: 'இடிதாங்கி விலை & நிறுவல் (Lightning Arrester Installation) | தமிழ்நாடு',
+      title: 'இடிதாங்கி விலை, வகைகள் & நிறுவல் (5m–107m)',
       description:
-        'வீடு, தொழிற்சாலை, கோயில், தேவாலயம் & கட்டடங்களுக்கு இடிதாங்கி (Lightning Arrester / Edithangi) விநியோகம் & நிறுவல். TOPBAS ESE (107m) & 100 kA காப்பர் இடிதாங்கி. விலை கேட்க: +91 94432 82312.',
-      h1: 'இடிதாங்கி விநியோகம் & நிறுவல் (Lightning Arrester Installation in India)',
+        'வீடு, தொழிற்சாலை & கோயில்களுக்கு இடிதாங்கி (Edithangi / Lightning Arrester) விலை & நிறுவல்: 5m காப்பர், 51m UMBRAECO & 107m TOPBAS SIRIUS. இலவச விலைப்புள்ளி: +91 94432 82312.',
+      h1: 'இடிதாங்கி விலை, வகைகள் & நிறுவல் (Lightning Arrester in India)',
     },
     hi: {
-      title: 'तड़ित चालक कीमत व इंस्टॉलेशन (Lightning Arrester Installation) | India',
+      title: 'तड़ित चालक (Lightning Arrester) रेंज, कीमत व इंस्टॉलेशन',
       description:
-        'घर, फ़ैक्ट्री, मंदिर, चर्च और इमारतों के लिए तड़ित चालक (Lightning Arrester) की आपूर्ति व इंस्टॉलेशन। TOPBAS ESE (107m) और 100 kA कॉपर रॉड। कोटेशन के लिए कॉल: +91 94432 82312।',
-      h1: 'तड़ित चालक आपूर्ति और इंस्टॉलेशन (Lightning Arrester Installation in India)',
+        'घर, फ़ैक्ट्री और इमारतों के लिए तड़ित चालक (Tarit Chalak / Lightning Arrester): 5m कॉपर रॉड व 51m–107m TOPBAS ESE की रेंज, कीमत कारक और इंस्टॉलेशन। कॉल: +91 94432 82312।',
+      h1: 'तड़ित चालक (Lightning Arrester) रेंज, कीमत और इंस्टॉलेशन',
     },
   },
 
   '/ese-lightning-arrester': {
     en: {
-      title: 'ESE Lightning Arrester Supplier India — TOPBAS SIRIUS (107 m)',
+      title: 'ESE Lightning Arrester — TOPBAS SIRIUS (107 m)',
       description:
-        'Authorised TOPBAS supplier of non-electronic ESE lightning arresters: SIRIUS (ΔT 60 μs, 107 m radius, 200 kA) & UMBRAECO (51 m, CE). NF C 17-102. Pan-India supply & install. +91 94432 82312.',
+        'Authorised India supplier of TOPBAS ESE lightning arresters: SIRIUS (ΔT 60 μs, 107 m radius, 200 kA) & UMBRAECO (51 m, CE). NF C 17-102. Pan-India supply & install. +91 94432 82312.',
     },
     ta: {
       title: 'ESE இடிதாங்கி (TOPBAS SIRIUS ESE Lightning Arrester) — 107m ஆரம்',
@@ -364,18 +364,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/wind-turbine-gearbox-repair': {
     en: {
-      title: 'Wind Turbine Gearbox Repair & Overhaul (225 kW–5 MW) Tamil Nadu & India',
+      title: 'Wind Turbine Gearbox Repair & Replacement (225 kW–5 MW)',
       description:
-        '500+ WTGs serviced: Wind turbine gearbox repair, workshop overhaul, in-tower bearing replacement & MCR crane swaps (225 kW–5 MW) for Vestas, NEG Micon, Suzlon, Gamesa & Enercon. +91 94432 82312.',
+        'Wind turbine gearbox repair, overhaul, maintenance & MCR replacement across India (225 kW–5 MW). 500+ WTGs serviced: Vestas, NEG Micon, Suzlon, Gamesa. 24x7: +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (225 kW–5 MW Gearbox Repair)',
+      title: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் (225 kW–5 MW)',
       description:
         '500+ WTGs அனுபவம்: 225 kW–5 MW காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம், பேரிங்/ஷாஃப்ட் மாற்றம், MCR கிரேன் குழு & கோபுரத்திலேயே சர்வீஸ் — Vestas, NEG Micon, Suzlon, Gamesa. +91 94432 82312.',
       h1: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் & ஓவர்ஹால் (Wind Turbine Gearbox Repair — 225 kW–5 MW)',
     },
     hi: {
-      title: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (225 kW–5 MW Gearbox Repair) | India',
+      title: 'विंड टर्बाइन गियरबॉक्स मरम्मत व ओवरहॉल (225 kW–5 MW)',
       description:
         '500+ WTG अनुभव: 225 kW–5 MW पवनचक्की गियरबॉक्स मरम्मत, वर्कशॉप ओवरहॉल, इन-टावर सर्विस और MCR क्रेन टीम — Vestas, NEG Micon, Suzlon, Gamesa व Enercon के लिए। +91 94432 82312।',
       h1: 'विंड टर्बाइन गियरबॉक्स मरम्मत और ओवरहॉल (Wind Turbine Gearbox Repair — 225 kW–5 MW)',
@@ -384,18 +384,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/wind-turbine-blade-repair': {
     en: {
-      title: 'Wind Turbine Blade Repair, Patching & Lightning Damage India',
+      title: 'Wind Turbine Blade Repair & Patching Services India',
       description:
-        'On-site wind turbine blade patching, composite restoration & lightning strike damage repair across India. Backed by 25+ years wind O&M + dedicated lightning protection expertise. +91 94432 82312.',
+        'On-site wind turbine blade repair, composite patching & lightning damage restoration across India (225 kW–5 MW) with single-blade crane support. 25+ yrs. +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை பிளேடு பழுதுநீக்கம் & பேட்சிங் (Wind Turbine Blade Repair)',
+      title: 'காற்றாலை பிளேடு பழுதுநீக்கம் & பேட்சிங் (Blade Repair)',
       description:
         'தளத்திலேயே காற்றாலை பிளேடு பேட்சிங் (Windmill Blade Patching), மின்னல் சேதப் பழுதுநீக்கம் & ரோட்டர் சீரமைப்பு — 25+ ஆண்டு அனுபவம் & 24x7 பழுது உதவி. +91 94432 82312.',
       h1: 'காற்றாலை பிளேடு பழுதுநீக்கம் & பேட்சிங் (Wind Turbine Blade Repair)',
     },
     hi: {
-      title: 'विंड टर्बाइन ब्लेड मरम्मत और पैचिंग (Wind Turbine Blade Repair) | India',
+      title: 'विंड टर्बाइन ब्लेड मरम्मत और पैचिंग (Blade Repair)',
       description:
         'साइट पर पवनचक्की ब्लेड पैचिंग (Windmill Blade Patching), बिजली से हुए नुकसान की मरम्मत और रोटर बहाली — 25+ वर्ष अनुभव और 24x7 ब्रेकडाउन सहायता। कॉल: +91 94432 82312।',
       h1: 'विंड टर्बाइन ब्लेड मरम्मत और पैचिंग (Wind Turbine Blade Repair)',
@@ -404,21 +404,21 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/windmill-generator-rewinding': {
     en: {
-      title: 'Wind Turbine Generator Rewinding & Bearing Replacement India',
+      title: 'Wind Turbine Generator Repair & Rewinding India',
       description:
-        'In-nacelle wind turbine generator & transformer rewinding, bearing replacement & sleeve/slip ring repair without dismantling from the nacelle wherever possible. 24x7 WTG support India.',
+        'Wind turbine generator repair, in-nacelle rewinding, slip ring & bearing replacement across India (225 kW–5 MW). Save heavy crane costs & cut downtime. 24x7: +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை ஜெனரேட்டர் ரீவைண்டிங் & பேரிங் மாற்றம் (Generator Rewinding)',
+      title: 'காற்றாலை ஜெனரேட்டர் பழுதுநீக்கம் & ரீவைண்டிங்',
       description:
-        'முடிந்தவரை நாசெல்லிலிருந்து இறக்காமல் காற்றாலை ஜெனரேட்டர் & டிரான்ஸ்ஃபார்மர் ரீவைண்டிங் (Windmill Generator Rewinding), பேரிங் & ஸ்லீவ் ரிங் மாற்றம். 24x7 உதவி: +91 94432 82312.',
-      h1: 'காற்றாலை ஜெனரேட்டர் & டிரான்ஸ்ஃபார்மர் ரீவைண்டிங் (Generator Rewinding)',
+        'முடிந்தவரை நாசெல்லிலிருந்து இறக்காமல் காற்றாலை ஜெனரேட்டர் பழுதுநீக்கம் & ரீவைண்டிங் (Wind Generator Repair), பேரிங் & ஸ்லீவ் ரிங் மாற்றம். 24x7 உதவி: +91 94432 82312.',
+      h1: 'காற்றாலை ஜெனரேட்டர் பழுதுநீக்கம் & ரீவைண்டிங் (Generator Repair & Rewinding)',
     },
     hi: {
-      title: 'पवनचक्की जनरेटर रिवाइंडिंग और बेयरिंग बदलाव (Generator Rewinding) | India',
+      title: 'विंड टर्बाइन जनरेटर मरम्मत और रिवाइंडिंग India',
       description:
-        'जहाँ संभव हो नैसेल से उतारे बिना विंड टर्बाइन जनरेटर और ट्रांसफ़ॉर्मर रिवाइंडिंग (Generator Rewinding), बेयरिंग व स्लीव रिंग बदलाव। क्रेन खर्च व डाउनटाइम बचाएँ। +91 94432 82312।',
-      h1: 'विंड टर्बाइन जनरेटर और ट्रांसफ़ॉर्मर रिवाइंडिंग (Generator Rewinding)',
+        'जहाँ संभव हो नैसेल से उतारे बिना विंड टर्बाइन जनरेटर मरम्मत व रिवाइंडिंग (Wind Generator Repair), बेयरिंग व स्लिप रिंग बदलाव। क्रेन खर्च बचाएँ। +91 94432 82312।',
+      h1: 'विंड टर्बाइन जनरेटर मरम्मत और रिवाइंडिंग (Generator Repair & Rewinding)',
     },
   },
 
@@ -444,29 +444,29 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/windmill-spare-parts': {
     en: {
-      title: 'Windmill Spare Parts Supplier India — Gearbox, Electrical & WTG',
+      title: 'Windmill & Wind Turbine Spare Parts Supplier India',
       description:
-        'All types of wind turbine (WTG) spare parts across India: gearbox, generator, hydraulic & electrical components for 7+ WTG makes, backed by on-site installation teams. Call +91 94432 82312.',
+        'Multi-brand windmill spare parts across India: gearbox, generator, hydraulic, blade & PCB spares for Vestas, NEG Micon, Suzlon, Gamesa & Enercon + site install. +91 94432 82312.',
     },
     ta: {
-      title: 'காற்றாலை உதிரிபாகங்கள் விநியோகம் (Windmill Spare Parts Supplier India)',
+      title: 'காற்றாலை உதிரிபாகங்கள் (Windmill Spare Parts India)',
       description:
-        '7+ WTG வகைகளுக்கு அனைத்துக் காற்றாலை உதிரிபாகங்கள் (Windmill Spare Parts): கியர்பாக்ஸ், ஜெனரேட்டர், ஹைட்ராலிக் & மின் பாகங்கள் — தளத்தில் பொருத்தும் சேவையுடன். +91 94432 82312.',
+        'Vestas, NEG Micon, Suzlon, Gamesa & Enercon காற்றாலை உதிரிபாகங்கள் (Windmill Spare Parts): கியர்பாக்ஸ், ஜெனரேட்டர், ஹைட்ராலிக் & PCB பாகங்கள் — தளத்தில் பொருத்தும் சேவையுடன். +91 94432 82312.',
       h1: 'காற்றாலை உதிரிபாகங்கள் விநியோகம் (Windmill Spare Parts Supply)',
     },
     hi: {
-      title: 'पवनचक्की स्पेयर पार्ट्स सप्लायर (Windmill Spare Parts Supplier India)',
+      title: 'पवनचक्की स्पेयर पार्ट्स सप्लायर (Windmill Spare Parts)',
       description:
-        '7+ WTG मेक के लिए सभी पवनचक्की स्पेयर पार्ट्स (Wind Turbine Spare Parts): गियरबॉक्स, जनरेटर, हाइड्रोलिक और इलेक्ट्रिकल पुर्ज़े — साइट इंस्टॉलेशन के साथ। +91 94432 82312।',
+        'Vestas, NEG Micon, Suzlon, Gamesa व Enercon के लिए पवनचक्की स्पेयर पार्ट्स (Wind Turbine Spare Parts): गियरबॉक्स, जनरेटर, हाइड्रोलिक और PCB पुर्ज़े — साइट इंस्टॉलेशन के साथ। +91 94432 82312।',
       h1: 'पवनचक्की स्पेयर पार्ट्स आपूर्ति (Windmill Spare Parts Supply)',
     },
   },
 
   '/windmill-erection': {
     en: {
-      title: 'WTG & Windmill Erection, Nacelle Installation Services India',
+      title: 'WTG Erection & Nacelle Installation Services India',
       description:
-        'End-to-end erection of wind turbines across India: tower erection, wind turbine nacelle installation services, hub lifting, heavy crane arrangement & commissioning (incl. Vestas RRB). 25+ yrs. +91 94432 82312.',
+        'End-to-end erection of wind turbines across India: tower erection, wind turbine nacelle installation services, hub & rotor lifting, heavy crane team & commissioning (225 kW–5 MW). +91 94432 82312.',
     },
     ta: {
       title: 'காற்றாலை நிறுவுதல் & கிரேன் சேவை (WTG / Windmill Erection Services)',
@@ -645,20 +645,20 @@ const SEO: Record<string, LocalizedSeo> = {
   // ─────────────────────────────── Product pages (9) ───────────────────────────────
   '/products/topbas-sirius-ese-lightning-arrester': {
     en: {
-      title: 'TOPBAS SIRIUS ESE Lightning Arrester (107m, 60μs) — Specs & Quote',
+      title: 'TOPBAS SIRIUS ESE Lightning Arrester (107 m, 60 μs)',
       description:
-        'Authorised India supplier of ESE SIRIUS TOPBAS lightning arrester: ΔT 60 μs, 304L stainless steel, up to 107 m protection radius (Level IV), 200 kA tested, NF C 17-102. Request quote: +91 94432 82312.',
+        'Authorised India supplier of ESE SIRIUS TOPBAS lightning arrester: 107 m radius (Level IV), ΔT 60 μs, 304L stainless steel, 200 kA, NF C 17-102. Datasheet & price quote: +91 94432 82312.',
     },
     ta: {
-      title: 'TOPBAS SIRIUS ESE இடிதாங்கி (107m ஆரம்) — அங்கீகாரம் பெற்ற விநியோகஸ்தர்',
+      title: 'TOPBAS SIRIUS ESE இடிதாங்கி (107m, 60μs) — விலை & விவரம்',
       description:
-        'TOPBAS SIRIUS ESE இடிதாங்கி (ESE Lightning Arrester): ΔT 60 μs, 304L ஸ்டெயின்லெஸ் ஸ்டீல், 107m பாதுகாப்பு ஆரம், 200 kA, NF C 17-102. துருக்கி இறக்குமதி — விலை & நிறுவலுக்கு: +91 94432 82312.',
+        'TOPBAS SIRIUS ESE இடிதாங்கி (ESE SIRIUS TOPBAS): ΔT 60 μs, 304L ஸ்டெயின்லெஸ் ஸ்டீல், 107m பாதுகாப்பு ஆரம், 200 kA, NF C 17-102. துருக்கி இறக்குமதி — விலை & நிறுவலுக்கு: +91 94432 82312.',
       h1: 'TOPBAS SIRIUS ESE இடிதாங்கி (ESE Lightning Arrester — 107 m)',
     },
     hi: {
-      title: 'TOPBAS SIRIUS ESE लाइटनिंग अरेस्टर (107m) — अधिकृत सप्लायर भारत',
+      title: 'TOPBAS SIRIUS ESE लाइटनिंग अरेस्टर (107m, 60μs) — India',
       description:
-        'अधिकृत TOPBAS सप्लायर से SIRIUS ESE तड़ित चालक (Lightning Arrester) खरीदें: ΔT 60 μs, 304L स्टेनलेस स्टील, 107m दायरा, 200 kA, NF C 17-102। तुर्की से आयातित। कॉल: +91 94432 82312।',
+        'अधिकृत TOPBAS सप्लायर से ESE SIRIUS TOPBAS तड़ित चालक खरीदें: ΔT 60 μs, 304L स्टेनलेस स्टील, 107m दायरा, 200 kA, NF C 17-102। कीमत व कोटेशन: +91 94432 82312।',
       h1: 'TOPBAS SIRIUS ESE लाइटनिंग अरेस्टर (ESE Lightning Arrester — 107 m)',
     },
   },
@@ -725,18 +725,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/products/gi-earth-rod': {
     en: {
-      title: 'GI Earth Rod (GI Rod 48mm Class B Pipe, 1–3m) — Specs & Supplier',
+      title: 'GI Earth Rod (48 mm Class B Pipe, 1–3 m) — Supplier',
       description:
         'Class B GI rod / GI earthing pipe electrode: 48 mm dia, 3 mm wall thickness, 1 m / 2 m / 3 m lengths. Economical earthing electrode for homes, factories & earth pits across India. +91 94432 82312.',
     },
     ta: {
-      title: 'GI எர்த் ராட் (Class B GI Pipe Earth Rod 48mm, 1–3m) — தமிழ்நாடு',
+      title: 'GI எர்த் ராட் (48mm Class B பைப், 1–3m) — விலை & விவரம்',
       description:
         'Class B GI குழாய் எர்த் ராட் (GI Earth Rod): 48 mm விட்டம், 3 mm தடிமன், 1m / 2m / 3m நீளம். வீடு & தொழிற்சாலை எர்த்திங்கிற்கு சிக்கனமான தேர்வு. விலை & விநியோகம்: +91 94432 82312.',
       h1: 'GI எர்த் ராட் — Class B குழாய் (GI Earth Rod — 48 mm)',
     },
     hi: {
-      title: 'GI अर्थ रॉड (Class B GI Pipe Earth Rod 48mm, 1–3m) | India Supplier',
+      title: 'GI अर्थ रॉड (48mm Class B पाइप, 1–3m) — रेट व सप्लाई',
       description:
         'क्लास B GI पाइप अर्थिंग इलेक्ट्रोड (GI Earth Rod): 48 mm व्यास, 3 mm मोटाई, 1m / 2m / 3m लंबाई। घर, फ़ैक्ट्री और अर्थ पिट के लिए किफ़ायती अर्थिंग रॉड। कॉल: +91 94432 82312।',
       h1: 'GI अर्थ रॉड — क्लास B पाइप (GI Earth Rod — 48 mm)',
@@ -785,18 +785,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/products/earth-pit-cover': {
     en: {
-      title: 'Earth Pit Chamber Cover (6 Inch Polyplastic) — Supplier India',
+      title: 'Earth Pit Chamber Cover (6" Polyplastic) — India',
       description:
-        '6-inch black polyplastic earth pit chamber cover (top 155 mm × bottom 210 mm × height 240 mm), polished finish, Made in India. Easy access for earth pit inspection & testing. +91 94432 82312.',
+        '6-inch black polyplastic earth pit chamber cover (155×210×240 mm), polished finish, Made in India. Easy access for earth pit inspection & testing. Bulk & retail quotes: +91 94432 82312.',
     },
     ta: {
-      title: 'எர்த் பிட் மூடி — 6 அங்குல பாலிபிளாஸ்டிக் (Earth Pit Chamber Cover)',
+      title: '6" எர்த் பிட் சேம்பர் மூடி (Earth Pit Chamber Cover)',
       description:
         '6-inch கருப்பு பாலிபிளாஸ்டிக் எர்த் பிட் சேம்பர் மூடி (Earth Pit Chamber Cover — 155×210×240 mm, இந்தியத் தயாரிப்பு). எர்த் எலக்ட்ரோடு ஆய்வு & மின்தடைச் சோதனைக்கு எளிதான அணுகல். +91 94432 82312.',
       h1: '6-இன்ச் எர்த் பிட் சேம்பர் மூடி (6 Inch Polyplastic Earth Pit Cover)',
     },
     hi: {
-      title: 'अर्थ पिट चैंबर कवर — 6 इंच पॉलीप्लास्टिक (Earth Pit Chamber Cover) | India',
+      title: '6" अर्थ पिट चैंबर कवर (Polyplastic Earth Pit Cover)',
       description:
         '6-इंच काला पॉलीप्लास्टिक अर्थ पिट चैंबर कवर (Earth Pit Chamber Cover — 155×210×240 mm, भारत में निर्मित)। अर्थ इलेक्ट्रोड निरीक्षण व टेस्टिंग के लिए। सप्लाई: +91 94432 82312।',
       h1: '6-इंच अर्थ पिट चैंबर कवर (6 Inch Polyplastic Earth Pit Cover)',
@@ -805,18 +805,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/products/frp-earth-pit-cover': {
     en: {
-      title: 'FRP Earth Pit Cover (10 Inch, Corrosion Resistant) — India Supplier',
+      title: 'FRP Earth Pit Chamber Cover (10", Heavy-Duty) India',
       description:
-        '10-inch heavy-duty corrosion-resistant FRP earth pit chamber cover (top 254 mm × bottom 210 mm × height 240 mm), Made in India. Built for industrial & coastal earthing pits. +91 94432 82312.',
+        '10-inch heavy-duty corrosion-resistant FRP earth pit chamber cover (254×210×240 mm), Made in India. Built for industrial, solar & coastal earth pits. Supplier quotes: +91 94432 82312.',
     },
     ta: {
-      title: 'FRP எர்த் பிட் மூடி — 10 அங்குலம் (10 Inch FRP Earth Pit Cover)',
+      title: '10" FRP எர்த் பிட் மூடி (Heavy-Duty FRP Pit Cover)',
       description:
         'அரிப்பை எதிர்க்கும் 10-inch FRP எர்த் பிட் சேம்பர் மூடி (FRP Earth Pit Chamber Cover — 254×210×240 mm). தொழிற்சாலை & கடலோர எர்த்திங் பிட்டுகளுக்கு நீண்ட ஆயுள். +91 94432 82312.',
       h1: '10-இன்ச் FRP எர்த் பிட் மூடி (10 Inch Corrosion-Resistant FRP Earth Pit Cover)',
     },
     hi: {
-      title: 'FRP अर्थ पिट कवर — 10 इंच जंग-रोधी (10 Inch FRP Earth Pit Cover) | India',
+      title: '10" FRP अर्थ पिट कवर — जंग-रोधी (FRP Pit Cover)',
       description:
         '10-इंच जंग-रोधी FRP अर्थ पिट चैंबर कवर (FRP Earth Pit Cover — 254×210×240 mm, भारत में निर्मित)। औद्योगिक और तटीय अर्थिंग पिट के लिए मज़बूत कवर। कॉल: +91 94432 82312।',
       h1: '10-इंच FRP अर्थ पिट कवर (10 Inch Corrosion-Resistant FRP Earth Pit Cover)',
@@ -1067,58 +1067,58 @@ const SEO: Record<string, LocalizedSeo> = {
   // ─────────────────────────────── Buyer guides (4 existing + 3 new) ───────────────────────────────
   '/guides/how-many-lightning-arresters-does-a-building-need': {
     en: {
-      title: 'How Many Lightning Arresters Does a Building Need? (Radius Guide)',
+      title: 'Lightning Arrester Range (5–107 m) & Quantity Guide',
       description:
-        'Calculate how many lightning arresters your house, factory or apartment needs: Level I–IV risk assessment, ESE (51–107 m) vs conventional (5 m) radius comparison & worked example.',
+        'How much area does a lightning arrester cover? Compare 5 m copper rod vs 51 m UMBRAECO & 107 m TOPBAS SIRIUS ESE range (Level I–IV) to calculate how many units your building needs.',
     },
     ta: {
-      title: 'ஒரு கட்டடத்துக்கு எத்தனை இடிதாங்கி தேவை? (How Many Lightning Arresters)',
+      title: 'இடிதாங்கி தூரம் (5m–107m) & எத்தனை தேவை? — வழிகாட்டி',
       description:
-        'வீடு, தொழிற்சாலை, அடுக்குமாடிக் கட்டடத்துக்கு எத்தனை இடிதாங்கி (Lightning Arrester) தேவை? Level I–IV, ESE (51–107m) vs காப்பர் கம்பி (5m) பாதுகாப்பு ஆரம் & உதாரணக் கணக்கு.',
-      h1: 'ஒரு கட்டடத்துக்கு எத்தனை இடிதாங்கிகள் தேவை? (How Many Lightning Arresters?)',
+        'இடிதாங்கி எவ்வளவு தூரம் பாதுகாக்கும்? காப்பர் கம்பி 5m, UMBRAECO ESE 51m & TOPBAS SIRIUS ESE 107m பாதுகாப்பு ஆரம் (Level I–IV) மற்றும் கட்டடத்துக்கு எத்தனை இடிதாங்கி தேவை கணக்கு.',
+      h1: 'இடிதாங்கி எவ்வளவு தூரம் பாதுகாக்கும் & எத்தனை தேவை? (Range & Quantity Guide)',
     },
     hi: {
-      title: 'इमारत में कितने लाइटनिंग अरेस्टर लगेंगे? (How Many Lightning Arresters)',
+      title: 'तड़ित चालक की रेंज (5m–107m) — कितना एरिया कवर करता है?',
       description:
-        'घर, फ़ैक्ट्री या अपार्टमेंट में कितने तड़ित चालक (Lightning Arrester) चाहिए? Level I–IV, ESE (51–107m) बनाम साधारण रॉड (5m) सुरक्षा दायरा तुलना और आसान उदाहरण।',
-      h1: 'इमारत में कितने लाइटनिंग अरेस्टर चाहिए? (How Many Lightning Arresters?)',
+        'तड़ित चालक की रेंज कितनी होती है? कॉपर रॉड 5m, UMBRAECO ESE 51m और TOPBAS SIRIUS ESE 107m तक एरिया कवर करता है। घर, फ़ैक्ट्री और छत के लिए सही रेंज व संख्या जानें।',
+      h1: 'तड़ित चालक की रेंज कितनी होती है और कितने अरेस्टर चाहिए? (5m–107m Guide)',
     },
   },
 
   '/guides/earth-pit-resistance-value': {
     en: {
-      title: 'Earth Pit Resistance Value & Testing Chart (<1–5 Ω, IS 3043)',
+      title: 'Earth Pit Resistance Value Chart (<1–10 Ω) & Testing',
       description:
-        'Standard earth pit value & testing limits in Ohms for homes, factories, electrical panels & lightning arresters. Step-by-step earth pit testing procedure & ways to lower high soil resistance.',
+        'Standard earth pit resistance value chart (with & without grid): <1–2 Ω industrial/grid, <5 Ω general, <10 Ω lightning arrester. 3-point testing method & proven ways to lower high ohms.',
     },
     ta: {
-      title: 'எர்த் பிட் மின்தடை மதிப்பு (Earth Pit Resistance Value) & சோதனை வழிகாட்டி',
+      title: 'எர்த் பிட் மின்தடை மதிப்பு அட்டவணை (<1–10 Ω) & சோதனை',
       description:
-        'எர்த் பிட் மின்தடை (Earth Pit Value / Ohms) எவ்வளவு இருக்க வேண்டும்? வீடு, தொழிற்சாலை & இடிதாங்கி எர்த்திங் அளவுகள், சோதனை முறை மற்றும் அதிக மின்தடையைக் குறைக்கும் வழிகள்.',
+        'எர்த் பிட் மின்தடை (Earth Pit Resistance Value) எவ்வளவு இருக்க வேண்டும்? கிரிட்/தொழிற்சாலை (<1–2 Ω), வீடு (<5 Ω) & இடிதாங்கி (<10 Ω) அளவுகள், சோதனை முறை & குறைக்கும் வழிகள்.',
       h1: 'எர்த் பிட் மின்தடை மதிப்பு என்ன இருக்க வேண்டும்? (Earth Pit Resistance Value)',
     },
     hi: {
-      title: 'अर्थ पिट प्रतिरोध मान (Earth Pit Resistance Value) और टेस्टिंग गाइड',
+      title: 'अर्थ पिट प्रतिरोध मान चार्ट (<1–10 Ω) और टेस्टिंग गाइड',
       description:
-        'अर्थ पिट का मान (Earth Pit Value in Ohms) कितना होना चाहिए? घर, फ़ैक्ट्री और लाइटनिंग अरेस्टर अर्थिंग के लिए मानक सीमा, टेस्टिंग तरीका और प्रतिरोध कम करने के उपाय।',
+        'अर्थ पिट का मान (Earth Pit Value in Ohms — ग्रिड के साथ व बिना ग्रिड) कितना होना चाहिए? इंडस्ट्रियल (<1–2 Ω), घर (<5 Ω), लाइटनिंग अरेस्टर (<10 Ω) मानक और टेस्टिंग तरीका।',
       h1: 'अर्थ पिट का प्रतिरोध मान कितना होना चाहिए? (Earth Pit Resistance Value)',
     },
   },
 
   '/guides/wind-turbine-gearbox-repair-or-replace': {
     en: {
-      title: 'Wind Turbine Gearbox Repair vs. Replace: Decision & Cost Guide',
+      title: 'WTG Gearbox Overhaul vs. Replace: Decision Guide',
       description:
-        'Should you repair, overhaul or replace a wind turbine gearbox? Warning signs, oil & vibration diagnosis, in-tower repair vs crane removal & how to cut WTG downtime in India.',
+        'Should you overhaul or replace a wind turbine gearbox? Warning signs, oil & vibration diagnosis, in-tower bearing repair vs crane removal & how to cut WTG downtime in India.',
     },
     ta: {
-      title: 'காற்றாலை கியர்பாக்ஸ் பழுதுநீக்கம் vs மாற்றுதல் (Gearbox Repair or Replace)',
+      title: 'காற்றாலை கியர்பாக்ஸ்: ஓவர்ஹால் vs முழு மாற்றம் வழிகாட்டி',
       description:
         'காற்றாலை கியர்பாக்ஸை (Wind Turbine Gearbox) பழுதுநீக்கலாமா அல்லது மாற்றலாமா? எச்சரிக்கை அறிகுறிகள், ஆயில்/அதிர்வு ஆய்வு, கோபுரத்திலேயே பழுதுநீக்கம் & செலவு ஒப்பீடு.',
       h1: 'காற்றாலை கியர்பாக்ஸ்: பழுதுநீக்கமா அல்லது மாற்றமா? (Gearbox Repair vs Replace)',
     },
     hi: {
-      title: 'विंड टर्बाइन गियरबॉक्स: मरम्मत या बदलाव? (Gearbox Repair vs Replace Guide)',
+      title: 'WTG गियरबॉक्स ओवरहॉल या बदलाव? — निर्णय गाइड',
       description:
         'पवनचक्की गियरबॉक्स (Wind Turbine Gearbox) की मरम्मत कराएँ या नया बदलवाएँ? चेतावनी संकेत, ऑयल व कंपन जाँच, इन-टावर मरम्मत बनाम क्रेन बदलाव और लागत कारक।',
       h1: 'विंड टर्बाइन गियरबॉक्स: मरम्मत या बदलाव? (Gearbox Repair or Replace)',
@@ -1127,18 +1127,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/guides/lightning-protection-system-cost-factors': {
     en: {
-      title: 'Lightning Protection System Cost in India: Price Factors & Checklist',
+      title: 'Lightning Protection System Cost India: Price Guide',
       description:
         'What decides lightning arrester & LPS installation cost in India? Compare ESE vs conventional cost drivers, roof size, earth pits, SPDs & how to compare contractor quotes fairly.',
     },
     ta: {
-      title: 'இடிதாங்கி விலை & நிறுவல் செலவு (Lightning Arrester Price & Cost in India)',
+      title: 'இடிதாங்கி விலை & நிறுவல் செலவு (Price Guide Tamil Nadu)',
       description:
         'தமிழ்நாடு & இந்தியாவில் இடிதாங்கி விலை (Edithangi / Lightning Arrester Cost) எதைப் பொறுத்தது? ESE vs காப்பர் இடிதாங்கி, எர்த் பிட், SPD & சரியான விலைப்புள்ளி ஒப்பிடும் வழிகாட்டி.',
       h1: 'இடிதாங்கி & மின்னல் பாதுகாப்புச் செலவு காரணிகள் (Lightning Protection System Cost)',
     },
     hi: {
-      title: 'लाइटनिंग अरेस्टर की कीमत और खर्च (Lightning Protection System Cost India)',
+      title: 'तड़ित चालक की कीमत और खर्च (Lightning Arrester Cost)',
       description:
         'भारत में तड़ित चालक (Lightning Arrester Price & Cost) लगाने का खर्च किन बातों पर निर्भर करता है? ESE बनाम कॉपर रॉड, अर्थ पिट, SPD और कोटेशन तुलना गाइड।',
       h1: 'लाइटनिंग प्रोटेक्शन सिस्टम की कीमत और खर्च कारक (LPS Cost in India)',
@@ -1147,18 +1147,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/guides/ese-vs-conventional-lightning-arrester': {
     en: {
-      title: 'ESE vs. Conventional Lightning Arrester: Which Should You Buy?',
+      title: 'ESE vs. Conventional Lightning Arrester Comparison',
       description:
         'Clear comparison of ESE (TOPBAS SIRIUS 107 m, UMBRAECO 51 m) vs conventional copper Franklin rod (5 m) lightning arresters: coverage, standards, maintenance & best building fit.',
     },
     ta: {
-      title: 'ESE vs சாதாரண இடிதாங்கி — எது சிறந்தது? (ESE vs Conventional Arrester)',
+      title: 'ESE vs சாதாரண இடிதாங்கி — எது சிறந்தது? (5m vs 107m)',
       description:
         'ESE இடிதாங்கி (TOPBAS SIRIUS 107m, UMBRAECO 51m) மற்றும் சாதாரண காப்பர் இடிதாங்கி (5m) முழு ஒப்பீடு: பாதுகாப்பு ஆரம், தரநிலைகள், பராமரிப்பு & உங்கள் கட்டடத்துக்கு எது சரி?',
       h1: 'ESE vs சாதாரண இடிதாங்கி — எதைத் தேர்ந்தெடுப்பது? (ESE vs Conventional Arrester)',
     },
     hi: {
-      title: 'ESE बनाम साधारण कॉपर तड़ित चालक (ESE vs Conventional Lightning Arrester)',
+      title: 'ESE बनाम साधारण कॉपर तड़ित चालक (5m vs 107m तुलना)',
       description:
         'ESE लाइटनिंग अरेस्टर (TOPBAS SIRIUS 107m, UMBRAECO 51m) और साधारण कॉपर रॉड (5m) की पूरी तुलना: सुरक्षा दायरा, मानक, रखरखाव और आपकी इमारत के लिए सही चुनाव।',
       h1: 'ESE बनाम साधारण लाइटनिंग अरेस्टर — कौन-सा चुनें? (ESE vs Conventional)',
@@ -1167,18 +1167,18 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/guides/earth-pit-cover-and-earth-rod-buying-guide': {
     en: {
-      title: 'Earth Pit Cover & Earth Rod Buying Guide (Copper vs GI, FRP)',
+      title: 'Earth Rod & Earth Pit Cover Buying Guide (Copper/GI)',
       description:
         'How to choose the right earthing materials in India: Copper bonded (17.2 mm) vs Class B GI pipe (48 mm) earth rods, CARBOMAXX compound, and 6" polyplastic vs 10" FRP earth pit covers.',
     },
     ta: {
-      title: 'எர்த் ராட் & எர்த் பிட் மூடி வாங்கும் வழிகாட்டி (Copper vs GI, FRP Cover)',
+      title: 'எர்த் ராட் & எர்த் பிட் மூடி வாங்கும் வழிகாட்டி (Copper/GI)',
       description:
         'சரியான எர்த்திங் பொருட்களைத் தேர்ந்தெடுப்பது எப்படி? காப்பர் (17.2mm) vs GI எர்த் ராட் (48mm), CARBOMAXX காம்பவுண்ட், 6" பாலிபிளாஸ்டிக் vs 10" FRP எர்த் பிட் மூடி ஒப்பீடு.',
       h1: 'எர்த் ராட் & எர்த் பிட் மூடி வாங்கும் வழிகாட்டி (Earth Rod & Pit Cover Guide)',
     },
     hi: {
-      title: 'अर्थ रॉड और अर्थ पिट कवर खरीद गाइड (Copper vs GI, Polyplastic vs FRP)',
+      title: 'अर्थ रॉड और अर्थ पिट कवर खरीद गाइड (Copper vs GI)',
       description:
         'भारत में सही अर्थिंग सामग्री कैसे चुनें? कॉपर बॉन्डेड (17.2mm) बनाम GI पाइप अर्थ रॉड (48mm), CARBOMAXX कंपाउंड और 6" पॉलीप्लास्टिक बनाम 10" FRP अर्थ पिट कवर की तुलना।',
       h1: 'अर्थ रॉड और अर्थ पिट कवर खरीद गाइड (Earth Rod & Pit Cover Buying Guide)',
@@ -1187,9 +1187,9 @@ const SEO: Record<string, LocalizedSeo> = {
 
   '/guides/wind-turbine-gearbox-and-generator-maintenance-checklist': {
     en: {
-      title: 'Wind Turbine Gearbox & Generator Preventive Maintenance Checklist',
+      title: 'Wind Turbine Maintenance Checklist (Gearbox & Gen)',
       description:
-        'Practical WTG preventive maintenance checklist from 25+ years in India’s wind belts: gearbox oil & bearing checks, in-nacelle generator inspection, hydraulics, PCBs & blade checks.',
+        'Practical wind turbine maintenance checklist from 25+ years in India’s wind belts: gearbox oil & bearing checks, in-nacelle generator inspection, hydraulics, PCBs & blade checks.',
     },
     ta: {
       title: 'காற்றாலை கியர்பாக்ஸ் & ஜெனரேட்டர் பராமரிப்பு சரிபார்ப்புப் பட்டியல் (WTG Checklist)',
@@ -1198,7 +1198,7 @@ const SEO: Record<string, LocalizedSeo> = {
       h1: 'காற்றாலை கியர்பாக்ஸ் & ஜெனரேட்டர் பராமரிப்புப் பட்டியல் (WTG Maintenance Checklist)',
     },
     hi: {
-      title: 'विंड टर्बाइन गियरबॉक्स और जनरेटर रखरखाव चेकलिस्ट (WTG Maintenance Checklist)',
+      title: 'विंड टर्बाइन रखरखाव चेकलिस्ट (Gearbox & Generator)',
       description:
         '25+ वर्षों के अनुभव पर आधारित पवनचक्की रखरखाव चेकलिस्ट: गियरबॉक्स ऑयल व बेयरिंग जाँच, जनरेटर वाइंडिंग व स्लीव रिंग, हाइड्रोलिक, PCB और ब्लेड निरीक्षण।',
       h1: 'विंड टर्बाइन गियरबॉक्स और जनरेटर रखरखाव चेकलिस्ट (WTG Maintenance Checklist)',
