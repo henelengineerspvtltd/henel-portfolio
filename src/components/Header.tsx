@@ -19,6 +19,7 @@ export default function Header() {
     { label: ui.nav.solar, href: '/solar-panel-installation' },
     { label: ui.nav.about, href: '/about' },
     { label: ui.nav.products, href: '/products-and-services' },
+    { label: ui.nav.guides, href: '/guides' },
     { label: ui.nav.contact, href: '/contact' },
   ];
   const [scrolled, setScrolled] = useState(false);

@@ -13,6 +13,8 @@ import ScrollReveal from '@/app/components/ScrollReveal';
 import HomeCTA from '@/app/components/HomeCTA';
 import WindmillFinalCTA from '@/app/(en)/windmill/components/WindmillFinalCTA';
 import { getLandingPage, landingPages, type Division } from '@/lib/landing-pages';
+import { products, productHref } from '@/lib/products';
+import { guides, guideHref } from '@/lib/guides';
 import { serviceSchema, webPageSchema } from '@/lib/structured-data';
 import { withIndiaKeywords } from '@/lib/keywords';
 import { locationPages, locationHref } from '@/lib/locations';
@@ -95,6 +97,26 @@ export default function LandingPage({ slug, locale }: { slug: string; locale: Lo
 
   const theme = THEME[page.division];
   const related = tr(pageEn.related.map(getLandingPage).filter((p): p is NonNullable<typeof p> => Boolean(p)), locale);
+  const matchingProductsEn = products.filter((p) => {
+    if (p.servicePage === pageEn.slug) return true;
+    if (pageEn.slug === 'lightning-arrester' && p.servicePage === 'ese-lightning-arrester') return true;
+    if (
+      pageEn.slug === 'solar-lightning-protection-earthing' &&
+      ['topbas-sirius-ese-lightning-arrester', 'umbraeco-ese-lightning-arrester', 'type-1-2-surge-protection-device', 'carbomaxx-earthing-compound'].includes(p.slug)
+    ) {
+      return true;
+    }
+    return false;
+  });
+  const matchingProducts = tr(matchingProductsEn, locale);
+  const matchingGuides = tr(
+    guides.filter((g) =>
+      pageEn.division === 'wind' || pageEn.division === 'renewable'
+        ? g.category === 'Wind Energy'
+        : g.category === 'Lightning Protection' || g.category === 'Earthing'
+    ),
+    locale
+  );
   const seo = getSeoOverride(`/${page.slug}`, locale);
   const h1 = seo?.h1 ?? page.h1;
   const seoDesc = seo?.description ?? page.metaDescription;
@@ -179,8 +201,65 @@ export default function LandingPage({ slug, locale }: { slug: string; locale: Lo
                       ))}
                     </ul>
                   )}
+                  {s.table && (
+                    <div className="mt-5 overflow-x-auto rounded-xl border border-border bg-card">
+                      <table className="w-full text-left border-collapse text-sm">
+                        {s.table.caption && (
+                          <caption className="px-4 py-3 text-left text-xs font-700 uppercase tracking-wider text-muted-foreground border-b border-border bg-muted/40">
+                            {s.table.caption}
+                          </caption>
+                        )}
+                        <thead>
+                          <tr className="border-b border-border bg-muted/30">
+                            {s.table.headers.map((h) => (
+                              <th key={h} scope="col" className="px-4 py-3 font-800 text-foreground">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-border">
+                          {s.table.rows.map((row, ri) => (
+                            <tr key={ri} className="hover:bg-muted/20">
+                              {row.map((cell, ci) => (
+                                <td key={ci} className={`px-4 py-3 text-foreground/85 ${ci === 0 ? 'font-700 text-foreground' : ''}`}>
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                 </ScrollReveal>
               ))}
+              {matchingProducts.length > 0 && (
+                <ScrollReveal>
+                  <h2 className="text-2xl font-800 text-foreground mb-5">{_("Products we supply for this service")}</h2>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {matchingProducts.map((prod) => (
+                      <Link
+                        key={prod.slug}
+                        href={productHref(prod.slug)}
+                        className="group bg-card border border-border rounded-xl overflow-hidden card-hover flex"
+                      >
+                        <div className="relative w-24 sm:w-28 flex-shrink-0 bg-muted">
+                          <AppImage src={prod.image} alt={prod.imageAlt} fill sizes="112px" className="object-contain p-2.5" />
+                        </div>
+                        <div className="p-4 flex flex-col">
+                          <p className="text-[11px] font-700 uppercase tracking-wider text-muted-foreground mb-1">{prod.category}</p>
+                          <h3 className="text-sm font-800 text-foreground leading-snug mb-2 group-hover:underline">{prod.name}</h3>
+                          <span className="mt-auto text-xs font-700 inline-flex items-center gap-1" style={{ color: theme.color }}>
+                            {_("View details")}
+                            <Icon name="ArrowRightIcon" size={14} variant="outline" className="group-hover:translate-x-1 transition-transform" />
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </ScrollReveal>
+              )}
             </article>
 
             <aside className="flex flex-col gap-6 lg:sticky lg:top-28 self-start w-full">
@@ -220,6 +299,24 @@ export default function LandingPage({ slug, locale }: { slug: string; locale: Lo
                   {_("Request a Quote")}
                 </Link>
               </div>
+              {matchingGuides.length > 0 && (
+                <nav aria-label={_("Helpful guides")} className="bg-card border border-border rounded-xl p-6">
+                  <h2 className="text-xs font-800 uppercase tracking-widest text-muted-foreground mb-4">{_("Technical Guides")}</h2>
+                  <ul className="space-y-3">
+                    {matchingGuides.slice(0, 3).map((g) => (
+                      <li key={g.slug}>
+                        <Link
+                          href={guideHref(g.slug)}
+                          className="group flex items-start gap-2 text-sm font-600 text-foreground hover:underline leading-snug"
+                        >
+                          <Icon name="DocumentTextIcon" size={16} variant="outline" className="flex-shrink-0 mt-0.5 text-muted-foreground" />
+                          <span>{g.h1}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              )}
               <nav aria-label={_("Local service areas")} className="bg-card border border-border rounded-xl p-6">
                 <h2 className="text-xs font-800 uppercase tracking-widest text-muted-foreground mb-4">{_("Near our offices")}</h2>
                 <ul className="flex flex-wrap gap-x-3 gap-y-2">

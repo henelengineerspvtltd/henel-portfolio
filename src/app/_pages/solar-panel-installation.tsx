@@ -9,6 +9,7 @@ import FAQSection from '@/components/FAQSection';
 import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
+import GoogleReviews from '@/app/components/GoogleReviews';
 import { solarLandingPages, SOLAR_IMAGES } from '@/lib/landing-pages';
 import { solarFaqs } from '@/lib/faqs';
 import { serviceSchema, webPageSchema } from '@/lib/structured-data';
@@ -371,6 +372,8 @@ export default function SolarPage({ locale = 'en' }: { locale?: Locale }) {
             </Link>
           </div>
         </section>
+
+        <GoogleReviews locale={locale} source="lightning" />
 
         <FAQSection locale={locale}
           heading="Solar Energy FAQs"

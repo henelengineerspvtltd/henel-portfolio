@@ -128,7 +128,7 @@ export default function RootShell({ locale, children }: { locale: Locale; childr
         <link rel="alternate" type="text/plain" title="LLM-readable site summary" href="/llms.txt" />
       </head>
       <body className="font-sans">
-        <JsonLd data={[organizationSchema(), websiteSchema()]} />
+        <JsonLd data={[organizationSchema(locale), websiteSchema()]} />
         {children}
         <FloatingContact />
 

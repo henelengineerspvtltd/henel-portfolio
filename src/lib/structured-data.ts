@@ -38,7 +38,29 @@ export const SAME_AS = [
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const LOCAL_BUSINESS_ID = `${SITE_URL}/#localbusiness`;
+export const BRANCH_BUSINESS_ID = `${SITE_URL}/#branch-marthandam`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+
+const ORG_DESC: Record<Locale, string> = {
+  en: 'Henel Engineers Pvt. Ltd. supplies and installs lightning protection systems, ESE arresters, earthing solutions and surge protection, installs and services solar panel systems, and provides windmill operation and maintenance services across India.',
+  ta: 'ஹெனல் இன்ஜினியர்ஸ் பிரைவேட் லிமிடெட் (1999 முதல்) இந்தியா முழுவதும் TOPBAS ESE இடிதாங்கி, கெமிக்கல் எர்த்திங், சர்ஜ் பாதுகாப்பு, சோலார் பேனல் நிறுவல் மற்றும் 24x7 காற்றாலை இயக்கம் & பராமரிப்பு சேவைகளை வழங்குகிறது.',
+  hi: 'हेनेल इंजीनियर्स प्रा. लि. (स्थापना 1999) पूरे भारत में TOPBAS ESE तड़ित चालक (लाइटनिंग अरेस्टर), केमिकल अर्थिंग, सर्ज प्रोटेक्शन, सोलर पैनल इंस्टॉलेशन और 24x7 पवनचक्की संचालन व रखरखाव सेवाएँ प्रदान करती है।',
+};
+
+const LOCAL_DESC: Record<Locale, string> = {
+  en: 'Lightning protection systems, ESE lightning arresters, earthing, surge protection, solar panel installation and windmill operation & maintenance services across India. Est. 1999.',
+  ta: 'கன்னியாகுமரி மாவட்டம் ஆரல்வாய்மொழி மற்றும் மார்த்தாண்டம் அலுவலகங்களிலிருந்து 1999 முதல் இடிதாங்கி, எர்த்திங், SPD, சோலார் மற்றும் காற்றாலை பராமரிப்பு சேவைகள்.',
+  hi: 'कन्याकुमारी ज़िले के आरलवाइमोझी व मार्तांडम कार्यालयों से 1999 से लाइटनिंग अरेस्टर, अर्थिंग, SPD, सोलर पैनल इंस्टॉलेशन और पवनचक्की रखरखाव सेवाएँ।',
+};
+
+const OPENING_HOURS = [
+  {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '09:00',
+    closes: '18:00',
+  },
+];
 
 /** Builds an absolute URL from a site-relative path. */
 export function absoluteUrl(path = '/') {
@@ -141,7 +163,7 @@ function offerCatalog(name: string, services: string[], url: string) {
 const AREA_SERVED = [{ '@type': 'Country', name: 'India' }];
 
 /** Root Organization schema — shared across every page via the layout. */
-export function organizationSchema() {
+export function organizationSchema(locale: Locale = 'en') {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -172,8 +194,7 @@ export function organizationSchema() {
     },
     email: COMPANY_EMAIL,
     telephone: COMPANY_PHONE_1,
-    description:
-      'Henel Engineers Pvt. Ltd. supplies and installs lightning protection systems, ESE arresters, earthing solutions and surge protection, installs and services solar panel systems, and provides windmill operation and maintenance services across India.',
+    description: ORG_DESC[locale],
     address: [REGISTERED_OFFICE, BRANCH_OFFICE],
     areaServed: AREA_SERVED,
     knowsAbout: KNOWS_ABOUT,
@@ -234,15 +255,14 @@ export function websiteSchema() {
 }
 
 /** LocalBusiness schema for the registered office — used on the Home and Contact pages. */
-export function localBusinessSchema() {
+export function localBusinessSchema(locale: Locale = 'en') {
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': ['LocalBusiness', 'ElectricalContractor', 'ProfessionalService'],
     '@id': LOCAL_BUSINESS_ID,
     name: COMPANY_NAME,
     alternateName: ['Henel Engineers', 'ஹெனல் இன்ஜினியர்ஸ்', 'हेनेल इंजीनियर्स'],
-    description:
-      'Lightning protection systems, ESE lightning arresters, earthing, surge protection, solar panel installation and windmill operation & maintenance services across India. Est. 1999.',
+    description: LOCAL_DESC[locale],
     image: `${SITE_URL}/assets/images/henel-logo.png`,
     logo: `${SITE_URL}/assets/images/henel-logo.png`,
     url: SITE_URL,
@@ -255,17 +275,10 @@ export function localBusinessSchema() {
     hasMap: 'https://maps.app.goo.gl/eG8yo7BKjg6gK9xe8',
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: 8.2572,
+      latitude: 8.2553,
       longitude: 77.5295,
     },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '09:00',
-        closes: '18:00',
-      },
-    ],
+    openingHoursSpecification: OPENING_HOURS,
     address: REGISTERED_OFFICE,
     areaServed: AREA_SERVED,
     knowsAbout: KNOWS_ABOUT,
@@ -280,15 +293,24 @@ export function localBusinessSchema() {
     },
     department: [
       {
-        '@type': 'LocalBusiness',
-        name: `${COMPANY_NAME} — Branch Office`,
+        '@type': ['LocalBusiness', 'ElectricalContractor'],
+        '@id': BRANCH_BUSINESS_ID,
+        name: `${COMPANY_NAME} — Branch Office (Marthandam)`,
+        description:
+          'Lightning protection systems, TOPBAS ESE lightning arresters, earthing systems, surge protection devices and solar panel installation in Marthandam, Kanyakumari District and across India.',
+        image: `${SITE_URL}/assets/images/henel-logo.png`,
+        url: `${SITE_URL}/contact`,
         telephone: COMPANY_PHONE_2,
+        email: COMPANY_EMAIL,
+        priceRange: '$$',
         hasMap: 'https://maps.app.goo.gl/2whf2eEDufEqSfZw9',
         geo: {
           '@type': 'GeoCoordinates',
-          latitude: 8.308,
-          longitude: 77.2248,
+          latitude: 8.301,
+          longitude: 77.234,
         },
+        openingHoursSpecification: OPENING_HOURS,
+        areaServed: AREA_SERVED,
         address: BRANCH_OFFICE,
       },
     ],
@@ -372,7 +394,7 @@ export function serviceSchema(opts: {
   };
 }
 
-/** Article schema for guide pages. Author and publisher are the company. */
+/** Article schema for guide pages. Authored by company leadership and published by the company. */
 export function articleSchema(opts: {
   path: string;
   headline: string;
@@ -387,7 +409,7 @@ export function articleSchema(opts: {
   const url = absoluteUrl(localizePath(opts.path, locale));
   return {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'TechArticle',
     '@id': `${url}#article`,
     headline: opts.headline,
     description: opts.description,
@@ -395,8 +417,15 @@ export function articleSchema(opts: {
     datePublished: opts.datePublished,
     dateModified: opts.dateModified,
     inLanguage: HTML_LANG[locale],
+    isAccessibleForFree: true,
     ...(opts.section ? { articleSection: opts.section } : {}),
-    author: { '@id': ORG_ID },
+    author: {
+      '@type': 'Person',
+      name: 'R. Rojore Rajesh',
+      jobTitle: 'Director',
+      worksFor: { '@id': ORG_ID },
+      url: `${SITE_URL}/about`,
+    },
     publisher: { '@id': ORG_ID },
     mainEntityOfPage: { '@id': `${url}#webpage` },
   };

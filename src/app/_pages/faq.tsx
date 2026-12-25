@@ -13,7 +13,6 @@ import type { Locale } from '@/i18n/config';
 import { t, tr } from '@/i18n/translate';
 import { localizeMetadata } from '@/i18n/metadata';
 import { getSeoOverride } from '@/i18n/seo';
-import { localizePath } from '@/i18n/config';
 
 const description =
   'Answers on ESE lightning arresters, earthing, surge protection devices and windmill maintenance from Henel Engineers Pvt. Ltd., Tamil Nadu, India.';

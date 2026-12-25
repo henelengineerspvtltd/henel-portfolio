@@ -82,7 +82,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
       <Footer locale={locale} />
       <JsonLd
         data={[
-          localBusinessSchema(),
+          localBusinessSchema(locale),
           webPageSchema({
             path: '/',
             locale,

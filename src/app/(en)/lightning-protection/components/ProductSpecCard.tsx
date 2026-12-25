@@ -80,18 +80,18 @@ export default function ProductSpecCard({
             <h3 className="text-base font-800 text-foreground">{specsHeading}</h3>
             <p className="text-xs text-muted-foreground mt-0.5">{specsSubtitle}</p>
           </div>
-          <div className="px-6 py-2">
+          <dl className="px-6 py-2">
             {specs?.map((spec) =>
               <div key={spec?.label} className="spec-row">
-                <span className="text-xs font-700 uppercase tracking-wider text-muted-foreground w-2/5 flex-shrink-0">
+                <dt className="text-xs font-700 uppercase tracking-wider text-muted-foreground w-2/5 flex-shrink-0">
                   {spec?.label}
-                </span>
-                <span className="text-sm font-600 text-foreground text-right">
+                </dt>
+                <dd className="text-sm font-600 text-foreground text-right m-0">
                   {spec?.value}
-                </span>
+                </dd>
               </div>
             )}
-          </div>
+          </dl>
           {note && (
             <div className="px-6 py-4 border-t border-border bg-muted/20">
               <p className="text-xs text-muted-foreground italic leading-relaxed">

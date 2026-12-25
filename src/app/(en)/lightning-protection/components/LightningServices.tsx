@@ -46,6 +46,7 @@ const services = [
 
 export default function LightningServices({ locale = 'en' }: { locale?: Locale }) {
   const _ = (text: string) => t(locale, text);
+  const localizedServices = tr(services, locale);
   return (
     <section className="py-20 bg-background" aria-label={_("Lightning protection services")}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -61,12 +62,12 @@ export default function LightningServices({ locale = 'en' }: { locale?: Locale }
 
         {/* Feature grid — border-separated, Template 2 pattern */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border border-border rounded-xl overflow-hidden">
-          {tr(services, locale).map((s, i) => (
+          {localizedServices.map((s, i) => (
             <ScrollReveal
               key={s.title}
               delay={(i % 3) as 0 | 1 | 2 | 3 | 4}
               className={`bg-card hover:bg-background transition-colors ${
-                i < tr(services, locale).length - (tr(services, locale).length % 3 || 3)
+                i < localizedServices.length - (localizedServices.length % 3 || 3)
                   ? 'border-b border-border' :''
               } ${i % 3 !== 2 ? 'sm:border-r border-border' : ''}`}
             >

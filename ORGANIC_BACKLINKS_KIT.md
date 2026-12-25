@@ -21,7 +21,7 @@ Use the **exact same Name, Address, Phone, and Website URL (NAP)** on every list
 ### Detailed Description (For IndiaMART / TradeIndia / LinkedIn / Justdial)
 > Henel Engineers Pvt. Ltd. (Est. 1999, CIN: U45207TN1999PTC043025) is an engineering company based in Aralvaimozhi and Marthandam, Kanyakumari District, Tamil Nadu, serving clients across India.
 >
-> **Division 1 — Lightning Protection & Earthing:** Authorised supplier of TOPBAS ESE lightning arresters (SIRIUS & UMBRAECO, NF C 17-102), conventional copper lightning arresters, Type 1+2 Surge Protection Devices (SPD), copper-bonded & GI earth rods, CARBOMAX earthing compound, and FRP/polyplastic earth pit covers.
+> **Division 1 — Lightning Protection & Earthing:** Authorised supplier of TOPBAS ESE lightning arresters (SIRIUS & UMBRAECO, NF C 17-102), conventional copper lightning arresters, Type 1+2 Surge Protection Devices (SPD), copper-bonded & GI earth rods, CARBOMAXX earthing compound, and FRP/polyplastic earth pit covers.
 >
 > **Division 2 — Windmill Operation & Maintenance:** 25+ years of wind energy experience, 30+ active CMC contracts, gearbox repair & overhaul, generator & transformer rewinding, blade patching & repair, hydraulic & PCB servicing, windmill erection, spare parts supply, and 24x7 breakdown support across Tamil Nadu, Karnataka, Andhra Pradesh, Maharashtra, and Gujarat.
 >

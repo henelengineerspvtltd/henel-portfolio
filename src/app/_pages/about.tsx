@@ -18,7 +18,6 @@ import type { Locale } from '@/i18n/config';
 import { t, tr } from '@/i18n/translate';
 import { localizeMetadata } from '@/i18n/metadata';
 import { getSeoOverride } from '@/i18n/seo';
-import { localizePath } from '@/i18n/config';
 
 const description =
   'Henel Engineers Pvt. Ltd., incorporated 1999 in Aralvaimozhi, Tamil Nadu. Lightning protection, windmill maintenance and solar. TOPBAS supplier.';
@@ -273,14 +272,14 @@ export default function AboutPage({ locale = 'en' }: { locale?: Locale }) {
             <ScrollReveal delay={1}>
               <span className="section-label">{_("Registration")}</span>
               <h2 className="text-section-heading font-800 text-foreground mt-2 mb-8">{_("Company Details")}</h2>
-              <div className="bg-background border border-border rounded-xl px-6 py-2">
+              <dl className="bg-background border border-border rounded-xl px-6 py-2">
                 {tr(details, locale).map((d) => (
                   <div key={d.label} className="spec-row">
-                    <span className="text-xs font-700 uppercase tracking-wider text-muted-foreground w-2/5 flex-shrink-0">{d.label}</span>
-                    <span className="text-sm font-600 text-foreground text-right">{d.value}</span>
+                    <dt className="text-xs font-700 uppercase tracking-wider text-muted-foreground w-2/5 flex-shrink-0">{d.label}</dt>
+                    <dd className="text-sm font-600 text-foreground text-right m-0">{d.value}</dd>
                   </div>
                 ))}
-              </div>
+              </dl>
             </ScrollReveal>
           </div>
         </section>

@@ -1,9 +1,9 @@
 import React from 'react';
 import Icon from '@/components/ui/AppIcon';
 import ReviewsCarousel from './ReviewsCarousel';
-import { customerReviews, REVIEW_PROFILES, type CustomerReview } from '@/lib/reviews';
+import { customerReviews, REVIEW_PROFILES, type CustomerReview, type ReviewSource } from '@/lib/reviews';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 
 function Stars({ locale }: { locale: Locale }) {
   return (
@@ -34,12 +34,15 @@ function ReviewCard({ review, locale }: { review: CustomerReview; locale: Locale
 }
 
 /**
- * Home page strip of real Google reviews. It drifts left to right, can be swiped on phones
- * or moved with the arrows, and stays still for visitors who prefer reduced motion.
+ * Strip of real Google reviews. Drifts left to right, can be swiped on phones or moved
+ * with the arrows, and stays still for visitors who prefer reduced motion. Pass `source`
+ * on division pages to filter to that business profile's reviews.
  */
-export default function GoogleReviews({ locale = 'en' }: { locale?: Locale }) {
+export default function GoogleReviews({ locale = 'en', source }: { locale?: Locale; source?: ReviewSource }) {
   const _ = (text: string) => t(locale, text);
-  if (customerReviews.length === 0) return null;
+  const reviews = source ? customerReviews.filter((r) => r.source === source) : customerReviews;
+  const profileKeys: ReviewSource[] = source ? [source] : (Object.keys(REVIEW_PROFILES) as ReviewSource[]);
+  if (reviews.length === 0) return null;
 
   return (
     <section className="py-16 bg-card border-t border-border overflow-hidden" aria-labelledby="reviews-heading">
@@ -59,12 +62,12 @@ export default function GoogleReviews({ locale = 'en' }: { locale?: Locale }) {
         nextLabel={_('Next reviews')}
       >
         <div data-loop-track className="flex gap-5 w-max px-4 sm:px-16 py-1">
-          {customerReviews.map((r) => (
+          {reviews.map((r) => (
             <ReviewCard key={r.name} review={r} locale={locale} />
           ))}
           {/* Second copy makes the loop seamless; hidden from screen readers. */}
           <div data-loop-copy className="reviews-duplicate flex gap-5" aria-hidden="true">
-            {customerReviews.map((r) => (
+            {reviews.map((r) => (
               <ReviewCard key={`dup-${r.name}`} review={r} locale={locale} />
             ))}
           </div>
@@ -72,7 +75,7 @@ export default function GoogleReviews({ locale = 'en' }: { locale?: Locale }) {
       </ReviewsCarousel>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 flex flex-wrap gap-3 justify-center">
-        {(Object.keys(REVIEW_PROFILES) as (keyof typeof REVIEW_PROFILES)[]).map((k) => (
+        {profileKeys.map((k) => (
           <a
             key={k}
             href={REVIEW_PROFILES[k].href}

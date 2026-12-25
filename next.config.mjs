@@ -7,7 +7,11 @@ const nextConfig = {
   experimental: { globalNotFound: true },
   compress: true,
   async redirects() {
-    return [{ source: '/services', destination: '/products-and-services', permanent: true }];
+    return [
+      { source: '/services', destination: '/products-and-services', permanent: true },
+      { source: '/ta/services', destination: '/ta/products-and-services', permanent: true },
+      { source: '/hi/services', destination: '/hi/products-and-services', permanent: true },
+    ];
   },
   async headers() {
     return [

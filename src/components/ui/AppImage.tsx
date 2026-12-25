@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useCallback, useMemo, memo } from 'react';
+import React, { useState, useEffect, useCallback, useMemo, memo } from 'react';
 import Image, { type ImageLoader } from 'next/image';
 
 /**
@@ -50,7 +50,7 @@ const AppImage = memo(function AppImage({
     fill = false,
     sizes,
     onClick,
-    fallbackSrc = '/assets/images/no_image.png',
+    fallbackSrc = '/assets/images/henel-logo.png',
     loading = 'lazy',
     unoptimized = false,
     ...props
@@ -58,6 +58,12 @@ const AppImage = memo(function AppImage({
     const [imageSrc, setImageSrc] = useState(src);
     const [isLoading, setIsLoading] = useState(true);
     const [hasError, setHasError] = useState(false);
+
+    useEffect(() => {
+        setImageSrc(src);
+        setIsLoading(true);
+        setHasError(false);
+    }, [src]);
 
     // External hosts are allowed in next.config (image-hosts.config.mjs), so they can be
     // resized and converted to WebP too. Serving them unoptimized sent multi-MB originals.

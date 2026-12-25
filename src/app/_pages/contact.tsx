@@ -12,10 +12,9 @@ import FAQSection from '@/components/FAQSection';
 import { localBusinessSchema, webPageSchema } from '@/lib/structured-data';
 import { contactFaqs } from '@/lib/faqs';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 import { localizeMetadata } from '@/i18n/metadata';
 import { getSeoOverride } from '@/i18n/seo';
-import { localizePath } from '@/i18n/config';
 
 const METADATA: Metadata = {
   title: 'Contact Us — Lightning & Windmill Quotes',
@@ -92,53 +91,67 @@ export default function ContactPage({ locale = 'en' }: { locale?: Locale }) {
           </div>
         </section>
 
-        {/* Map placeholder */}
-        <section className="py-10 bg-card border-t border-border" aria-label={_("Location map")}>
+        {/* Office Location Maps */}
+        <section className="py-14 bg-card border-t border-border" aria-label={_("Location map")}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
               <ScrollReveal className="flex flex-col h-full">
-                <h2 className="text-base font-800 text-foreground mb-4">{_("Main Office Location")}</h2>
-                <p className="text-sm text-muted-foreground mb-5 min-h-[2.5rem]">
+                <h2 className="text-base font-800 text-foreground mb-2">{_("Main Office Location")}</h2>
+                <p className="text-sm text-muted-foreground mb-4 min-h-[2.5rem]">
                   {_("Aralvaimozhi, Kanyakumari District, Tamil Nadu — 629 301")}
                 </p>
-                {/* Map embed placeholder */}
-                <div className="w-full h-64 mt-auto rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
-                  <div className="text-center">
-                    <p className="text-sm font-600 text-muted-foreground mb-2">
-                      {_("Aralvaimozhi, Kanyakumari District, Tamil Nadu")}
-                    </p>
-                    <a
-                      href="https://maps.app.goo.gl/eG8yo7BKjg6gK9xe8"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-outline-dark text-xs"
-                    >
-                      {_("Open in Google Maps")}
-                    </a>
-                  </div>
+                <div className="w-full h-72 sm:h-80 rounded-xl overflow-hidden border border-border bg-muted">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.4761694688113!2d77.5294929758539!3d8.255308900618028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f5d838dd7421%3A0x33ab7343e4968c37!2sHenel%20Engineers%20Pvt%20Ltd%20%7C%20Windmill%20operation%20and%20maintenance%20service!5e0!3m2!1sen!2sin!4v1798208195764!5m2!1sen!2sin"
+                    title={_("Henel Engineers Registered Office — Aralvaimozhi on Google Maps")}
+                    className="w-full h-full border-0"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                </div>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                  <span className="text-xs text-muted-foreground font-600">
+                    {_("Mon – Sat · 9:00 AM – 6:00 PM")}
+                  </span>
+                  <a
+                    href="https://maps.app.goo.gl/eG8yo7BKjg6gK9xe8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-outline-dark text-xs"
+                  >
+                    {_("Open in Google Maps")}
+                  </a>
                 </div>
               </ScrollReveal>
 
               <ScrollReveal delay={1} className="flex flex-col h-full">
-                <h2 className="text-base font-800 text-foreground mb-4">{_("Branch Office Location")}</h2>
-                <p className="text-sm text-muted-foreground mb-5 min-h-[2.5rem]">
+                <h2 className="text-base font-800 text-foreground mb-2">{_("Branch Office Location")}</h2>
+                <p className="text-sm text-muted-foreground mb-4 min-h-[2.5rem]">
                   {_("Kalluthotti - Marthandam Rd, Marthandam, Unnamalaikadai, Tamil Nadu — 629 165")}
                 </p>
-                {/* Map embed placeholder */}
-                <div className="w-full h-64 mt-auto rounded-xl overflow-hidden border border-border bg-muted flex items-center justify-center">
-                  <div className="text-center">
-                    <p className="text-sm font-600 text-muted-foreground mb-2">
-                      {_("Marthandam, Kanyakumari District, Tamil Nadu")}
-                    </p>
-                    <a
-                      href="https://maps.app.goo.gl/2whf2eEDufEqSfZw9"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-outline-dark text-xs"
-                    >
-                      {_("Open in Google Maps")}
-                    </a>
-                  </div>
+                <div className="w-full h-72 sm:h-80 rounded-xl overflow-hidden border border-border bg-muted">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.018448789102!2d77.23404427585419!3d8.30096219995831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0455006aafd44d%3A0x54a1f16848f08abe!2sHenel%20Engineers%20(Pvt)%20Ltd%20%7C%20lightning%20arrester%20and%20earthing%20systems!5e0!3m2!1sen!2sin!4v1798208143517!5m2!1sen!2sin"
+                    title={_("Henel Engineers Branch Office — Marthandam on Google Maps")}
+                    className="w-full h-full border-0"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                </div>
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                  <span className="text-xs text-muted-foreground font-600">
+                    {_("Mon – Sat · 9:00 AM – 6:00 PM")}
+                  </span>
+                  <a
+                    href="https://maps.app.goo.gl/2whf2eEDufEqSfZw9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-outline-dark text-xs"
+                  >
+                    {_("Open in Google Maps")}
+                  </a>
                 </div>
               </ScrollReveal>
             </div>
@@ -155,7 +168,7 @@ export default function ContactPage({ locale = 'en' }: { locale?: Locale }) {
 
       <JsonLd
         data={[
-          localBusinessSchema(),
+          localBusinessSchema(locale),
           webPageSchema({
             path: '/contact',
             locale,

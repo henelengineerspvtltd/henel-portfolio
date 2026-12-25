@@ -4,7 +4,7 @@ import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import HenelLogo from '@/components/HenelLogo';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 
 export default function HeroSection({ locale = 'en' }: { locale?: Locale }) {
   const _ = (text: string) => t(locale, text);

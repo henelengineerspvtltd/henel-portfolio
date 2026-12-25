@@ -11,6 +11,7 @@
  */
 
 import type { FaqItem } from './structured-data';
+import type { GuideTable } from './guides';
 
 export type Division = 'lightning' | 'wind' | 'solar' | 'renewable';
 
@@ -18,6 +19,7 @@ export interface ContentSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  table?: GuideTable;
 }
 
 export interface Highlight {
@@ -294,6 +296,15 @@ export const landingPages: LandingPage[] = [
           'TOPBAS SIRIUS — non-electronic ESE · ΔT 60 μs · 304L stainless steel · protection radius up to 107 m (5 m mast, Level IV) · 200 kA tested (10/350 μs) · NF C 17-102, UNE 21186, TS EN 62561.',
           'UMBRAECO — non-electronic ESE · ΔT 10 µs · protection radius up to 51 m (Level IV) · designed and tested to NF C 17-102 (2011) · CE certified · no battery or external power.',
         ],
+        table: {
+          caption: 'Lightning arrester models supplied by Henel Engineers',
+          headers: ['Model', 'Type', 'Advance Time (ΔT)', 'Max Radius (Level IV)', 'Best Suited For'],
+          rows: [
+            ['TOPBAS SIRIUS', 'Non-electronic ESE', '60 μs', 'Up to 107 m (5 m mast)', 'Factories, warehouses, campuses & hospitals'],
+            ['UMBRAECO', 'Non-electronic ESE', '10 µs', 'Up to 51 m', 'Medium commercial buildings & solar rooftops'],
+            ['Copper Bonded Spike', 'Conventional rod', 'N/A', '5 m', 'Compact roofs & small structures'],
+          ],
+        },
       },
       {
         heading: 'Where ESE lightning arresters are used',
@@ -413,6 +424,15 @@ export const landingPages: LandingPage[] = [
         paragraphs: [
           'A copper bonded earth rod has a copper layer bonded to a steel core, combining good conductivity with corrosion resistance for a long service life. A GI (galvanised iron) pipe earth rod is a widely used, economical electrode. The right choice depends on soil conditions, the earth resistance required and the project budget — we recommend the electrode during design.',
         ],
+        table: {
+          caption: 'Earthing electrodes supplied by Henel Engineers',
+          headers: ['Electrode', 'Size Options', 'Key Strength', 'Typical Use'],
+          rows: [
+            ['Copper Bonded Earth Rod', '17.2 mm dia · 1 m / 2 m / 3 m', 'High conductivity & corrosion resistance', 'Coastal sites, industrial LPS & long-life pits'],
+            ['GI Earth Rod (Class B Pipe)', '48 mm dia · 3 mm wall · 1–3 m', 'Economical & widely used', 'General residential, commercial & industrial earthing'],
+            ['CARBOMAXX Compound (Backfill)', '10 kg & 25 kg bags', 'Maintains low resistance in dry/rocky soil', 'Chemical earthing around copper or GI rods'],
+          ],
+        },
       },
     ],
     faqs: [
@@ -786,6 +806,16 @@ export const landingPages: LandingPage[] = [
         paragraphs: [
           'A Comprehensive Operation & Maintenance Contract (COAMC / CMC) or Annual Operation & Maintenance Contract (AOMC / AMC) puts routine service, troubleshooting, and major component reliability under one experienced engineering team. Henel Engineers covers multi-brand WTGs from 225 kW legacy turbines up to 5 MW modern machines across Vestas, Vestas RRB, NEG Micon, Suzlon, Gamesa / Siemens Gamesa, Enercon / Wind World, ReGen Powertech, Nordex, and GE.',
         ],
+        table: {
+          caption: 'Comparison of COAMC (CMC) and AOMC (AMC) wind turbine contracts',
+          headers: ['Contract Area', 'COAMC / CMC (Comprehensive)', 'AOMC / AMC (Annual)'],
+          rows: [
+            ['Preventive & scheduled maintenance', 'Included across all seasons', 'Included across all seasons'],
+            ['24x7 breakdown response', 'Included with priority field dispatch', 'Included with rapid troubleshooting'],
+            ['Spare parts & repairs', 'Broad component & repair coverage under contract', 'Billed separately as required'],
+            ['Best suited for', 'Predictable annual budgeting & high uptime', 'Lower fixed fee with pay-as-needed spares'],
+          ],
+        },
       },
       {
         heading: 'Why wind turbine owners choose Henel Engineers',
@@ -1883,6 +1913,15 @@ export const landingPages: LandingPage[] = [
         paragraphs: [
           'An on-grid (grid-tied) system feeds the grid and is the most common choice where supply is reliable. An off-grid system works with batteries and suits locations without a dependable grid connection. A hybrid system combines grid connection with battery backup. We assess your site and needs and recommend the configuration that fits.',
         ],
+        table: {
+          caption: 'Comparison of rooftop solar system types',
+          headers: ['System Type', 'Grid Connection', 'Battery Backup', 'Best Suited For'],
+          rows: [
+            ['On-Grid (Grid-Tied)', 'Yes', 'No', 'Homes & businesses with reliable grid power'],
+            ['Hybrid', 'Yes', 'Yes', 'Bill savings plus backup during power cuts'],
+            ['Off-Grid', 'No', 'Yes', 'Remote farms & sites without grid supply'],
+          ],
+        },
       },
       {
         heading: 'Protection built in — from lightning protection specialists',

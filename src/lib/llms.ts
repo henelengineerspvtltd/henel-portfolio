@@ -124,11 +124,26 @@ export function llmsFull() {
     )
     .join('\n');
   const serviceFaqText = landingPages
-    .map(
-      (p) =>
+    .map((p) => {
+      const tables = p.sections
+        .filter((s) => s.table)
+        .map((s) => {
+          const tb = s.table!;
+          return (
+            `### ${s.heading}\n\n` +
+            `| ${tb.headers.join(' | ')} |\n` +
+            `| ${tb.headers.map(() => '---').join(' | ')} |\n` +
+            tb.rows.map((row) => `| ${row.join(' | ')} |`).join('\n') +
+            '\n'
+          );
+        })
+        .join('\n');
+      return (
         `## ${p.h1} (${u(`/${p.slug}`)})\n\n` +
+        (tables ? `${tables}\n` : '') +
         p.faqs.map((f) => `### ${f.question}\n\n${f.answer}\n`).join('\n')
-    )
+      );
+    })
     .join('\n');
   const productText = products
     .map(

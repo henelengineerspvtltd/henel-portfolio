@@ -35,8 +35,8 @@ export default function NotFound() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-medium text-onBackground mb-2">{x.title}</h2>
-                <p className="text-onBackground/70 mb-8">
+                <h2 className="text-2xl font-medium text-foreground mb-2">{x.title}</h2>
+                <p className="text-muted-foreground mb-8">
                     {x.body}
                 </p>
 

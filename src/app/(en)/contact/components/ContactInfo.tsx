@@ -3,7 +3,7 @@ import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 
 const directors = [
   { name: 'R. Rojore Rajesh', role: 'Director', photo: '/assets/images/director-rajesh.jpg' },

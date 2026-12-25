@@ -13,6 +13,7 @@ import ScrollReveal from '@/app/components/ScrollReveal';
 import HomeCTA from '@/app/components/HomeCTA';
 import { getLocationPage, locationPages, locationHref } from '@/lib/locations';
 import { getLandingPage, type Division } from '@/lib/landing-pages';
+import { guides, guideHref } from '@/lib/guides';
 import { serviceSchema, webPageSchema } from '@/lib/structured-data';
 import type { Locale } from '@/i18n/config';
 import { t, tr } from '@/i18n/translate';
@@ -71,6 +72,7 @@ export default function LocationPage({ city, locale }: { city: string; locale: L
 
   const services = tr(pageEn.services.map(getLandingPage).filter((p): p is NonNullable<typeof p> => Boolean(p)), locale);
   const nearby = tr(pageEn.nearby.map(getLocationPage).filter((p): p is NonNullable<typeof p> => Boolean(p)), locale);
+  const localGuides = tr(guides.slice(0, 4), locale);
   const url = locationHref(page.slug);
   const seo = getSeoOverride(url, locale);
   const h1 = seo?.h1 ?? page.h1;
@@ -227,6 +229,42 @@ export default function LocationPage({ city, locale }: { city: string; locale: L
           items={pageEn.faqs}
           className="bg-background border-t border-border"
         />
+
+        {/* Helpful technical guides */}
+        <section className="py-14 bg-background border-t border-border" aria-label={_("Helpful guides")}>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+              <div>
+                <span className="section-label">{_("Buyer Guides")}</span>
+                <h2 className="text-2xl font-800 text-foreground mt-1">{_("Technical Guides")}</h2>
+              </div>
+              <Link href="/guides" className="text-xs font-700 inline-flex items-center gap-1" style={{ color: ACCENT }}>
+                {_("View all guides")}
+                <Icon name="ArrowRightIcon" size={14} variant="outline" />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {localGuides.map((g) => (
+                <Link
+                  key={g.slug}
+                  href={guideHref(g.slug)}
+                  className="group bg-card border border-border rounded-xl p-5 card-hover flex flex-col"
+                >
+                  <span className="text-[11px] font-800 uppercase tracking-widest text-muted-foreground mb-1.5">
+                    {g.category}
+                  </span>
+                  <h3 className="text-sm font-800 text-foreground leading-snug mb-3 group-hover:underline">
+                    {g.h1}
+                  </h3>
+                  <span className="mt-auto text-xs font-700 inline-flex items-center gap-1" style={{ color: ACCENT }}>
+                    {_("Read the guide")}
+                    <Icon name="ArrowRightIcon" size={14} variant="outline" className="group-hover:translate-x-1 transition-transform" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* Nearby areas */}
         <section className="py-14 bg-card border-t border-border" aria-label={_("Nearby service areas")}>

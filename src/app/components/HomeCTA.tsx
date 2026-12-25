@@ -3,7 +3,7 @@ import Link from '@/components/LocaleLink';
 import Icon from '@/components/ui/AppIcon';
 import ScrollReveal from './ScrollReveal';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 
 export default function HomeCTA({ locale = 'en' }: { locale?: Locale }) {
   const _ = (text: string) => t(locale, text);

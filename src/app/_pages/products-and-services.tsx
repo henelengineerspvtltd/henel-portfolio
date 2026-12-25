@@ -129,6 +129,7 @@ export default function ProductsAndServicesPage({ locale = 'en' }: { locale?: Lo
                 ['#lightning-services', 'Lightning Protection'],
                 ['#solar-services', 'Solar Energy'],
                 ['#wind-services', 'Wind Energy'],
+                ['/guides', 'Guides'],
                 ['/service-areas', 'Service Areas (All India)'],
               ].map(([href, label]) => (
                 <a

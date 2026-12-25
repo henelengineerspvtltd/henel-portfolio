@@ -14,10 +14,11 @@ import WindmillGallery from '@/app/(en)/windmill/components/WindmillGallery';
 import WindmillCoverage from '@/app/(en)/windmill/components/WindmillCoverage';
 import WindmillWhyChooseUs from '@/app/(en)/windmill/components/WindmillWhyChooseUs';
 import WindmillFinalCTA from '@/app/(en)/windmill/components/WindmillFinalCTA';
+import GoogleReviews from '@/app/components/GoogleReviews';
 import { serviceSchema, webPageSchema, WINDMILL_SERVICE_OFFERS } from '@/lib/structured-data';
 import { windmillPageFaqs } from '@/lib/faqs';
 import type { Locale } from '@/i18n/config';
-import { t, tr } from '@/i18n/translate';
+import { t } from '@/i18n/translate';
 import { localizeMetadata } from '@/i18n/metadata';
 import { localizePath } from '@/i18n/config';
 
@@ -122,6 +123,10 @@ export default function WindmillPage({ locale = 'en' }: { locale?: Locale }) {
                 {_("Gearbox Repair vs Replace Guide")}
                 <Icon name="ArrowRightIcon" size={16} variant="outline" />
               </Link>
+              <Link href="/guides/wind-turbine-gearbox-and-generator-maintenance-checklist" className="btn-outline-dark inline-flex">
+                {_("WTG Maintenance Checklist Guide")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
               <Link href="/lightning-protection" className="btn-outline-dark inline-flex">
                 {_("View Lightning Protection & Earthing Services")}
                 <Icon name="ArrowRightIcon" size={16} variant="outline" />
@@ -129,6 +134,8 @@ export default function WindmillPage({ locale = 'en' }: { locale?: Locale }) {
             </div>
           </div>
         </section>
+
+        <GoogleReviews locale={locale} source="windmill" />
 
         <FAQSection locale={locale}
           heading="Windmill Maintenance FAQs"
