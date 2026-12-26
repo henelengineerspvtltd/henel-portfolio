@@ -13,6 +13,7 @@ import pages1 from './ta.pages-1';
 import pages2 from './ta.pages-2';
 import pages3 from './ta.pages-3';
 import guidesNew from './ta.guides-new';
+import upgrades from './ta.upgrades';
 export const ta: Record<string, string> = {
   ...divisions1,
   ...divisions2,
@@ -28,6 +29,7 @@ export const ta: Record<string, string> = {
   ...pages2,
   ...pages3,
   ...guidesNew,
+  ...upgrades,
   // ───────────── Shared: navigation, footer, buttons ─────────────
   "Home": "முகப்பு",
   "Breadcrumb": "வழித்தடம்",

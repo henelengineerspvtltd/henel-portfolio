@@ -71,7 +71,7 @@ function buildWhatsAppUrl(data: EnquiryPayload): string {
     `Hello Henel Engineers, I have a quote enquiry:`,
     `Name: ${data.name}`,
     `Phone: ${data.phone}`,
-    `Email: ${data.email}`,
+    data.email ? `Email: ${data.email}` : '',
     data.company ? `Company: ${data.company}` : '',
     data.requirementType ? `Requirement: ${data.requirementType}` : '',
     data.projectLocation ? `Location: ${data.projectLocation}` : '',
@@ -97,7 +97,7 @@ function buildEmailContent(data: EnquiryPayload) {
   const rows: Array<[string, string]> = [
     ['Full Name', data.name],
     ['Phone Number', data.phone],
-    ['Email Address', data.email],
+    ['Email Address', data.email || '—'],
     ['Company Name', data.company || '—'],
     ['Requirement Type', data.requirementType || '—'],
     ['Project Location', data.projectLocation || '—'],
@@ -159,9 +159,13 @@ function buildEmailContent(data: EnquiryPayload) {
                   </a>`
                 : ''
             }
-            <a href="mailto:${escapeHtml(data.email)}" style="display:inline-block;background:#0A1628;color:#ffffff;text-decoration:none;padding:10px 16px;border-radius:6px;font-weight:700;font-size:13px;">
+            ${
+              data.email
+                ? `<a href="mailto:${escapeHtml(data.email)}" style="display:inline-block;background:#0A1628;color:#ffffff;text-decoration:none;padding:10px 16px;border-radius:6px;font-weight:700;font-size:13px;">
               Reply by Email
-            </a>
+            </a>`
+                : ''
+            }
           </div>
         </td>
       </tr>
@@ -197,7 +201,7 @@ async function sendViaResend(
     body: JSON.stringify({
       from: fromEmail,
       to: toEmails,
-      reply_to: data.email,
+      ...(data.email ? { reply_to: data.email } : {}),
       subject,
       html,
       text,
@@ -227,10 +231,10 @@ async function sendViaWeb3Forms(
       access_key: accessKey,
       subject,
       from_name: 'Henel Engineers Website',
-      replyto: data.email,
+      ...(data.email ? { replyto: data.email } : {}),
       'Full Name': data.name,
       'Phone Number': data.phone,
-      'Email Address': data.email,
+      'Email Address': data.email || '—',
       Company: data.company || '—',
       'Requirement Type': data.requirementType || '—',
       'Project Location': data.projectLocation || '—',
@@ -267,10 +271,10 @@ async function sendViaFormSubmitBackup(
       _subject: `New Quote Request from ${data.name}`,
       _captcha: 'false',
       _template: 'table',
-      _replyto: data.email,
+      ...(data.email ? { _replyto: data.email } : {}),
       'Full Name': data.name,
       'Phone Number': data.phone,
-      'Email Address': data.email,
+      'Email Address': data.email || '—',
       Company: data.company || '—',
       'Requirement Type': data.requirementType || '—',
       'Project Location': data.projectLocation || '—',
@@ -328,14 +332,21 @@ export async function POST(req: NextRequest) {
       pagePath: cleanLine(body.pagePath, 120) || '/contact',
     };
 
-    if (!data.name || !data.phone || !data.email) {
+    const isQuickQuote = cleanLine(body.source, 30) === 'quick_quote';
+
+    if (!data.name || !data.phone || (!isQuickQuote && !data.email)) {
       return NextResponse.json(
-        { ok: false, error: 'Please enter your Full Name, Phone Number, and Email Address.' },
+        {
+          ok: false,
+          error: isQuickQuote
+            ? 'Please enter your Name and Phone Number.'
+            : 'Please enter your Full Name, Phone Number, and Email Address.',
+        },
         { status: 400 }
       );
     }
 
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+    if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
       return NextResponse.json(
         { ok: false, error: 'Please enter a valid email address.' },
         { status: 400 }

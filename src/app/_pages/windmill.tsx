@@ -119,6 +119,10 @@ export default function WindmillPage({ locale = 'en' }: { locale?: Locale }) {
                 {_("Windmill Spare Parts Supply")}
                 <Icon name="ArrowRightIcon" size={16} variant="outline" />
               </Link>
+              <Link href="/rooftop-windmill-installation" className="btn-outline-dark inline-flex">
+                {_("Rooftop Windmills (Home & Commercial)")}
+                <Icon name="ArrowRightIcon" size={16} variant="outline" />
+              </Link>
               <Link href="/guides/wind-turbine-gearbox-repair-or-replace" className="btn-outline-dark inline-flex">
                 {_("Gearbox Repair vs Replace Guide")}
                 <Icon name="ArrowRightIcon" size={16} variant="outline" />

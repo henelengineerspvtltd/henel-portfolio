@@ -9,6 +9,7 @@ export const REQUIREMENT_TYPES = [
   'Surge Protection',
   'Wind Energy',
   'Windmill Maintenance',
+  'Rooftop Windmill Installation',
   'Solar Panel Installation',
   'Solar Maintenance',
   'Other',

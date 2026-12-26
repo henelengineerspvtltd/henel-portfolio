@@ -13,6 +13,7 @@ import pages1 from './hi.pages-1';
 import pages2 from './hi.pages-2';
 import pages3 from './hi.pages-3';
 import guidesNew from './hi.guides-new';
+import upgrades from './hi.upgrades';
 export const hi: Record<string, string> = {
   ...divisions1,
   ...divisions2,
@@ -28,6 +29,7 @@ export const hi: Record<string, string> = {
   ...pages2,
   ...pages3,
   ...guidesNew,
+  ...upgrades,
   // ───────────── Shared: navigation, footer, buttons ─────────────
   "Home": "होम",
   "Breadcrumb": "पथ",

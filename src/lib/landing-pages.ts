@@ -2174,6 +2174,116 @@ export const landingPages: LandingPage[] = [
     areaServed: SOLAR_AREAS,
     serviceType: 'Solar Panel Maintenance and Service',
   },
+  {
+    slug: 'rooftop-windmill-installation',
+    division: 'wind',
+    navLabel: 'Rooftop Windmills',
+    metaTitle: 'Rooftop Windmill & Home Wind Turbine India',
+    metaDescription:
+      'Rooftop windmill and small wind turbine installation for homes, commercial roofs, coastal sites & solar+wind hybrid systems across India. 25+ yrs wind engineering. +91 94432 82312.',
+    keywords: [
+      'rooftop windmill',
+      'rooftop wind turbine',
+      'rooftop wind turbine India',
+      'rooftop wind turbine manufacturers in India',
+      'wind turbine for home',
+      'wind turbine installation for home',
+      'wind turbine for home in Kerala',
+      'wind turbine for home installation near me',
+      'windmill installation at home',
+      'small wind turbine India',
+      'rooftop windmill Tamil Nadu',
+      'hybrid solar and wind turbine for home',
+    ],
+    eyebrow: 'Wind Energy Division · New Offering',
+    h1: 'Rooftop Windmill & Small Wind Turbine Installation in India',
+    intro:
+      'Henel Engineers Pvt. Ltd. brings 25+ years of utility-scale wind turbine experience to rooftop windmills and small wind turbines for homes, commercial buildings, farms, coastal properties, and solar+wind hybrid setups across India — engineered with structural mounting, earthing, and lightning protection built in.',
+    alsoKnownAs: ['rooftop wind turbine', 'small wind turbine for home', 'hybrid solar wind system', 'வீட்டு கூரை காற்றாலை', 'रूफ़टॉप पवनचक्की'],
+    heroImage: '/assets/images/stock/wind-turbines-golden-hour.webp',
+    heroAlt: 'Wind turbines generating clean power at sunset',
+    highlights: [
+      { value: '25+ yrs', label: 'Wind engineering heritage' },
+      { value: 'Hybrid', label: 'Pairs with rooftop solar' },
+      { value: 'Built-In', label: 'Earthing & lightning protection' },
+      { value: 'Pan-India', label: 'Site feasibility & consultation' },
+    ],
+    offers: [
+      'Rooftop wind-speed & site feasibility assessment',
+      'Residential & commercial rooftop windmill consultation',
+      'Hybrid solar + rooftop wind system planning',
+      'Structural roof-mount, vibration-isolation & electrical integration',
+      'Dedicated lightning protection, chemical earthing & Type 1+2 SPD',
+      'Ongoing preventive maintenance & technical support',
+    ],
+    sections: [
+      {
+        heading: 'Where rooftop windmills work best in India',
+        paragraphs: [
+          'Unlike solar panels, a rooftop wind turbine can generate electricity day and night — including during monsoon winds, cloudy days, and evening coastal breezes. Performance depends directly on clean, unobstructed wind flow at your roof height.',
+          'Rooftop windmills are best suited to open coastal zones, windy passes (such as Kanyakumari, Muppandal, Tirunelveli, Thoothukudi, and Coimbatore), Kerala hilltops and coastal belts, high-rise commercial terraces, institutional campuses, and agricultural estates with minimal surrounding obstructions.',
+        ],
+        bullets: [
+          'Coastal homes, villas, resorts & beachfront properties',
+          'Commercial buildings, warehouses & institutions in wind corridors',
+          'Farms, estates & off-grid hilltop properties',
+          'Rooftop solar owners adding wind for night-time & monsoon generation',
+        ],
+      },
+      {
+        heading: 'Rooftop windmill vs. rooftop solar vs. hybrid wind + solar',
+        paragraphs: [
+          'For most Indian properties, rooftop wind works even better alongside rooftop solar as a hybrid system: solar generates peak power on bright afternoons, while wind covers evenings, night-time breezes, and overcast monsoon months.',
+        ],
+        table: {
+          caption: 'Comparison of rooftop windmill, rooftop solar, and hybrid systems',
+          headers: ['Option', 'When It Generates', 'Ideal Site Condition', 'Best Suited For'],
+          rows: [
+            ['Rooftop Windmill', 'Day & night whenever wind blows', 'Open coastal, hilltop, or wind-corridor roof', 'Windy locations needing 24-hour generation'],
+            ['Rooftop Solar', 'Daytime sunlight hours', 'Unshaded south-facing roof anywhere in India', 'Homes & businesses reducing daytime electricity bills'],
+            ['Hybrid Wind + Solar', 'Daytime sun + evening/monsoon wind', 'Windy roof with open sky exposure', 'Maximum year-round self-generation & battery backup'],
+          ],
+        },
+      },
+      {
+        heading: 'Engineering checks before installing a rooftop wind turbine',
+        paragraphs: [
+          'Safe rooftop wind installation requires real mechanical and electrical engineering — not just bolting a mast to a terrace. Drawing on 25+ years in wind energy and lightning protection, Henel Engineers evaluates every critical detail before recommending a unit:',
+        ],
+        bullets: [
+          'Local wind exposure, prevailing direction & nearby building/tree turbulence',
+          'Roof slab load capacity, mast anchoring & vibration-damping mounts',
+          'Controller, inverter, battery or grid-tie integration matching your load',
+          'Dedicated lightning arrester, chemical earthing & surge protection (SPD) for exposed roof masts',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can a rooftop windmill be installed on a house in Tamil Nadu or Kerala?',
+        answer:
+          'Yes, provided the roof has steady, unobstructed wind exposure and a structurally suitable RCC slab or mounting frame. Coastal areas, hilltops, and wind corridors in Tamil Nadu and Kerala are especially good candidates. Henel Engineers assesses your site before recommending a system.',
+      },
+      {
+        question: 'Can I combine a rooftop wind turbine with my existing rooftop solar panels?',
+        answer:
+          'Yes. Hybrid solar + rooftop wind systems complement each other well because wind can generate during evenings, nights, and cloudy monsoon weather when solar output drops. Our engineers can advise on hybrid inverter, battery, and protection compatibility.',
+      },
+      {
+        question: 'Does a rooftop windmill need lightning protection and earthing?',
+        answer:
+          'Yes. A wind turbine mast is typically the highest conductive point on a roof. Proper chemical earthing, surge protection (SPD), and coordinated lightning protection are essential to protect the turbine controller, inverter, and building wiring.',
+      },
+      {
+        question: 'How do I book a rooftop windmill feasibility check or early enquiry?',
+        answer:
+          'Share your city/district, roof type (RCC terrace, shed, or open land), and approximate monthly electricity usage by calling +91 94432 82312, messaging us on WhatsApp, or using the quick quote form on this page.',
+      },
+    ],
+    related: ['rooftop-solar-installation', 'windmill-maintenance-contract', 'solar-lightning-protection-earthing', 'renewable-energy-services'],
+    areaServed: WIND_AREAS,
+    serviceType: 'Rooftop Windmill and Small Wind Turbine Installation',
+  },
 ];
 
 export function getLandingPage(slug: string) {

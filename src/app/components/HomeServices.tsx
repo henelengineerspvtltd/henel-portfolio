@@ -48,6 +48,7 @@ const DIVISIONS: Division[] = [
       { title: 'Wind turbine generator repair & rewinding', href: '/windmill-generator-rewinding' },
       { title: 'Wind turbine blade repair works', href: '/wind-turbine-blade-repair' },
       { title: 'WTG erection & spare parts supply', href: '/windmill-erection' },
+      { title: 'Rooftop windmill installation (New)', href: '/rooftop-windmill-installation' },
     ],
     more: { label: 'All windmill services', href: '/windmill' },
   },

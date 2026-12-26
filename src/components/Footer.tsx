@@ -14,6 +14,7 @@ const quickLinks = [
   { label: 'Wind Turbine Gearbox Repair', href: '/wind-turbine-gearbox-repair' },
   { label: 'Wind Turbine Blade Repair', href: '/wind-turbine-blade-repair' },
   { label: 'Wind Turbine Maintenance', href: '/windmill-maintenance-contract' },
+  { label: 'Rooftop Windmills', href: '/rooftop-windmill-installation' },
   { label: 'About Us', href: '/about' },
   { label: 'Products & Services', href: '/products-and-services' },
   { label: 'Service Areas (All India)', href: '/service-areas' },
@@ -25,7 +26,7 @@ const quickLinks = [
 export default function Footer({ locale = 'en' }: { locale?: Locale }) {
   const _ = (text: string) => t(locale, text);
   return (
-    <footer className="bg-primary text-primary-foreground border-t border-secondary/30">
+    <footer className="bg-primary text-primary-foreground border-t border-secondary/30 pb-14 sm:pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
           {/* Brand */}

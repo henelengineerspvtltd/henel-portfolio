@@ -23,7 +23,7 @@ export interface LocationPage {
   name: string;
   /** District / city name used in schema areaServed. */
   district: string;
-  state: 'Tamil Nadu' | 'Kerala';
+  state: 'Tamil Nadu' | 'Kerala' | 'Karnataka' | 'Gujarat' | 'Maharashtra';
   /** <title> (the layout template appends " | Henel Engineers"). */
   metaTitle: string;
   metaDescription: string;
@@ -1287,6 +1287,352 @@ export const locationPages: LocationPage[] = [
       { question: 'How do I get a quote in Trichy?', answer: QUOTE('Tiruchirappalli') },
     ],
     nearby: ['madurai', 'dindigul', 'chennai'],
+  },
+
+  // ─────────────────────────────── Chitradurga & Gadag (Karnataka) ───────────────────────────────
+  {
+    slug: 'chitradurga-gadag',
+    name: 'Chitradurga & Gadag',
+    district: 'Chitradurga',
+    state: 'Karnataka',
+    metaTitle: 'Windmill O&M & Lightning Protection, Chitradurga',
+    metaDescription:
+      'Wind turbine O&M, gearbox & blade repair, MCR crane support, lightning arresters & chemical earthing in Chitradurga, Gadag & Davanagere, Karnataka. +91 94432 82312.',
+    keywords: [
+      'windmill maintenance Chitradurga',
+      'windmill maintenance Gadag',
+      'wind turbine maintenance Karnataka',
+      'WTG gearbox repair Chitradurga',
+      'wind turbine crane service Karnataka',
+      'lightning arrester Chitradurga',
+      'chemical earthing Gadag',
+      'solar earthing Karnataka',
+    ],
+    h1: 'Windmill Maintenance, Gearbox Repair & Lightning Protection in Chitradurga & Gadag',
+    intro:
+      'Chitradurga, Gadag, Davanagere and Koppal form Karnataka’s core wind and solar generation belt. Henel Engineers Pvt. Ltd. brings 25+ years of multi-brand WTG O&M (225 kW–5 MW), gearbox overhauling, blade repair, MCR crane support, and TOPBAS lightning protection to Karnataka wind farms and industrial sites.',
+    heroImage: '/assets/images/windmill/hero-green-hills.jpg',
+    heroAlt: 'Wind turbines along ridge lines typical of the Chitradurga and Gadag wind belt in Karnataka',
+    highlights: [
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: '225 kW–5 MW', label: 'Multi-brand WTG support' },
+      { value: '24x7', label: 'Breakdown & MCR support' },
+      { value: 'TOPBAS', label: 'Authorised ESE supplier' },
+    ],
+    localities: ['Chitradurga', 'Gadag', 'Davanagere', 'Koppal', 'Ballari', 'Hiriyur', 'Jagalur', 'Kappatagudda', 'Hubballi-Dharwad'],
+    services: [
+      'windmill-maintenance-contract',
+      'wind-turbine-gearbox-repair',
+      'wind-turbine-major-component-replacement',
+      'wind-turbine-blade-repair',
+      'lightning-arrester',
+      'earthing-system',
+    ],
+    sections: [
+      {
+        heading: 'Multi-brand windmill O&M across Karnataka’s wind ridges',
+        paragraphs: [
+          'Turbines across Chitradurga, Kappatagudda (Gadag), Davanagere and Koppal operate through intense monsoon wind seasons where unplanned gearbox, generator, blade, or PCB failures quickly erase annual yield. Henel Engineers provides COAMC/AOMC contracts, in-tower gearbox repair, in-nacelle generator rewinding, E-Lab PCB servicing, and heavy crane MCR support across Vestas, NEG Micon, Suzlon, Gamesa / Siemens Gamesa, Enercon, and ReGen platforms.',
+        ],
+        bullets: [
+          'COAMC / AOMC contracts & pre-monsoon preventive maintenance',
+          'Gearbox repair, workshop overhaul & MCR crane swaps',
+          'On-site blade patching & lightning damage restoration',
+          'Electronics Lab (E-Lab) PCB & converter card repair with standby support',
+        ],
+      },
+      {
+        heading: 'Lightning protection & chemical earthing for rocky ridge soil',
+        paragraphs: [
+          'Elevated wind ridges, substations, and solar parks in North Karnataka frequently face rocky, high-resistivity soil. We supply and install TOPBAS SIRIUS & UMBRAECO ESE arresters, copper bonded & GI earth rods, CARBOMAXX backfill compound, and Type 1+2 SPDs to achieve dependable protection.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Henel Engineers service wind turbines in Chitradurga and Gadag?',
+        answer:
+          'Yes. Henel Engineers serves wind farms across Chitradurga, Gadag, Davanagere, Koppal and Hubballi-Dharwad with COAMC/AOMC maintenance, gearbox overhaul, generator rewinding, blade repair, E-Lab PCB servicing, and crane MCR support.',
+      },
+      {
+        question: 'Can you supply lightning arresters and earthing materials to Karnataka?',
+        answer:
+          'Yes. We supply and install TOPBAS ESE lightning arresters, Type 1+2 SPDs, copper bonded and GI earth rods, CARBOMAXX earthing compound, and FRP earth pit covers across Karnataka.',
+      },
+      { question: 'How do I request a quote in Chitradurga or Gadag?', answer: QUOTE('Chitradurga / Gadag, Karnataka') },
+    ],
+    nearby: ['bengaluru', 'coimbatore', 'satara-sangli'],
+  },
+
+  // ─────────────────────────────── Bengaluru (Karnataka) ───────────────────────────────
+  {
+    slug: 'bengaluru',
+    name: 'Bengaluru',
+    district: 'Bengaluru',
+    state: 'Karnataka',
+    metaTitle: 'Lightning Arrester, Earthing & Solar, Bengaluru',
+    metaDescription:
+      'Authorised TOPBAS ESE lightning arresters, chemical earthing, Type 1+2 SPDs & solar protection for IT parks, factories, apartments & homes in Bengaluru. +91 94432 82312.',
+    keywords: [
+      'lightning arrester Bengaluru',
+      'ESE lightning arrester Bangalore',
+      'TOPBAS SIRIUS Bangalore',
+      'chemical earthing contractor Bengaluru',
+      'surge protection device Bangalore',
+      'solar earthing Bengaluru',
+      'earth pit cover supplier Bangalore',
+    ],
+    h1: 'Lightning Arrester, Chemical Earthing & SPD Services in Bengaluru',
+    intro:
+      'Bengaluru’s high-rise apartments, IT campuses, Peenya & Bommasandra industrial estates, and rooftop solar installations face severe pre-monsoon and monsoon thunderstorm surges. Henel Engineers supplies and installs TOPBAS ESE lightning arresters, chemical earthing, and Type 1+2 SPDs across Bengaluru.',
+    heroImage: '/assets/images/lightning-protection/hero-storm.jpg',
+    heroAlt: 'Lightning protection system protecting a city building during a thunderstorm',
+    highlights: [
+      { value: '107 m', label: 'TOPBAS SIRIUS ESE radius' },
+      { value: '1999', label: 'Engineering since 1999' },
+      { value: 'Type 1+2', label: 'Three-phase panel SPDs' },
+      { value: 'Pan-India', label: 'Direct supply & install' },
+    ],
+    localities: ['Bengaluru', 'Peenya', 'Electronic City', 'Whitefield', 'Bommasandra', 'Yelahanka', 'Hosur Road', 'Devanahalli', 'Jigani'],
+    services: [
+      'ese-lightning-arrester',
+      'lightning-arrester',
+      'earthing-system',
+      'surge-protection-device',
+      'solar-lightning-protection-earthing',
+      'rooftop-solar-installation',
+    ],
+    sections: [
+      {
+        heading: 'Lightning & surge protection for Bengaluru industries and high-rises',
+        paragraphs: [
+          'CNC workshops, data-heavy offices, hospitals, and multi-storey residential towers cannot afford lightning-induced PLC, lift-drive, or server failures. We design and supply complete NF C 17-102 ESE lightning protection (TOPBAS SIRIUS up to 107 m and UMBRAECO up to 51 m), copper bonded chemical earthing, and Type 1+2 three-phase SPDs.',
+        ],
+        bullets: [
+          'TOPBAS SIRIUS (107 m, ΔT 60 μs) & UMBRAECO (51 m) ESE arresters',
+          'Copper bonded (17.2 mm) & Class B GI (48 mm) earth rods + CARBOMAXX compound',
+          '6-inch polyplastic & 10-inch FRP earth pit chamber covers',
+          'Type 1+2 three-phase SPDs for LT panels, lifts, CNCs & rooftop solar inverters',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do you supply TOPBAS SIRIUS ESE lightning arresters in Bengaluru?',
+        answer:
+          'Yes. Henel Engineers is an authorised TOPBAS supplier and supplies SIRIUS and UMBRAECO ESE arresters, SPDs, earth rods, CARBOMAXX compound, and earth pit covers across Bengaluru and Karnataka.',
+      },
+      {
+        question: 'Can you protect high-rise apartments and rooftop solar in Bengaluru?',
+        answer:
+          'Yes. We design ESE or conventional lightning protection, dedicated chemical earthing, and AC/DC surge protection for apartments, commercial buildings, and rooftop solar plants.',
+      },
+      { question: 'How do I request a quote in Bengaluru?', answer: QUOTE('Bengaluru') },
+    ],
+    nearby: ['chitradurga-gadag', 'chennai', 'coimbatore'],
+  },
+
+  // ─────────────────────────────── Kochi & Ernakulam (Kerala) ───────────────────────────────
+  {
+    slug: 'kochi-ernakulam',
+    name: 'Kochi & Ernakulam',
+    district: 'Ernakulam',
+    state: 'Kerala',
+    metaTitle: 'Lightning Arrester, Earthing & Solar, Kochi Kerala',
+    metaDescription:
+      'Lightning arresters, coastal copper chemical earthing, Type 1+2 SPDs, rooftop solar & rooftop windmill consultation in Kochi & Ernakulam, Kerala. +91 94432 82312.',
+    keywords: [
+      'lightning arrester Kochi',
+      'lightning arrester Ernakulam',
+      'lightning arrester for home Kerala',
+      'chemical earthing Kochi',
+      'surge protection device Kerala',
+      'rooftop wind turbine Kerala',
+      'solar earthing Kochi',
+    ],
+    h1: 'Lightning Arrester, Coastal Earthing & Solar Services in Kochi & Ernakulam',
+    intro:
+      'Kerala experiences some of India’s heaviest thunderstorm activity and high coastal humidity. Henel Engineers Pvt. Ltd. — based just south of the Kerala border in Kanyakumari District — supplies and installs corrosion-resistant TOPBAS ESE lightning arresters, copper chemical earthing, Type 1+2 SPDs, solar protection, and rooftop wind feasibility across Kochi and Ernakulam.',
+    heroImage: '/assets/images/lightning-protection/work/install-new-3.jpg',
+    heroAlt: 'Rooftop lightning arrester mast installed on a house with solar panels',
+    highlights: [
+      { value: '304L SS', label: 'Corrosion-resistant ESE' },
+      { value: 'Copper', label: 'Coastal earth rods & FRP pits' },
+      { value: 'Type 1+2', label: 'Appliance & inverter SPDs' },
+      { value: 'Since 1999', label: 'Serving Kerala & South India' },
+    ],
+    localities: ['Kochi', 'Ernakulam', 'Kakkanad', 'Aluva', 'Kalamassery', 'Edappally', 'Tripunithura', 'Angamaly', 'Thrissur'],
+    services: [
+      'lightning-arrester',
+      'ese-lightning-arrester',
+      'earthing-system',
+      'surge-protection-device',
+      'solar-lightning-protection-earthing',
+      'rooftop-windmill-installation',
+    ],
+    sections: [
+      {
+        heading: 'Built for Kerala’s monsoon lightning and coastal corrosion',
+        paragraphs: [
+          'Homes, resorts, churches, warehouses, and IT buildings across Kochi and Ernakulam suffer frequent TV, AC, inverter, and broadband burnouts during southwest and northeast monsoons. Coastal salt air also corrodes ordinary mild steel rods quickly — which is why we specify 304L stainless steel TOPBAS SIRIUS ESE arresters, copper bonded earth rods, CARBOMAXX chemical backfill, and 10-inch corrosion-resistant FRP earth pit covers.',
+        ],
+        bullets: [
+          'External ESE & conventional copper lightning arresters for homes, villas, churches & commercial towers',
+          'Coastal-grade copper bonded chemical earthing & FRP pit chambers',
+          'Main-panel Type 1+2 SPDs to stop repeat TV, AC, lift & solar inverter burnouts',
+          'Rooftop solar protection & coastal rooftop windmill consultation',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do you install lightning arresters for homes and buildings in Kochi?',
+        answer:
+          'Yes. Henel Engineers supplies and installs TOPBAS ESE and conventional copper lightning arresters, chemical earthing, and Type 1+2 SPDs across Kochi, Ernakulam, Aluva, Kakkanad and surrounding Kerala districts.',
+      },
+      {
+        question: 'Which earth rod lasts longest in coastal Kerala?',
+        answer:
+          'Copper bonded earth rods (17.2 mm) combined with CARBOMAXX backfill compound and corrosion-resistant FRP earth pit covers are widely preferred over bare GI in humid, coastal Kerala soil.',
+      },
+      { question: 'How do I get a quote in Kochi or Ernakulam?', answer: QUOTE('Kochi / Ernakulam, Kerala') },
+    ],
+    nearby: ['thiruvananthapuram', 'coimbatore', 'kanyakumari'],
+  },
+
+  // ─────────────────────────────── Kutch & Bhuj (Gujarat) ───────────────────────────────
+  {
+    slug: 'kutch-bhuj',
+    name: 'Kutch & Bhuj',
+    district: 'Kutch',
+    state: 'Gujarat',
+    metaTitle: 'Windmill O&M, Gearbox & Earthing, Kutch Gujarat',
+    metaDescription:
+      'Wind turbine O&M, gearbox overhaul, blade & generator repair, WTG spares, lightning protection & coastal chemical earthing in Kutch, Bhuj & Jamnagar, Gujarat. +91 94432 82312.',
+    keywords: [
+      'windmill maintenance Gujarat',
+      'wind turbine maintenance Kutch',
+      'windmill gearbox repair Gujarat',
+      'wind turbine spare parts Gujarat',
+      'lightning arrester Gujarat',
+      'chemical earthing Kutch Bhuj',
+      'solar earthing Gujarat',
+    ],
+    h1: 'Windmill Maintenance, Gearbox Overhaul & Lightning Protection in Kutch & Gujarat',
+    intro:
+      'Kutch, Bhuj, Jamnagar and Saurashtra host India’s largest concentration of utility wind and solar power projects. Henel Engineers Pvt. Ltd. brings 25+ years of multi-brand WTG O&M (225 kW–5 MW), gearbox & generator overhauling, blade repair, WTG spare parts, and coastal-grade lightning & earthing materials to Gujarat sites.',
+    heroImage: '/assets/images/windmill/gearbox-repair.jpg',
+    heroAlt: 'Wind turbine gearbox and drivetrain assembly being serviced',
+    highlights: [
+      { value: '500+', label: 'WTGs serviced across India' },
+      { value: '225 kW–5 MW', label: 'Suzlon, Vestas, Gamesa & more' },
+      { value: 'E-Lab', label: 'PCB & converter repair' },
+      { value: 'TOPBAS', label: 'ESE arresters & earthing supply' },
+    ],
+    localities: ['Bhuj', 'Kutch', 'Gandhidham', 'Mundra', 'Jamnagar', 'Rajkot', 'Porbandar', 'Dwarka', 'Morbi'],
+    services: [
+      'wind-turbine-gearbox-repair',
+      'windmill-maintenance-contract',
+      'windmill-spare-parts',
+      'wind-turbine-blade-repair',
+      'ese-lightning-arrester',
+      'earthing-system',
+    ],
+    sections: [
+      {
+        heading: 'Multi-brand WTG repairs, spares & E-Lab support for Gujarat wind farms',
+        paragraphs: [
+          'Harsh desert dust, coastal salinity, and high summer temperatures across Kutch and Saurashtra accelerate gearbox bearing wear, blade leading-edge erosion, and control-panel PCB failures. We support Suzlon, Vestas, NEG Micon, Gamesa / Siemens Gamesa, Enercon, ReGen, Nordex, and GE platforms with gearbox overhaul, generator rewinding, blade patching, spare parts supply, and E-Lab PCB refurbishment.',
+        ],
+      },
+      {
+        heading: 'Saline-soil earthing & lightning protection for Gujarat plants',
+        paragraphs: [
+          'For ports, chemical factories, ceramic units in Morbi, and large solar parks across Kutch, we supply 304L stainless-steel TOPBAS SIRIUS ESE arresters, copper bonded earth rods, CARBOMAXX chemical backfill, 10-inch FRP pit covers, and Type 1+2 SPDs.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do you support wind turbines and spare parts in Kutch and Gujarat?',
+        answer:
+          'Yes. Henel Engineers provides multi-brand wind turbine gearbox overhaul, blade repair, generator rewinding, E-Lab PCB repair, and WTG spare parts supply across Kutch, Bhuj, Jamnagar, Rajkot and Gujarat.',
+      },
+      {
+        question: 'Can you supply TOPBAS lightning arresters and earthing products to Gujarat?',
+        answer:
+          'Yes. We supply TOPBAS SIRIUS and UMBRAECO ESE arresters, Type 1+2 SPDs, copper bonded and GI earth rods, CARBOMAXX compound, and FRP earth pit covers across Gujarat.',
+      },
+      { question: 'How do I request a quote in Gujarat?', answer: QUOTE('Kutch / Gujarat') },
+    ],
+    nearby: ['satara-sangli', 'chitradurga-gadag', 'bengaluru'],
+  },
+
+  // ─────────────────────────────── Satara & Sangli (Maharashtra) ───────────────────────────────
+  {
+    slug: 'satara-sangli',
+    name: 'Satara & Sangli',
+    district: 'Satara',
+    state: 'Maharashtra',
+    metaTitle: 'Windmill O&M & Lightning Protection, Satara',
+    metaDescription:
+      'Wind turbine O&M, gearbox repair, blade patching, generator rewinding, WTG spares & lightning protection in Satara, Sangli, Kolhapur & Pune, Maharashtra. +91 94432 82312.',
+    keywords: [
+      'windmill maintenance Maharashtra',
+      'wind turbine maintenance Satara',
+      'windmill gearbox repair Maharashtra',
+      'wind turbine blade repair Satara Sangli',
+      'lightning arrester Maharashtra',
+      'chemical earthing Pune Satara',
+    ],
+    h1: 'Windmill Maintenance, Gearbox Repair & Lightning Protection in Satara & Sangli',
+    intro:
+      'Satara (Chalkewadi, Vankusawade), Sangli, Kolhapur and Dhule are Maharashtra’s flagship wind corridors, alongside major industrial estates around Pune and Pimpri-Chinchwad. Henel Engineers provides multi-brand WTG repairs, spares, E-Lab electronics support, and TOPBAS lightning & earthing systems across Maharashtra.',
+    heroImage: '/assets/images/windmill/nacelle-erection-1.jpg',
+    heroAlt: 'Crane servicing a wind turbine tower and nacelle',
+    highlights: [
+      { value: '25+ yrs', label: 'Wind energy experience' },
+      { value: '225 kW–5 MW', label: 'Multi-brand WTG support' },
+      { value: 'Standby', label: 'E-Lab PCB & converter repair' },
+      { value: 'Pan-India', label: 'WTG spares & TOPBAS supply' },
+    ],
+    localities: ['Satara', 'Sangli', 'Kolhapur', 'Chalkewadi', 'Karad', 'Pune', 'Pimpri-Chinchwad', 'Dhule', 'Nashik'],
+    services: [
+      'wind-turbine-gearbox-repair',
+      'windmill-maintenance-contract',
+      'windmill-generator-rewinding',
+      'wind-turbine-blade-repair',
+      'ese-lightning-arrester',
+      'earthing-system',
+    ],
+    sections: [
+      {
+        heading: 'Dependable wind turbine O&M & component repairs in Western Ghats wind belts',
+        paragraphs: [
+          'Plateau wind sites in Satara and Sangli combine heavy monsoon gusts with high lightning incidence on turbine blades and control panels. Henel Engineers brings mechanical, electrical, blade lightning-damage restoration, E-Lab PCB repair, and multi-brand WTG spare parts under one roof.',
+        ],
+      },
+      {
+        heading: 'Lightning protection & chemical earthing for Western Maharashtra industry',
+        paragraphs: [
+          'We supply and install TOPBAS ESE lightning arresters, copper & GI chemical earthing pits (ideal for rocky Deccan basalt terrain using CARBOMAXX backfill), and Type 1+2 SPDs for factories, sugar mills, cold storages, and solar rooftops across Satara, Sangli, Kolhapur, and Pune.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do you service wind turbines in Satara, Sangli and Maharashtra?',
+        answer:
+          'Yes. Henel Engineers supports wind farms across Satara, Sangli, Kolhapur and Dhule with multi-brand WTG O&M, gearbox overhaul, blade lightning-damage repair, generator rewinding, E-Lab PCB servicing, and spare parts.',
+      },
+      {
+        question: 'Can you install chemical earthing in rocky Maharashtra soil?',
+        answer:
+          'Yes. On rocky Deccan sites, we use copper bonded or GI electrodes backfilled with CARBOMAXX conductive earthing compound and spaced multi-pit grids to achieve low, stable earth resistance.',
+      },
+      { question: 'How do I request a quote in Maharashtra?', answer: QUOTE('Satara / Maharashtra') },
+    ],
+    nearby: ['chitradurga-gadag', 'kutch-bhuj', 'bengaluru'],
   },
 ];
 

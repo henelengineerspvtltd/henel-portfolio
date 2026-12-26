@@ -12,6 +12,7 @@ import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
 import HomeCTA from '@/app/components/HomeCTA';
 import WindmillFinalCTA from '@/app/(en)/windmill/components/WindmillFinalCTA';
+import QuickQuoteCard from '@/components/QuickQuoteCard';
 import { getLandingPage, landingPages, type Division } from '@/lib/landing-pages';
 import { products, productHref } from '@/lib/products';
 import { guides, guideHref } from '@/lib/guides';
@@ -110,11 +111,11 @@ export default function LandingPage({ slug, locale }: { slug: string; locale: Lo
   });
   const matchingProducts = tr(matchingProductsEn, locale);
   const matchingGuides = tr(
-    guides.filter((g) =>
-      pageEn.division === 'wind' || pageEn.division === 'renewable'
-        ? g.category === 'Wind Energy'
-        : g.category === 'Lightning Protection' || g.category === 'Earthing'
-    ),
+    guides.filter((g) => {
+      if (pageEn.division === 'wind' || pageEn.division === 'renewable') return g.category === 'Wind Energy';
+      if (pageEn.division === 'solar') return g.category === 'Solar Energy' || g.category === 'Earthing' || g.category === 'Lightning Protection';
+      return g.category === 'Lightning Protection' || g.category === 'Earthing';
+    }),
     locale
   );
   const seo = getSeoOverride(`/${page.slug}`, locale);
@@ -260,6 +261,13 @@ export default function LandingPage({ slug, locale }: { slug: string; locale: Lo
                   </div>
                 </ScrollReveal>
               )}
+              <ScrollReveal>
+                <QuickQuoteCard
+                  topic={page.navLabel}
+                  requirementType={pageEn.navLabel}
+                  accent={theme.color}
+                />
+              </ScrollReveal>
             </article>
 
             <aside className="flex flex-col gap-6 lg:sticky lg:top-28 self-start w-full">

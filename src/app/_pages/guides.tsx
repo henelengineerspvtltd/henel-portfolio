@@ -44,6 +44,7 @@ const CATEGORY_COLOR: Record<string, string> = {
   'Lightning Protection': '#CC0000',
   Earthing: '#CC0000',
   'Wind Energy': '#2D7A2D',
+  'Solar Energy': '#B45309',
 };
 
 export default function GuidesPage({ locale = 'en' }: { locale?: Locale }) {

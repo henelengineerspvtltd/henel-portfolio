@@ -1204,6 +1204,189 @@ const SEO: Record<string, LocalizedSeo> = {
       h1: 'विंड टर्बाइन गियरबॉक्स और जनरेटर रखरखाव चेकलिस्ट (WTG Maintenance Checklist)',
     },
   },
+
+  // ─────────────────────────────── Rooftop Windmills (New) ───────────────────────────────
+  '/rooftop-windmill-installation': {
+    en: {
+      title: 'Rooftop Windmill & Home Wind Turbine India',
+      description:
+        'Rooftop windmill & small wind turbine installation for homes, commercial roofs, coastal sites & hybrid solar+wind setups across India. 25+ yrs wind engineering. +91 94432 82312.',
+    },
+    ta: {
+      title: 'வீட்டு கூரை காற்றாலை (Rooftop Windmill India)',
+      description:
+        'வீடுகள், வணிகக் கட்டடங்கள், கடற்கரை பகுதிகள் & சோலார்+காற்றாலை ஹைப்ரிட் அமைப்புகளுக்கு கூரை காற்றாலை (Rooftop Windmill / Home Wind Turbine). 25+ ஆண்டு அனுபவம். +91 94432 82312.',
+      h1: 'வீட்டு & வணிக கூரை காற்றாலை (Rooftop Windmill Installation India)',
+    },
+    hi: {
+      title: 'रूफ़टॉप पवनचक्की — घर के लिए विंड टर्बाइन (India)',
+      description:
+        'घरों, कमर्शियल छतों, तटीय क्षेत्रों और हाइब्रिड सोलर+विंड सिस्टम के लिए रूफ़टॉप पवनचक्की (Rooftop Windmill / Small Wind Turbine) परामर्श व इंस्टॉलेशन। 25+ वर्ष अनुभव। +91 94432 82312।',
+      h1: 'रूफ़टॉप पवनचक्की और होम विंड टर्बाइन (Rooftop Windmill India)',
+    },
+  },
+
+  // ─────────────────────────────── 3 New GSC-Backed Guides ───────────────────────────────
+  '/guides/solar-earthing-and-lightning-protection': {
+    en: {
+      title: 'Solar Earthing & Lightning Protection Guide India',
+      description:
+        'How many earth pits for rooftop solar? Complete guide to solar earthing resistance (<2–5 Ω), DC/AC SPDs & non-shading lightning arresters for panels and inverters.',
+    },
+    ta: {
+      title: 'சோலார் எர்த்திங் & இடிதாங்கி வழிகாட்டி (Solar Earthing)',
+      description:
+        'கூரை சோலார் பேனல்களுக்கு எத்தனை எர்த் பிட் தேவை? சோலார் எர்த்திங் மின்தடை (<2–5 Ω), AC/DC SPD மற்றும் நிழல் விழாமல் இடிதாங்கி பொருத்தும் முழு வழிகாட்டி.',
+      h1: 'சோலார் எர்த்திங் & மின்னல் பாதுகாப்பு வழிகாட்டி (Solar Earthing Guide)',
+    },
+    hi: {
+      title: 'सोलर अर्थिंग और लाइटनिंग प्रोटेक्शन गाइड (Solar Panels)',
+      description:
+        'रूफ़टॉप सोलर के लिए कितने अर्थ पिट चाहिए? सोलर अर्थिंग प्रतिरोध (<2–5 Ω), AC/DC SPD और बिना छाया के लाइटनिंग अरेस्टर लगाने की पूरी गाइड।',
+      h1: 'सोलर पैनल अर्थिंग और लाइटनिंग प्रोटेक्शन गाइड (Solar Earthing Guide)',
+    },
+  },
+
+  '/guides/type-1-vs-type-2-surge-protection-device': {
+    en: {
+      title: 'Type 1 vs Type 2 vs Type 1+2 SPD: Buying Guide',
+      description:
+        'Difference between Type 1 (Class B), Type 2 (Class C) and combined Type 1+2 surge protection devices (SPDs) for Indian homes, main panels & factories (Uc, Up, Iimp, In).',
+    },
+    ta: {
+      title: 'Type 1 vs Type 2 vs Type 1+2 SPD வழிகாட்டி (Surge)',
+      description:
+        'வீடு & தொழிற்சாலை மின் பேனலுக்கு எது சரி? Type 1 (Class B), Type 2 (Class C) மற்றும் Type 1+2 SPD (TOPBAS TB7K320T12L) முழு ஒப்பீடு & வாங்கும் வழிகாட்டி.',
+      h1: 'Type 1 vs Type 2 vs Type 1 + 2 சர்ஜ் பாதுகாப்புச் சாதனம் (SPD Guide)',
+    },
+    hi: {
+      title: 'Type 1 vs Type 2 vs Type 1+2 SPD खरीद गाइड (India)',
+      description:
+        'घर और फ़ैक्ट्री पैनल के लिए कौन-सा SPD सही है? Type 1 (Class B), Type 2 (Class C) और Type 1+2 SPD (TOPBAS TB7K320T12L) की तुलना व रेटिंग गाइड।',
+      h1: 'Type 1 बनाम Type 2 बनाम Type 1 + 2 सर्ज प्रोटेक्शन डिवाइस (SPD Guide)',
+    },
+  },
+
+  '/guides/wind-turbine-converter-pcb-and-hydraulic-faults': {
+    en: {
+      title: 'WTG Converter, PCB & Hydraulic Faults Repair Guide',
+      description:
+        'Diagnose and fix wind turbine converter trips, SCR thyristor & control PCB faults, and hydraulic pitch/brake leaks across 225 kW–5 MW WTGs with standby PCB support.',
+    },
+    ta: {
+      title: 'காற்றாலை PCB, கன்வெர்ட்டர் & ஹைட்ராலிக் கோளாறு வழிகாட்டி',
+      description:
+        '225 kW–5 MW காற்றாலைகளில் அடிக்கடி ஏற்படும் PCB டிரிப், கன்வெர்ட்டர் / SCR தைரிஸ்டர் கோளாறு & ஹைட்ராலிக் கசிவுகளைக் கண்டறிந்து சரிசெய்யும் வழிகாட்டி (E-Lab + Standby PCB).',
+      h1: 'காற்றாலை கன்வெர்ட்டர், PCB & ஹைட்ராலிக் பழுதுநீக்க வழிகாட்டி',
+    },
+    hi: {
+      title: 'WTG कन्वर्टर, PCB और हाइड्रोलिक फ़ॉल्ट मरम्मत गाइड',
+      description:
+        '225 kW–5 MW पवनचक्की में कन्वर्टर ट्रिप, SCR थायरिस्टर, कंट्रोल PCB और हाइड्रोलिक पिच/ब्रेक लीकेज की पहचान और E-Lab व स्टैंडबाय PCB मरम्मत गाइड।',
+      h1: 'विंड टर्बाइन कन्वर्टर, PCB और हाइड्रोलिक फ़ॉल्ट गाइड',
+    },
+  },
+
+  // ─────────────────────────────── 5 New National Location Pages ───────────────────────────────
+  '/service-areas/chitradurga-gadag': {
+    en: {
+      title: 'Windmill O&M & Lightning Protection, Chitradurga',
+      description:
+        'Windmill O&M (225 kW–5 MW), gearbox overhaul, blade repair, MCR crane support, TOPBAS ESE arresters & earthing in Chitradurga, Gadag & Davanagere, Karnataka. +91 94432 82312.',
+    },
+    ta: {
+      title: 'சித்ரதுர்கா & கடக் காற்றாலை பராமரிப்பு & இடிதாங்கி',
+      description:
+        'கர்நாடகா சித்ரதுர்கா, கடக் & தாவணகெரே பகுதிகளில் காற்றாலை O&M, கியர்பாக்ஸ் & பிளேடு பழுதுநீக்கம், MCR கிரேன் மற்றும் TOPBAS இடிதாங்கி & எர்த்திங் சேவைகள். +91 94432 82312.',
+      h1: 'சித்ரதுர்கா & கடக் காற்றாலை பராமரிப்பு & மின்னல் பாதுகாப்பு',
+    },
+    hi: {
+      title: 'चित्रदुर्ग व गदग (कर्नाटक) पवनचक्की O&M और अर्थिंग',
+      description:
+        'चित्रदुर्ग, गदग व दावणगेरे (कर्नाटक) में 225 kW–5 MW विंड टर्बाइन O&M, गियरबॉक्स व ब्लेड मरम्मत, MCR क्रेन और TOPBAS लाइटनिंग अरेस्टर व अर्थिंग। +91 94432 82312।',
+      h1: 'चित्रदुर्ग और गदग में पवनचक्की रखरखाव व लाइटनिंग प्रोटेक्शन',
+    },
+  },
+
+  '/service-areas/bengaluru': {
+    en: {
+      title: 'Lightning Arrester, Earthing & SPD in Bengaluru',
+      description:
+        'Authorised TOPBAS ESE lightning arresters (107 m), chemical earthing, Type 1+2 SPDs & solar protection for IT parks, factories & apartments in Bengaluru. +91 94432 82312.',
+    },
+    ta: {
+      title: 'பெங்களூரு இடிதாங்கி, எர்த்திங் & SPD (Bengaluru)',
+      description:
+        'பெங்களூரு அடுக்குமாடிக் கட்டடங்கள், தொழிற்சாலைகள் & IT பூங்காக்களுக்கு TOPBAS ESE இடிதாங்கி (107m), கெமிக்கல் எர்த்திங் & Type 1+2 SPD விநியோகம் & நிறுவல். +91 94432 82312.',
+      h1: 'பெங்களூருவில் இடிதாங்கி, கெமிக்கல் எர்த்திங் & SPD சேவைகள்',
+    },
+    hi: {
+      title: 'बेंगलुरु में लाइटनिंग अरेस्टर, अर्थिंग व SPD सप्लायर',
+      description:
+        'बेंगलुरु में फ़ैक्टरी, अपार्टमेंट और IT पार्क के लिए अधिकृत TOPBAS ESE लाइटनिंग अरेस्टर (107m), केमिकल अर्थिंग और Type 1+2 SPD सप्लाई व इंस्टॉलेशन। +91 94432 82312।',
+      h1: 'बेंगलुरु में लाइटनिंग अरेस्टर, केमिकल अर्थिंग और SPD सेवाएँ',
+    },
+  },
+
+  '/service-areas/kochi-ernakulam': {
+    en: {
+      title: 'Lightning Arrester & Coastal Earthing, Kochi Kerala',
+      description:
+        'Corrosion-resistant TOPBAS ESE lightning arresters, copper chemical earthing, Type 1+2 SPDs, solar protection & rooftop wind consultation in Kochi, Kerala. +91 94432 82312.',
+    },
+    ta: {
+      title: 'கொச்சி & எர்ணாகுளம் இடிதாங்கி, எர்த்திங் (Kochi)',
+      description:
+        'கொச்சி & கேரள கடலோரப் பகுதிகளுக்கு துருப்பிடிக்காத TOPBAS ESE இடிதாங்கி, காப்பர் கெமிக்கல் எர்த்திங், FRP எர்த் பிட், Type 1+2 SPD & சோலார் பாதுகாப்பு. +91 94432 82312.',
+      h1: 'கொச்சி & எர்ணாகுளத்தில் இடிதாங்கி, எர்த்திங் & சோலார் சேவைகள்',
+    },
+    hi: {
+      title: 'कोच्चि व एर्नाकुलम (केरल) लाइटनिंग अरेस्टर और अर्थिंग',
+      description:
+        'कोच्चि व केरल के तटीय क्षेत्रों के लिए जंग-रोधी TOPBAS ESE लाइटनिंग अरेस्टर, कॉपर केमिकल अर्थिंग, FRP पिट, Type 1+2 SPD और सोलर सुरक्षा। +91 94432 82312।',
+      h1: 'कोच्चि और एर्नाकुलम में लाइटनिंग अरेस्टर, अर्थिंग व सोलर सेवाएँ',
+    },
+  },
+
+  '/service-areas/kutch-bhuj': {
+    en: {
+      title: 'Windmill O&M, Gearbox & Earthing, Kutch Gujarat',
+      description:
+        'Multi-brand wind turbine O&M, gearbox overhaul, blade repair, WTG spares, TOPBAS ESE arresters & coastal earthing across Kutch, Bhuj & Jamnagar, Gujarat. +91 94432 82312.',
+    },
+    ta: {
+      title: 'கட்ச் & பூஜ் (குஜராத்) காற்றாலை O&M & எர்த்திங்',
+      description:
+        'குஜராத் கட்ச், பூஜ் & ஜாம்நகர் காற்றாலைகளுக்கு கியர்பாக்ஸ் ஓவர்ஹால், பிளேடு பழுதுநீக்கம், WTG உதிரிபாகங்கள், E-Lab PCB & TOPBAS இடிதாங்கி விநியோகம். +91 94432 82312.',
+      h1: 'கட்ச் & குஜராத்தில் காற்றாலை பராமரிப்பு & மின்னல் பாதுகாப்பு',
+    },
+    hi: {
+      title: 'कच्छ व भुज (गुजरात) पवनचक्की O&M, गियरबॉक्स व अर्थिंग',
+      description:
+        'कच्छ, भुज व जामनगर (गुजरात) में मल्टी-ब्रांड पवनचक्की O&M, गियरबॉक्स ओवरहॉल, ब्लेड मरम्मत, WTG स्पेयर पार्ट्स और TOPBAS लाइटनिंग अरेस्टर सप्लाई। +91 94432 82312।',
+      h1: 'कच्छ और गुजरात में पवनचक्की रखरखाव, गियरबॉक्स व अर्थिंग सेवाएँ',
+    },
+  },
+
+  '/service-areas/satara-sangli': {
+    en: {
+      title: 'Windmill O&M & Lightning Protection, Satara',
+      description:
+        'Wind turbine O&M, gearbox overhaul, blade lightning repair, E-Lab PCB repair, WTG spares & TOPBAS earthing across Satara, Sangli, Kolhapur & Pune. +91 94432 82312.',
+    },
+    ta: {
+      title: 'சதாரா & சாங்லி (மகாராஷ்டிரா) காற்றாலை O&M & இடிதாங்கி',
+      description:
+        'மகாராஷ்டிரா சதாரா, சாங்லி, கோலாப்பூர் & புனே பகுதிகளில் காற்றாலை O&M, கியர்பாக்ஸ், பிளேடு மின்னல் சேதப் பழுதுநீக்கம் & TOPBAS இடிதாங்கி சேவைகள். +91 94432 82312.',
+      h1: 'சதாரா & சாங்லியில் காற்றாலை பராமரிப்பு & மின்னல் பாதுகாப்பு',
+    },
+    hi: {
+      title: 'सातारा व सांगली (महाराष्ट्र) पवनचक्की O&M व अर्थिंग',
+      description:
+        'सातारा, सांगली, कोल्हापुर व पुणे (महाराष्ट्र) में पवनचक्की O&M, गियरबॉक्स ओवरहॉल, ब्लेड मरम्मत, E-Lab PCB व TOPBAS लाइटनिंग अरेस्टर और अर्थिंग। +91 94432 82312।',
+      h1: 'सातारा और सांगली में पवनचक्की रखरखाव व लाइटनिंग प्रोटेक्शन',
+    },
+  },
 };
 
 /** Normalize a path to its English base route (strip leading /ta or /hi and trailing slash). */

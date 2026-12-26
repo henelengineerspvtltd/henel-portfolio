@@ -10,6 +10,7 @@ import FAQSection from '@/components/FAQSection';
 import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import HomeCTA from '@/app/components/HomeCTA';
+import QuickQuoteCard from '@/components/QuickQuoteCard';
 import { guides, getGuide, guideHref } from '@/lib/guides';
 import { articleSchema, webPageSchema } from '@/lib/structured-data';
 import type { Locale } from '@/i18n/config';
@@ -161,6 +162,14 @@ export default function GuidePage({ slug, locale }: { slug: string; locale: Loca
                 )}
               </section>
             ))}
+
+            <div className="my-10">
+              <QuickQuoteCard
+                topic={g.category}
+                requirementType={`${gEn.category} — ${gEn.h1}`}
+                accent={gEn.category === 'Wind Energy' ? '#2D7A2D' : gEn.category === 'Solar Energy' ? '#B45309' : '#CC0000'}
+              />
+            </div>
 
             <nav className="border-t border-border pt-8 mt-4" aria-label={_('Related services')}>
               <h2 className="text-lg font-800 text-foreground mb-4">{_('Related services and products')}</h2>

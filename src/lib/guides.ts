@@ -26,7 +26,7 @@ export interface GuideSection {
 
 export interface Guide {
   slug: string;
-  category: 'Lightning Protection' | 'Earthing' | 'Wind Energy';
+  category: 'Lightning Protection' | 'Earthing' | 'Wind Energy' | 'Solar Energy';
   /** <title> (the layout template appends " | Henel Engineers"). */
   metaTitle: string;
   metaDescription: string;
@@ -719,6 +719,217 @@ export const guides: Guide[] = [
       { title: 'Wind turbine gearbox repair', href: '/wind-turbine-gearbox-repair' },
       { title: 'Generator & transformer rewinding', href: '/windmill-generator-rewinding' },
       { title: 'Hydraulic servicing & PCB repair', href: '/wind-turbine-hydraulic-pcb-repair' },
+    ],
+  },
+
+  // ────────────────────── Solar earthing & lightning protection ──────────────────────
+  {
+    slug: 'solar-earthing-and-lightning-protection',
+    category: 'Solar Energy',
+    metaTitle: 'Solar Earthing & Lightning Protection Guide',
+    metaDescription:
+      'Complete guide to solar earthing systems, earth pit resistance limits, AC/DC SPDs and lightning arresters for rooftop and commercial solar panels in India.',
+    h1: 'Solar Earthing & Lightning Protection Guide for Rooftop & Commercial Plants',
+    intro:
+      'Rooftop solar panels sit at the highest, most exposed point of a building, connected by long metallic rails and DC strings straight into expensive inverters and main panels. Without proper solar earthing, surge protection and a lightning arrester, even a nearby lightning strike can burn inverters and trip breakers repeatedly.',
+    keyPoints: [
+      'A complete solar protection setup separates DC/body earthing, AC earthing, and the lightning arrester earth pit, then bonds equipotential earth points per standard.',
+      'Target low earth pit resistance (commonly below 2–5 Ω for equipment/solar earthing and below 10 Ω for lightning termination; confirm with project spec).',
+      'Position the lightning arrester mast so it covers the entire solar array without casting shadows on panels during peak sun hours.',
+      'Fit surge protection devices (SPDs) on both the solar DC side and the AC distribution panel so induced surges cannot fry inverters.',
+    ],
+    image: '/assets/images/lightning-protection/work/install-new-3.jpg',
+    imageAlt: 'Lightning arrester mast installed on a residential building rooftop with solar panels',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    sections: [
+      {
+        heading: 'Why solar panels need dedicated earthing and lightning protection',
+        paragraphs: [
+          'Aluminium panel frames, galvanized mounting structures, and long DC cable runs act as large conductors on a roof. Even if lightning does not hit the panels directly, a strike 100–500 metres away induces high-voltage transients across DC strings and AC grid lines that rapidly destroy solar inverter boards, MPPT trackers, and home appliances.',
+        ],
+      },
+      {
+        heading: 'How many earth pits does a solar system need?',
+        paragraphs: [
+          'Most residential and commercial rooftop solar installations use three functional earthing paths (or an interconnected pit system per design): one for DC / module frame & structure body earthing, one for AC inverter & distribution board earthing, and a dedicated earth pit for the lightning arrester.',
+        ],
+        table: {
+          caption: 'Solar earthing & protection layers for rooftop and commercial plants',
+          headers: ['Protection Layer', 'What It Protects', 'Recommended Components'],
+          rows: [
+            ['External Lightning Arrester', 'Direct strikes to panels, frames & roof', 'TOPBAS SIRIUS (107 m) or UMBRAECO (51 m) ESE, or copper spike'],
+            ['DC / Structure Earthing', 'Panel frames, mounting rails & DC SPD discharge', 'Copper bonded or GI earth rod + CARBOMAXX chemical pit'],
+            ['AC Equipment Earthing', 'Solar inverter body, ACDB & main panel', 'Dedicated chemical earth pit + earth pit cover for testing'],
+            ['Surge Protection (SPD)', 'Induced lightning & grid switching surges', 'Type 1+2 AC SPD (e.g. TOPBAS TB7K320T12L) + DC SPD'],
+          ],
+        },
+      },
+      {
+        heading: 'Avoiding shading when placing a solar lightning arrester',
+        paragraphs: [
+          'A poorly placed lightning mast casts a thin moving shadow across solar modules, reducing string output and causing hot spots. Our engineers position the mast on the north side or an elevated parapet corner, sizing the ESE radius (UMBRAECO up to 51 m or TOPBAS SIRIUS up to 107 m at Level IV) so one mast covers the entire rooftop cleanly.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a lightning arrester mandatory for rooftop solar panels?',
+        answer:
+          'For exposed rooftops, high-rise buildings, hilltop/coastal houses, and commercial or industrial solar plants, a lightning arrester is strongly recommended and often required by electrical inspectors and insurers to protect panels and inverters.',
+      },
+      {
+        question: 'What should the solar earthing resistance value be?',
+        answer:
+          'Lower is safer. Many solar specifications ask for below 2–5 ohms for equipment/DC/AC earthing and below 10 ohms for lightning arrester termination, verified with a 3-point earth resistance tester.',
+      },
+      {
+        question: 'Can we use copper bonded or GI earth rods for solar earthing?',
+        answer:
+          'Both are used. Copper bonded earth rods (17.2 mm) resist corrosion better in coastal or humid areas, while Class B GI pipe rods (48 mm) are an economical option when installed with CARBOMAXX earthing compound.',
+      },
+      { question: 'How do I get solar earthing and lightning protection installed?', answer: QUOTE },
+    ],
+    related: [
+      { title: 'Solar lightning protection & earthing', href: '/solar-lightning-protection-earthing' },
+      { title: 'Rooftop solar installation', href: '/rooftop-solar-installation' },
+      { title: 'TOPBAS SIRIUS ESE lightning arrester', href: '/products/topbas-sirius-ese-lightning-arrester' },
+      { title: 'CARBOMAXX earthing compound', href: '/products/carbomaxx-earthing-compound' },
+    ],
+  },
+
+  // ────────────────────── Type 1 vs Type 2 vs Type 1+2 SPD ──────────────────────
+  {
+    slug: 'type-1-vs-type-2-surge-protection-device',
+    category: 'Lightning Protection',
+    metaTitle: 'Type 1 vs Type 2 vs Type 1+2 SPD Guide',
+    metaDescription:
+      'Understand Type 1 (Class B), Type 2 (Class C) and combined Type 1+2 surge protection devices (SPDs) for homes, factories and main panels in India.',
+    h1: 'Type 1 vs. Type 2 vs. Type 1 + 2 Surge Protection Device (SPD): Buying Guide',
+    intro:
+      'A lightning arrester protects the outside of your building, but surges still travel inside through incoming power lines, solar cables, and ground potential rise. Choosing the right Surge Protection Device (SPD) — Type 1, Type 2, or a combined Type 1+2 unit — keeps panels, drives, inverters, TVs and servers safe.',
+    keyPoints: [
+      'Type 1 (Class B) SPDs handle high-energy partial lightning currents (10/350 μs waveform) at the main incoming panel.',
+      'Type 2 (Class C) SPDs clamp induced lightning surges and utility switching spikes (8/20 μs waveform) at distribution boards.',
+      'A combined Type 1 + 2 SPD (such as TOPBAS TB7K320T12L, 3P+N, Uc 320 VAC, Iimp 7 kA, In 30 kA) provides both layers in one compact panel device.',
+      'Every SPD depends on a low-resistance earth pit — without good earthing, surge energy has nowhere safe to go.',
+    ],
+    image: '/assets/images/type-1-2-spd.webp',
+    imageAlt: 'Type 1 + 2 three-phase surge protection device for electrical panels',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    sections: [
+      {
+        heading: 'Comparing Type 1, Type 2 and Type 1 + 2 SPDs',
+        paragraphs: [
+          'IEC 61643 classifies AC power SPDs by the surge waveform they are tested to divert and where they sit in your electrical system:',
+        ],
+        table: {
+          caption: 'Comparison of Type 1, Type 2 and combined Type 1 + 2 SPDs',
+          headers: ['SPD Class / Type', 'Surge Waveform', 'Where Installed', 'Best Suited For'],
+          rows: [
+            ['Type 1 (Class B)', '10/350 μs (partial direct lightning)', 'Main incomer / LT panel', 'Buildings with external lightning arrester or overhead lines'],
+            ['Type 2 (Class C)', '8/20 μs (indirect & switching surges)', 'Sub-distribution boards (DBs)', 'Secondary protection for machinery, offices & homes'],
+            ['Type 1 + 2 (Class B + C)', 'Both 10/350 μs & 8/20 μs', 'Main distribution panel', 'Complete single-unit protection (e.g. TOPBAS TB7K320T12L)'],
+          ],
+        },
+      },
+      {
+        heading: 'Key ratings to check before buying an SPD',
+        paragraphs: [
+          'When comparing surge protection devices for Indian three-phase or single-phase installations, check four specification lines on the datasheet:',
+        ],
+        bullets: [
+          'Rated Voltage (Uc): Must sit safely above normal line voltage (e.g. 320 VAC on TOPBAS TB7K320T12L for Indian voltage fluctuations)',
+          'Voltage Protection Level (Up): Lower is better for sensitive electronics (1.6 kV on TB7K320T12L)',
+          'Impulse Current (Iimp) & Nominal Discharge Current (In): Higher kA ratings handle stronger surges (7 kA Iimp / 30 kA In)',
+          'Poles & Phase: Match your supply — 3 Pole + N for standard three-phase panels',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I still need an SPD if I already have an MCB, ELCB or RCCB?',
+        answer:
+          'Yes. MCBs protect against overcurrent/short circuits and RCCBs/ELCBs protect against earth leakage, but neither responds fast enough to clamp microsecond multi-kilovolt lightning surges. Only an SPD diverts voltage spikes before they damage electronics.',
+      },
+      {
+        question: 'Can a Type 1 + 2 SPD be installed in a home or factory with a lightning arrester?',
+        answer:
+          'Yes. In fact, whenever a building has an external ESE or conventional lightning arrester, installing a Type 1 + 2 SPD at the main panel is essential to handle partial lightning currents entering the wiring.',
+      },
+      { question: 'How do I choose and order the right SPD?', answer: QUOTE },
+    ],
+    related: [
+      { title: 'Surge protection device (SPD) installation', href: '/surge-protection-device' },
+      { title: 'TOPBAS TB7K320T12L Type 1+2 SPD', href: '/products/type-1-2-surge-protection-device' },
+      { title: 'Earthing system design & installation', href: '/earthing-system' },
+      { title: 'Lightning arrester supply & installation', href: '/lightning-arrester' },
+    ],
+  },
+
+  // ────────────────────── WTG Converter, PCB & Hydraulic Faults ──────────────────────
+  {
+    slug: 'wind-turbine-converter-pcb-and-hydraulic-faults',
+    category: 'Wind Energy',
+    metaTitle: 'WTG Converter, PCB & Hydraulic Faults Guide',
+    metaDescription:
+      'Troubleshooting wind turbine converter trips, control PCB faults, SCR thyristor failures and hydraulic pitch/brake leaks across 225 kW–5 MW multi-brand WTGs.',
+    h1: 'Wind Turbine Converter, PCB & Hydraulic Faults: Troubleshooting & Repair Guide',
+    intro:
+      'Many wind turbine stoppages during peak wind season are not major mechanical failures — they are repeating control PCB trips, frequency converter or SCR thyristor faults, or hydraulic pitch and brake pressure drops. Fast, accurate diagnosis gets the turbine back on the grid without waiting months for obsolete OEM boards.',
+    keyPoints: [
+      'Component-level Electronics Lab (E-Lab) repair restores nacelle/ground control PCBs, SCR thyristor cards, and converter boards at a fraction of OEM replacement cost.',
+      'Using a standby PCB keeps the WTG generating while the original board is refurbished and bench-tested.',
+      'Hydraulic pressure drops and sluggish pitch feathering must be attended immediately — pitch and hydraulic brakes are primary overspeed safety systems.',
+      'Henel Engineers supports 225 kW–5 MW Vestas, Vestas RRB, NEG Micon, Suzlon, Gamesa / Siemens Gamesa, Enercon, and ReGen control & hydraulic systems.',
+    ],
+    image: '/assets/images/windmill/hydraulic-servicing.jpg',
+    imageAlt: 'Wind turbine hydraulic unit and control components laid out for servicing',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    sections: [
+      {
+        heading: 'Common WTG electronics, converter and hydraulic symptoms',
+        paragraphs: [
+          'Use this field checklist to recognize developing control and hydraulic issues early:',
+        ],
+        table: {
+          caption: 'Common WTG electronics & hydraulic fault symptoms and remedies',
+          headers: ['Symptom in Turbine', 'Likely Root Cause', 'Henel Engineers Fix'],
+          rows: [
+            ['Repeated random trips / controller resets', 'Aged capacitors, dry solder joints or power-supply drift on PCB', 'E-Lab component-level PCB repair + standby PCB swap'],
+            ['Soft-starter / converter over-current fault', 'Failed SCR thyristor trigger card, IGBT/gate driver or sensor drift', 'Converter/SCR board refurbishment & load check'],
+            ['Hydraulic pressure drop or nacelle oil leak', 'Worn pump internals, leaking pitch cylinder seals or solenoid valves', 'On-site hydraulic pump, pitch cylinder & oil seal overhaul'],
+            ['Yaw brake screeching or slow blade feathering', 'Glazed brake pads, accumulator pre-charge loss or proportional valve fault', 'Brake pad/disc servicing & pitch valve calibration'],
+          ],
+        },
+      },
+      {
+        heading: 'Why standby PCB support matters during peak wind season',
+        paragraphs: [
+          'In Tamil Nadu’s May–September wind season, waiting 3–6 weeks for an OEM control board costs far more in lost generation than the board itself. Henel Engineers provides standby PCBs where available and carries out in-house E-Lab testing so turbines resume generation rapidly across Muppandal, Kayathar, Surandai, Udumalpet, Palladam, and pan-India wind farms.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you repair legacy Vestas, NEG Micon, Suzlon and Gamesa control PCBs?',
+        answer:
+          'Yes. Our Electronics Lab (E-Lab) repairs nacelle controllers, ground control boards, SCR thyristor trigger cards, pitch/yaw cards, and converter modules across 225 kW to 5 MW multi-brand platforms.',
+      },
+      {
+        question: 'Do you repair hydraulic pumps and pitch cylinders on-site?',
+        answer:
+          'Yes. Our 24x7 field technicians service hydraulic power packs, pumps, pitch cylinders, yaw/rotor brakes, grease pumps, and oil seals directly at the turbine site.',
+      },
+      { question: 'How do I book emergency WTG electronics or hydraulic support?', answer: QUOTE },
+    ],
+    related: [
+      { title: 'Wind turbine electronics lab (E-Lab & PCB repair)', href: '/wind-turbine-electronics-lab-pcb-repair' },
+      { title: 'Hydraulic servicing & PCB repair', href: '/wind-turbine-hydraulic-pcb-repair' },
+      { title: 'Windmill spare parts supply', href: '/windmill-spare-parts' },
+      { title: 'Windmill maintenance contracts (COAMC / AOMC)', href: '/windmill-maintenance-contract' },
     ],
   },
 ];

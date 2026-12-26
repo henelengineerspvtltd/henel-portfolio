@@ -134,10 +134,10 @@ export default function ServiceAreasPage({ locale = 'en' }: { locale?: Locale })
         <section className="py-16 bg-card border-b border-border" aria-label={_("Local service areas near our offices")}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ScrollReveal className="text-center mb-10">
-              <span className="section-label">{_("Local Service Areas")}</span>
-              <h2 className="text-section-heading font-800 text-foreground mt-2">{_("Tamil Nadu & Kerala")}</h2>
+              <span className="section-label">{_("Regional Service Hubs")}</span>
+              <h2 className="text-section-heading font-800 text-foreground mt-2">{_("Key Wind Belts & Cities Across India")}</h2>
               <p className="text-sm text-muted-foreground mt-3 max-w-2xl mx-auto leading-relaxed">
-                {_("Our home region around Aralvaimozhi and Marthandam, the Muppandal, Kayathar, Shencottah and Palakkad Gap wind belts, and the cities where we work across Tamil Nadu and Kerala.")}
+                {_("Dedicated local service pages covering our home offices in Kanyakumari District, South India’s wind belts, and major industrial & wind corridors across Tamil Nadu, Kerala, Karnataka, Gujarat, and Maharashtra.")}
               </p>
             </ScrollReveal>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

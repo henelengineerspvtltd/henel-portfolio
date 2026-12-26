@@ -11,6 +11,7 @@ import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
 import HomeCTA from '@/app/components/HomeCTA';
+import QuickQuoteCard from '@/components/QuickQuoteCard';
 import { getLocationPage, locationPages, locationHref } from '@/lib/locations';
 import { getLandingPage, type Division } from '@/lib/landing-pages';
 import { guides, guideHref } from '@/lib/guides';
@@ -164,6 +165,13 @@ export default function LocationPage({ city, locale }: { city: string; locale: L
                   )}
                 </ScrollReveal>
               ))}
+              <ScrollReveal>
+                <QuickQuoteCard
+                  topic={page.name}
+                  requirementType={`Service Enquiry — ${pageEn.name}`}
+                  defaultLocation={page.name}
+                />
+              </ScrollReveal>
             </article>
 
             <aside className="flex flex-col gap-6 lg:sticky lg:top-28 self-start w-full">

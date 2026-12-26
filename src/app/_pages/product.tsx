@@ -11,6 +11,7 @@ import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import ScrollReveal from '@/app/components/ScrollReveal';
 import HomeCTA from '@/app/components/HomeCTA';
+import QuickQuoteCard from '@/components/QuickQuoteCard';
 import { getProduct, products, productHref } from '@/lib/products';
 import { getLandingPage } from '@/lib/landing-pages';
 import { webPageSchema } from '@/lib/structured-data';
@@ -143,6 +144,10 @@ export default function ProductPage({ slug, locale }: { slug: string; locale: Lo
                     <Icon name="PhoneIcon" size={16} variant="solid" style={{ color: '#CC0000' }} />
                     +91 94436 92711
                   </a>
+                </div>
+
+                <div className="mt-10">
+                  <QuickQuoteCard topic={product.name} requirementType={productEn.name} />
                 </div>
 
                 {description.length > 0 && (
